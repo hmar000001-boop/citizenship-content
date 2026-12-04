@@ -1,0 +1,601 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-054",
+  "chapter_id": "CH-09",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 8,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0001",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide décrit les tours, les voûtes, les sculptures et les vitraux des édifices du Parlement comme exprimant les traditions françaises, anglaises et autochtones, ainsi que l’architecture néogothique populaire à l’époque du règne de la reine Victoria.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 21; Full same-page PDF text block(s): 21",
+        "exact_evidence_excerpt": "Les tours, les voûtes, les sculptures et les \nvitraux des édifices du Parlement expriment les \ntraditions françaises, anglaises et autochtones \nainsi que l’architecture néogothique populaire \nà l’époque du règne de la reine Victoria. Les \nédifices ont été terminés dans les années 1860. \nL’édifice du Centre a été détruit par un incendie \naccidentel en 1916 et reconstruit en 1922; la \nBibliothèque est l’unique partie de l’édifice qui \na été épargnée par les flammes. La Tour de la \nPaix a été terminée en 1927 en souvenir de la \nPremière Guerre mondiale. À l’intérieur de la",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.918
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.le_guide_decrit_les_tours_les_voutes_les_sculptures_et_les_vitraux_des_edifices_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "Le guide décrit les tours, les voûtes, les sculptures et les vitraux des édifices du Parlement comme exprimant les traditions françaises, anglaises et autochtones, ainsi que l’architecture néogothique populaire à l’époque du règne de la reine Victoria.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Long source-defined list retained intact; any question must test the complete list or an explicitly attributed subset.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 252,
+        "rationale": "Long source-defined list retained intact; any question must test the complete list or an explicitly attributed subset."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0002",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "L’édifice du Centre a été détruit par un incendie accidentel en 1916 et reconstruit en 1922",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 21; Full same-page PDF text block(s): 21",
+        "exact_evidence_excerpt": "Les tours, les voûtes, les sculptures et les \nvitraux des édifices du Parlement expriment les \ntraditions françaises, anglaises et autochtones \nainsi que l’architecture néogothique populaire \nà l’époque du règne de la reine Victoria. Les \nédifices ont été terminés dans les années 1860. \nL’édifice du Centre a été détruit par un incendie \naccidentel en 1916 et reconstruit en 1922; la \nBibliothèque est l’unique partie de l’édifice qui \na été épargnée par les flammes. La Tour de la \nPaix a été terminée en 1927 en souvenir de la \nPremière Guerre mondiale. À l’intérieur de la",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.ledifice_du_centre_a_ete_detruit_par_un_incendie_accidentel_en_1916_et_reconstru",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "L’édifice du Centre a été détruit par un incendie accidentel en 1916 et reconstruit en 1922",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 91,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0003",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "la Bibliothèque est présentée comme l’unique partie de l’édifice original épargnée par les flammes.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 21; Full same-page PDF text block(s): 21",
+        "exact_evidence_excerpt": "Les tours, les voûtes, les sculptures et les \nvitraux des édifices du Parlement expriment les \ntraditions françaises, anglaises et autochtones \nainsi que l’architecture néogothique populaire \nà l’époque du règne de la reine Victoria. Les \nédifices ont été terminés dans les années 1860. \nL’édifice du Centre a été détruit par un incendie \naccidentel en 1916 et reconstruit en 1922; la \nBibliothèque est l’unique partie de l’édifice qui \na été épargnée par les flammes. La Tour de la \nPaix a été terminée en 1927 en souvenir de la \nPremière Guerre mondiale. À l’intérieur de la",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.783
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.la_bibliotheque_est_presentee_comme_lunique_partie_de_ledifice_original_epargnee",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "la Bibliothèque est présentée comme l’unique partie de l’édifice original épargnée par les flammes.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 99,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0004",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "La Tour de la Paix a été terminée en 1927 en souvenir de la Première Guerre mondiale.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 21; Full same-page PDF text block(s): 21",
+        "exact_evidence_excerpt": "Les tours, les voûtes, les sculptures et les \nvitraux des édifices du Parlement expriment les \ntraditions françaises, anglaises et autochtones \nainsi que l’architecture néogothique populaire \nà l’époque du règne de la reine Victoria. Les \nédifices ont été terminés dans les années 1860. \nL’édifice du Centre a été détruit par un incendie \naccidentel en 1916 et reconstruit en 1922; la \nBibliothèque est l’unique partie de l’édifice qui \na été épargnée par les flammes. La Tour de la \nPaix a été terminée en 1927 en souvenir de la \nPremière Guerre mondiale. À l’intérieur de la",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.la_tour_de_la_paix_a_ete_terminee_en_1927_en_souvenir_de_la_premiere_guerre_mond",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "La Tour de la Paix a été terminée en 1927 en souvenir de la Première Guerre mondiale.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 85,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0005",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "À l’intérieur de la tour, la Chapelle du Souvenir contient les Livres du Souvenir, où sont inscrits les noms des soldats, des marins et des aviateurs morts au service du Canada dans des guerres ou dans l’exercice de leurs fonctions.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 5; Full same-page PDF text block(s): 5",
+        "exact_evidence_excerpt": "Tour, la Chapelle du Souvenir contient les Livres \ndu Souvenir, dans lesquels sont écrits les noms \ndes soldats, des marins et des aviateurs qui sont \nmorts au service du Canada dans des guerres ou \ndans l’exercice de leurs fonctions.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.895
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.a_linterieur_de_la_tour_la_chapelle_du_souvenir_contient_les_livres_du_souvenir_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "À l’intérieur de la tour, la Chapelle du Souvenir contient les Livres du Souvenir, où sont inscrits les noms des soldats, des marins et des aviateurs morts au service du Canada dans des guerres ou dans l’exercice de leurs fonctions.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Long source-defined list retained intact; any question must test the complete list or an explicitly attributed subset.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 232,
+        "rationale": "Long source-defined list retained intact; any question must test the complete list or an explicitly attributed subset."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0006",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide décrit aussi les assemblées législatives provinciales comme des trésors architecturaux.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 6; Full same-page PDF text block(s): 6",
+        "exact_evidence_excerpt": "Les assemblées législatives provinciales \nsont des trésors architecturaux. L’Assemblée \nnationale du Québec est construite dans \nle style du Second Empire français, tandis \nque les assemblées législatives des autres \nprovinces sont d’architecture baroque, \nromane et néoclassique et reflètent l’héritage \ngréco-romain de la civilisation occidentale qui \na donné naissance à la démocratie.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.78
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.le_guide_decrit_aussi_les_assemblees_legislatives_provinciales_comme_des_tresors",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "Le guide décrit aussi les assemblées législatives provinciales comme des trésors architecturaux.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 96,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0007",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Il indique que l’Assemblée nationale du Québec est construite dans le style du Second Empire français, tandis que les assemblées législatives des autres provinces sont d’architecture baroque, romane et néoclassique.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 6; Full same-page PDF text block(s): 6",
+        "exact_evidence_excerpt": "Les assemblées législatives provinciales \nsont des trésors architecturaux. L’Assemblée \nnationale du Québec est construite dans \nle style du Second Empire français, tandis \nque les assemblées législatives des autres \nprovinces sont d’architecture baroque, \nromane et néoclassique et reflètent l’héritage \ngréco-romain de la civilisation occidentale qui \na donné naissance à la démocratie.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.953
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.il_indique_que_lassemblee_nationale_du_quebec_est_construite_dans_le_style_du_se",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "Il indique que l’Assemblée nationale du Québec est construite dans le style du Second Empire français, tandis que les assemblées législatives des autres provinces sont d’architecture baroque, romane et néoclassique.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 215,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-054-0008",
+      "candidate_id": null,
+      "unit_id": "LU-054",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide rattache ces styles à l’héritage gréco-romain de la civilisation occidentale, qui a donné naissance à la démocratie.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 6; Full same-page PDF text block(s): 6",
+        "exact_evidence_excerpt": "Les assemblées législatives provinciales \nsont des trésors architecturaux. L’Assemblée \nnationale du Québec est construite dans \nle style du Second Empire français, tandis \nque les assemblées législatives des autres \nprovinces sont d’architecture baroque, \nromane et néoclassique et reflètent l’héritage \ngréco-romain de la civilisation occidentale qui \na donné naissance à la démocratie.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.835
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-054.le_guide_rattache_ces_styles_a_lheritage_greco_romain_de_la_civilisation_occiden",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-054.md",
+        "summary_sha256": "1e345f9b75100bf69503337e400c47c1101668d3f7cfa1f05ef68d960acc0e37",
+        "coverage_statement": "Le guide rattache ces styles à l’héritage gréco-romain de la civilisation occidentale, qui a donné naissance à la démocratie.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 125,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "38",
+    "verified_source_content_printed_pages": "38–39"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

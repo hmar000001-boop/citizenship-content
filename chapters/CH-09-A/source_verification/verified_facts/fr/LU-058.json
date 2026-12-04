@@ -1,0 +1,747 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-058",
+  "chapter_id": "CH-09",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 10,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0001",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide présente le hockey comme le sport de spectacle favori des Canadiens et comme le sport d’hiver national.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 8; Full same-page PDF text block(s): 8",
+        "exact_evidence_excerpt": "Le hockey, sport de spectacle favori des \nCanadiens, est considéré comme le sport d’hiver \nnational. Le hockey sur glace a vu le jour au \nCanada au dix-neuvième siècle. Les équipes \nqui forment la Ligue nationale de hockey se \ndisputent la Coupe Stanley, donnée en 1892 \npar lord Stanley, gouverneur général du Canada. \nLa Coupe Clarkson, créée en 2005 par Adrienne \nClarkson, la 26e gouverneure générale (et la \npremière d’origine asiatique), est décernée aux \néquipes de hockey féminin. Beaucoup de jeunes \nCanadiens jouent au hockey dans une ligue, à \nl’école ou dans les rues peu passantes (hockey \nde ruelle ou de rue) et assistent à des parties de \nhockey sur glace avec leurs parents. Les enfants \ncanadiens collectionnent les cartes de hockey \ndepuis de nombreuses générations.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.892
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.le_guide_presente_le_hockey_comme_le_sport_de_spectacle_favori_des_canadiens_et_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "Le guide présente le hockey comme le sport de spectacle favori des Canadiens et comme le sport d’hiver national.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 112,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0002",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Il indique que le hockey sur glace a vu le jour au Canada au XIXe siècle.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 8; Full same-page PDF text block(s): 8",
+        "exact_evidence_excerpt": "Le hockey, sport de spectacle favori des \nCanadiens, est considéré comme le sport d’hiver \nnational. Le hockey sur glace a vu le jour au \nCanada au dix-neuvième siècle. Les équipes \nqui forment la Ligue nationale de hockey se \ndisputent la Coupe Stanley, donnée en 1892 \npar lord Stanley, gouverneur général du Canada. \nLa Coupe Clarkson, créée en 2005 par Adrienne \nClarkson, la 26e gouverneure générale (et la \npremière d’origine asiatique), est décernée aux \néquipes de hockey féminin. Beaucoup de jeunes \nCanadiens jouent au hockey dans une ligue, à \nl’école ou dans les rues peu passantes (hockey \nde ruelle ou de rue) et assistent à des parties de \nhockey sur glace avec leurs parents. Les enfants \ncanadiens collectionnent les cartes de hockey \ndepuis de nombreuses générations.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.746
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.il_indique_que_le_hockey_sur_glace_a_vu_le_jour_au_canada_au_xixe_siecle",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "Il indique que le hockey sur glace a vu le jour au Canada au XIXe siècle.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 73,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0003",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Les équipes de la Ligue nationale de hockey se disputent la Coupe Stanley, donnée en 1892 par lord Stanley, gouverneur général du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 8; Full same-page PDF text block(s): 8",
+        "exact_evidence_excerpt": "Le hockey, sport de spectacle favori des \nCanadiens, est considéré comme le sport d’hiver \nnational. Le hockey sur glace a vu le jour au \nCanada au dix-neuvième siècle. Les équipes \nqui forment la Ligue nationale de hockey se \ndisputent la Coupe Stanley, donnée en 1892 \npar lord Stanley, gouverneur général du Canada. \nLa Coupe Clarkson, créée en 2005 par Adrienne \nClarkson, la 26e gouverneure générale (et la \npremière d’origine asiatique), est décernée aux \néquipes de hockey féminin. Beaucoup de jeunes \nCanadiens jouent au hockey dans une ligue, à \nl’école ou dans les rues peu passantes (hockey \nde ruelle ou de rue) et assistent à des parties de \nhockey sur glace avec leurs parents. Les enfants \ncanadiens collectionnent les cartes de hockey \ndepuis de nombreuses générations.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.les_equipes_de_la_ligue_nationale_de_hockey_se_disputent_la_coupe_stanley_donnee",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "Les équipes de la Ligue nationale de hockey se disputent la Coupe Stanley, donnée en 1892 par lord Stanley, gouverneur général du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 137,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0004",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "La Coupe Clarkson, créée en 2005 par Adrienne Clarkson, 26e gouverneure générale et première personne d’origine asiatique à occuper ce poste, est décernée aux équipes de hockey féminin.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 8; Full same-page PDF text block(s): 8",
+        "exact_evidence_excerpt": "Le hockey, sport de spectacle favori des \nCanadiens, est considéré comme le sport d’hiver \nnational. Le hockey sur glace a vu le jour au \nCanada au dix-neuvième siècle. Les équipes \nqui forment la Ligue nationale de hockey se \ndisputent la Coupe Stanley, donnée en 1892 \npar lord Stanley, gouverneur général du Canada. \nLa Coupe Clarkson, créée en 2005 par Adrienne \nClarkson, la 26e gouverneure générale (et la \npremière d’origine asiatique), est décernée aux \néquipes de hockey féminin. Beaucoup de jeunes \nCanadiens jouent au hockey dans une ligue, à \nl’école ou dans les rues peu passantes (hockey \nde ruelle ou de rue) et assistent à des parties de \nhockey sur glace avec leurs parents. Les enfants \ncanadiens collectionnent les cartes de hockey \ndepuis de nombreuses générations.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.852
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.la_coupe_clarkson_creee_en_2005_par_adrienne_clarkson_26e_gouverneure_generale_e",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "La Coupe Clarkson, créée en 2005 par Adrienne Clarkson, 26e gouverneure générale et première personne d’origine asiatique à occuper ce poste, est décernée aux équipes de hockey féminin.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 185,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0005",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide décrit aussi la place du hockey dans la vie de nombreux jeunes Canadiens : ils jouent dans une ligue, à l’école ou dans les rues peu passantes (hockey de ruelle ou de rue), assistent à des parties avec leurs parents et collectionnent des cartes de hockey depuis de nombreuses générations.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 8; Full same-page PDF text block(s): 8",
+        "exact_evidence_excerpt": "Le hockey, sport de spectacle favori des \nCanadiens, est considéré comme le sport d’hiver \nnational. Le hockey sur glace a vu le jour au \nCanada au dix-neuvième siècle. Les équipes \nqui forment la Ligue nationale de hockey se \ndisputent la Coupe Stanley, donnée en 1892 \npar lord Stanley, gouverneur général du Canada. \nLa Coupe Clarkson, créée en 2005 par Adrienne \nClarkson, la 26e gouverneure générale (et la \npremière d’origine asiatique), est décernée aux \néquipes de hockey féminin. Beaucoup de jeunes \nCanadiens jouent au hockey dans une ligue, à \nl’école ou dans les rues peu passantes (hockey \nde ruelle ou de rue) et assistent à des parties de \nhockey sur glace avec leurs parents. Les enfants \ncanadiens collectionnent les cartes de hockey \ndepuis de nombreuses générations.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.831
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.le_guide_decrit_aussi_la_place_du_hockey_dans_la_vie_de_nombreux_jeunes_canadien",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "Le guide décrit aussi la place du hockey dans la vie de nombreux jeunes Canadiens : ils jouent dans une ligue, à l’école ou dans les rues peu passantes (hockey de ruelle ou de rue), assistent à des parties avec leurs parents et collectionnent des cartes de hockey depuis de nombreuses générations.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Long claim has multiple clauses or contextual framing; do not auto-generate without editorial segmentation.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 297,
+        "rationale": "Long claim has multiple clauses or contextual framing; do not auto-generate without editorial segmentation."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0006",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide désigne le football canadien comme le deuxième sport le plus populaire.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "Le jeu de football canadien est le deuxième sport \nle plus populaire (voir p. 26). Le curling, jeu sur \nglace introduit par les pionniers écossais, est \négalement populaire. Le jeu de la crosse, sport \nancien joué à l’origine par les Autochtones, est \nle sport officiel de l’été. Le soccer, quant à lui, \ncompte plus de joueurs inscrits que toute autre \nactivité sportive au Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.832
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.le_guide_designe_le_football_canadien_comme_le_deuxieme_sport_le_plus_populaire",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "Le guide désigne le football canadien comme le deuxième sport le plus populaire.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 80,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0007",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Il ajoute que le curling, jeu sur glace introduit par les pionniers écossais, est également populaire",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "Le jeu de football canadien est le deuxième sport \nle plus populaire (voir p. 26). Le curling, jeu sur \nglace introduit par les pionniers écossais, est \négalement populaire. Le jeu de la crosse, sport \nancien joué à l’origine par les Autochtones, est \nle sport officiel de l’été. Le soccer, quant à lui, \ncompte plus de joueurs inscrits que toute autre \nactivité sportive au Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.91
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.il_ajoute_que_le_curling_jeu_sur_glace_introduit_par_les_pionniers_ecossais_est_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "Il ajoute que le curling, jeu sur glace introduit par les pionniers écossais, est également populaire",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 101,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0008",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "que la crosse, sport ancien joué à l’origine par les Autochtones, est le sport officiel de l’été",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "Le jeu de football canadien est le deuxième sport \nle plus populaire (voir p. 26). Le curling, jeu sur \nglace introduit par les pionniers écossais, est \négalement populaire. Le jeu de la crosse, sport \nancien joué à l’origine par les Autochtones, est \nle sport officiel de l’été. Le soccer, quant à lui, \ncompte plus de joueurs inscrits que toute autre \nactivité sportive au Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.que_la_crosse_sport_ancien_joue_a_lorigine_par_les_autochtones_est_le_sport_offi",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "que la crosse, sport ancien joué à l’origine par les Autochtones, est le sport officiel de l’été",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 96,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0009",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "et que le soccer compte plus de joueurs inscrits que toute autre activité sportive au Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "PDF page 39, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "Le jeu de football canadien est le deuxième sport \nle plus populaire (voir p. 26). Le curling, jeu sur \nglace introduit par les pionniers écossais, est \négalement populaire. Le jeu de la crosse, sport \nancien joué à l’origine par les Autochtones, est \nle sport officiel de l’été. Le soccer, quant à lui, \ncompte plus de joueurs inscrits que toute autre \nactivité sportive au Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-058.et_que_le_soccer_compte_plus_de_joueurs_inscrits_que_toute_autre_activite_sporti",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "et que le soccer compte plus de joueurs inscrits que toute autre activité sportive au Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 93,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-058-0011",
+      "candidate_id": null,
+      "unit_id": "LU-058",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "les Canadiens de Montréal comme champions de la Coupe Stanley en 1978.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 39,
+        "physical_pdf_page": 39,
+        "source_block": "Printed caption — Canadiens de Montréal — Coupe Stanley; Full same-page PDF text block(s): 0",
+        "exact_evidence_excerpt": "Les Canadiens de \nMontréal, champions \nde la Coupe Stanley, en \n1978",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "Caption text is printed in the same-language source PDF and was checked against the rendered page image.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": null
+      },
+      "temporal_scope": "Caption wording in the 2021 guide.",
+      "qualifier_or_scope": "Caption fact only; no additional identity, event or context is inferred from the photograph.",
+      "candidate_type": "printed_caption",
+      "concept_key": "lu-058.la_legende_imprimee_identifie_les_canadiens_de_montreal_comme_champions_de_la_co",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-058.md",
+        "summary_sha256": "d7a3f48467c47360ea457398716eeddaa81a37e90757813321ba2f66dbe3c0f1",
+        "coverage_statement": "La légende imprimée identifie les Canadiens de Montréal comme champions de la Coupe Stanley en 1978.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 70,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "39",
+    "verified_source_content_printed_pages": "39"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

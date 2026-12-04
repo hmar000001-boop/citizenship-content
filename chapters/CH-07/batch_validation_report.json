@@ -1,0 +1,56 @@
+{
+  "batch_id": "CH-07",
+  "status": "PASS",
+  "checks": {
+    "new_en_questions_53": true,
+    "new_fr_questions_43": true,
+    "en_types_37_16": true,
+    "fr_types_30_13": true,
+    "all_eligible_fact_ids_linked": true,
+    "all_manual_only_not_generated": true,
+    "no_duplicate_new_question_ids": true,
+    "every_question_exactly_4_options_or_tf": true,
+    "correct_option_consistent": true,
+    "learner_no_answer_leaks": true,
+    "pair_count_41": true,
+    "all_pair_qids_exist": true,
+    "answer_letter_percentages_in_range": true,
+    "tf_balance_within_1": true,
+    "no_mcq_key_run_over_3": true,
+    "true_false_balanced_batch_en": true,
+    "true_false_balanced_batch_fr": true
+  },
+  "check_count": 17,
+  "new_questions": {
+    "en": 53,
+    "fr": 43
+  },
+  "existing_pilot_questions_retained": {
+    "en": 4,
+    "fr": 3
+  },
+  "eligible_facts": {
+    "en": 59,
+    "fr": 49,
+    "total": 108
+  },
+  "newly_represented_fact_ids": {
+    "en": 55,
+    "fr": 46,
+    "total": 101
+  },
+  "bilingual_question_pairs": 41,
+  "bilingual_unpaired": {
+    "en": 16,
+    "fr": 5
+  },
+  "deferred_reviews": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor plausibility/collision",
+    "human editorial review",
+    "final global format allocation",
+    "study prompts",
+    "practice exams"
+  ]
+}

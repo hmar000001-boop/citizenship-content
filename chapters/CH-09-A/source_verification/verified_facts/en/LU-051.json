@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-051",
+  "chapter_id": "CH-09",
+  "language": "en",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 4,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-EN-LU-051-0001",
+      "candidate_id": null,
+      "unit_id": "LU-051",
+      "chapter_id": "CH-09",
+      "language": "en",
+      "claim_text_source_language": "The guide says that the lily flower known as the fleur-de-lys is traditionally said to have been adopted by the French king in the year 496.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 19; Full same-page PDF text block(s): 18,19",
+        "exact_evidence_excerpt": "The fleur-de-lys\nIt is said that the lily flower (“fleur-de-lys”) was \nadopted by the French king in the year 496. It \nbecame the symbol of French royalty for more than \n1,000 years, including the colony of New France. \nRevived at Confederation, the fleur-de-lys was \nincluded in the Canadian Red Ensign. In 1948 \nQuebec adopted its own flag, based on the Cross \nand the fleur-de-lys (see p. 47).",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.836
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-051.the_guide_says_that_the_lily_flower_known_as_the_fleur_de_lys_is_traditionally_s",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-051.md",
+        "summary_sha256": "2cf8f207a4560e93d91e13ee32e52072f0207f62748d3c3793ea28146e77b952",
+        "coverage_statement": "The guide says that the lily flower known as the fleur-de-lys is traditionally said to have been adopted by the French king in the year 496.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 140,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-051-0002",
+      "candidate_id": null,
+      "unit_id": "LU-051",
+      "chapter_id": "CH-09",
+      "language": "en",
+      "claim_text_source_language": "It describes the fleur-de-lys as a symbol of French royalty for more than 1,000 years, including during the period of New France.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 19; Full same-page PDF text block(s): 18,19",
+        "exact_evidence_excerpt": "The fleur-de-lys\nIt is said that the lily flower (“fleur-de-lys”) was \nadopted by the French king in the year 496. It \nbecame the symbol of French royalty for more than \n1,000 years, including the colony of New France. \nRevived at Confederation, the fleur-de-lys was \nincluded in the Canadian Red Ensign. In 1948 \nQuebec adopted its own flag, based on the Cross \nand the fleur-de-lys (see p. 47).",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.861
+      },
+      "temporal_scope": "As stated in the 2021 guide; not refreshed to current conditions.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-051.it_describes_the_fleur_de_lys_as_a_symbol_of_french_royalty_for_more_than_1_000_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-051.md",
+        "summary_sha256": "2cf8f207a4560e93d91e13ee32e52072f0207f62748d3c3793ea28146e77b952",
+        "coverage_statement": "It describes the fleur-de-lys as a symbol of French royalty for more than 1,000 years, including during the period of New France.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 129,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-051-0003",
+      "candidate_id": null,
+      "unit_id": "LU-051",
+      "chapter_id": "CH-09",
+      "language": "en",
+      "claim_text_source_language": "The guide says the emblem was revived at Confederation and included in the Canadian Red Ensign.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 19; Full same-page PDF text block(s): 18,19",
+        "exact_evidence_excerpt": "The fleur-de-lys\nIt is said that the lily flower (“fleur-de-lys”) was \nadopted by the French king in the year 496. It \nbecame the symbol of French royalty for more than \n1,000 years, including the colony of New France. \nRevived at Confederation, the fleur-de-lys was \nincluded in the Canadian Red Ensign. In 1948 \nQuebec adopted its own flag, based on the Cross \nand the fleur-de-lys (see p. 47).",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.864
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-051.the_guide_says_the_emblem_was_revived_at_confederation_and_included_in_the_canad",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-051.md",
+        "summary_sha256": "2cf8f207a4560e93d91e13ee32e52072f0207f62748d3c3793ea28146e77b952",
+        "coverage_statement": "The guide says the emblem was revived at Confederation and included in the Canadian Red Ensign.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 95,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-051-0004",
+      "candidate_id": null,
+      "unit_id": "LU-051",
+      "chapter_id": "CH-09",
+      "language": "en",
+      "claim_text_source_language": "In 1948, Quebec adopted its own flag based on the Cross and the fleur-de-lys.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 19; Full same-page PDF text block(s): 18,19",
+        "exact_evidence_excerpt": "The fleur-de-lys\nIt is said that the lily flower (“fleur-de-lys”) was \nadopted by the French king in the year 496. It \nbecame the symbol of French royalty for more than \n1,000 years, including the colony of New France. \nRevived at Confederation, the fleur-de-lys was \nincluded in the Canadian Red Ensign. In 1948 \nQuebec adopted its own flag, based on the Cross \nand the fleur-de-lys (see p. 47).",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-051.in_1948_quebec_adopted_its_own_flag_based_on_the_cross_and_the_fleur_de_lys",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-051.md",
+        "summary_sha256": "2cf8f207a4560e93d91e13ee32e52072f0207f62748d3c3793ea28146e77b952",
+        "coverage_statement": "In 1948, Quebec adopted its own flag based on the Cross and the fleur-de-lys.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 77,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "38",
+    "verified_source_content_printed_pages": "38"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

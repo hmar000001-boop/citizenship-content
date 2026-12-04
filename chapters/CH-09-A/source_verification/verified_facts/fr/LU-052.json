@@ -1,0 +1,455 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-052",
+  "chapter_id": "CH-09",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 6,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-052-0001",
+      "candidate_id": null,
+      "unit_id": "LU-052",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide indique que le nouveau drapeau canadien a été hissé pour la première fois en 1965.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 13; Full same-page PDF text block(s): 13",
+        "exact_evidence_excerpt": "Un nouveau drapeau canadien a été hissé pour \nla première fois en 1965. Le motif rouge-blanc-\nrouge s’inspire du drapeau du Collège militaire \nroyal de Kingston, fondé en 1876. Le rouge et \nle blanc sont les couleurs de la France et de \nl’Angleterre depuis le Moyen Âge et les couleurs \nnationales du Canada depuis 1921. Le drapeau \nde l’Union Jack est notre drapeau royal officiel. Le \nRed Ensign canadien a été le drapeau canadien \npendant environ 100 ans. Les provinces et les \nterritoires ont aussi des drapeaux qui expriment \nleurs traditions distinctes.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.852
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-052.le_guide_indique_que_le_nouveau_drapeau_canadien_a_ete_hisse_pour_la_premiere_fo",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-052.md",
+        "summary_sha256": "eac37beab3009ba6ab908d4da6c8d4e49773b271536165d58f7dca74f63bee61",
+        "coverage_statement": "Le guide indique que le nouveau drapeau canadien a été hissé pour la première fois en 1965.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 91,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-052-0002",
+      "candidate_id": null,
+      "unit_id": "LU-052",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Il explique que le motif rouge-blanc-rouge s’inspire du drapeau du Collège militaire royal de Kingston, fondé en 1876.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 13; Full same-page PDF text block(s): 13",
+        "exact_evidence_excerpt": "Un nouveau drapeau canadien a été hissé pour \nla première fois en 1965. Le motif rouge-blanc-\nrouge s’inspire du drapeau du Collège militaire \nroyal de Kingston, fondé en 1876. Le rouge et \nle blanc sont les couleurs de la France et de \nl’Angleterre depuis le Moyen Âge et les couleurs \nnationales du Canada depuis 1921. Le drapeau \nde l’Union Jack est notre drapeau royal officiel. Le \nRed Ensign canadien a été le drapeau canadien \npendant environ 100 ans. Les provinces et les \nterritoires ont aussi des drapeaux qui expriment \nleurs traditions distinctes.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.927
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-052.il_explique_que_le_motif_rouge_blanc_rouge_sinspire_du_drapeau_du_college_milita",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-052.md",
+        "summary_sha256": "eac37beab3009ba6ab908d4da6c8d4e49773b271536165d58f7dca74f63bee61",
+        "coverage_statement": "Il explique que le motif rouge-blanc-rouge s’inspire du drapeau du Collège militaire royal de Kingston, fondé en 1876.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 118,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-052-0003",
+      "candidate_id": null,
+      "unit_id": "LU-052",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le rouge et le blanc sont présentés comme les couleurs de la France et de l’Angleterre depuis le Moyen Âge et comme les couleurs nationales du Canada depuis 1921.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 13; Full same-page PDF text block(s): 13",
+        "exact_evidence_excerpt": "Un nouveau drapeau canadien a été hissé pour \nla première fois en 1965. Le motif rouge-blanc-\nrouge s’inspire du drapeau du Collège militaire \nroyal de Kingston, fondé en 1876. Le rouge et \nle blanc sont les couleurs de la France et de \nl’Angleterre depuis le Moyen Âge et les couleurs \nnationales du Canada depuis 1921. Le drapeau \nde l’Union Jack est notre drapeau royal officiel. Le \nRed Ensign canadien a été le drapeau canadien \npendant environ 100 ans. Les provinces et les \nterritoires ont aussi des drapeaux qui expriment \nleurs traditions distinctes.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.918
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-052.le_rouge_et_le_blanc_sont_presentes_comme_les_couleurs_de_la_france_et_de_langle",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-052.md",
+        "summary_sha256": "eac37beab3009ba6ab908d4da6c8d4e49773b271536165d58f7dca74f63bee61",
+        "coverage_statement": "Le rouge et le blanc sont présentés comme les couleurs de la France et de l’Angleterre depuis le Moyen Âge et comme les couleurs nationales du Canada depuis 1921.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 162,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-052-0004",
+      "candidate_id": null,
+      "unit_id": "LU-052",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Le guide désigne l’Union Jack comme le drapeau royal officiel du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 13; Full same-page PDF text block(s): 13",
+        "exact_evidence_excerpt": "Un nouveau drapeau canadien a été hissé pour \nla première fois en 1965. Le motif rouge-blanc-\nrouge s’inspire du drapeau du Collège militaire \nroyal de Kingston, fondé en 1876. Le rouge et \nle blanc sont les couleurs de la France et de \nl’Angleterre depuis le Moyen Âge et les couleurs \nnationales du Canada depuis 1921. Le drapeau \nde l’Union Jack est notre drapeau royal officiel. Le \nRed Ensign canadien a été le drapeau canadien \npendant environ 100 ans. Les provinces et les \nterritoires ont aussi des drapeaux qui expriment \nleurs traditions distinctes.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.854
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-052.le_guide_designe_lunion_jack_comme_le_drapeau_royal_officiel_du_canada",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-052.md",
+        "summary_sha256": "eac37beab3009ba6ab908d4da6c8d4e49773b271536165d58f7dca74f63bee61",
+        "coverage_statement": "Le guide désigne l’Union Jack comme le drapeau royal officiel du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 72,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-052-0005",
+      "candidate_id": null,
+      "unit_id": "LU-052",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Il indique que le Red Ensign canadien a servi de drapeau canadien pendant environ 100 ans et que les provinces et les territoires ont aussi des drapeaux qui expriment leurs traditions distinctes.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 13; Full same-page PDF text block(s): 13",
+        "exact_evidence_excerpt": "Un nouveau drapeau canadien a été hissé pour \nla première fois en 1965. Le motif rouge-blanc-\nrouge s’inspire du drapeau du Collège militaire \nroyal de Kingston, fondé en 1876. Le rouge et \nle blanc sont les couleurs de la France et de \nl’Angleterre depuis le Moyen Âge et les couleurs \nnationales du Canada depuis 1921. Le drapeau \nde l’Union Jack est notre drapeau royal officiel. Le \nRed Ensign canadien a été le drapeau canadien \npendant environ 100 ans. Les provinces et les \nterritoires ont aussi des drapeaux qui expriment \nleurs traditions distinctes.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.898
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-052.il_indique_que_le_red_ensign_canadien_a_servi_de_drapeau_canadien_pendant_enviro",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-052.md",
+        "summary_sha256": "eac37beab3009ba6ab908d4da6c8d4e49773b271536165d58f7dca74f63bee61",
+        "coverage_statement": "Il indique que le Red Ensign canadien a servi de drapeau canadien pendant environ 100 ans et que les provinces et les territoires ont aussi des drapeaux qui expriment leurs traditions distinctes.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 195,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-052-0006",
+      "candidate_id": null,
+      "unit_id": "LU-052",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Une légende en marge ajoute que le Red Ensign a servi de drapeau national pendant 100 ans et qu’il est porté officiellement par les anciens combattants depuis 2005.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 38,
+        "physical_pdf_page": 38,
+        "source_block": "PDF page 38, text block 1; Full same-page PDF text block(s): 1",
+        "exact_evidence_excerpt": "Le Red Ensign canadien a \nservi de drapeau national \npendant 100 ans, et il est \nporté officiellement par \nles anciens combattants \ndepuis 2005",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.856
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-052.une_legende_en_marge_ajoute_que_le_red_ensign_a_servi_de_drapeau_national_pendan",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-052.md",
+        "summary_sha256": "eac37beab3009ba6ab908d4da6c8d4e49773b271536165d58f7dca74f63bee61",
+        "coverage_statement": "Une légende en marge ajoute que le Red Ensign a servi de drapeau national pendant 100 ans et qu’il est porté officiellement par les anciens combattants depuis 2005.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 164,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "38",
+    "verified_source_content_printed_pages": "38"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

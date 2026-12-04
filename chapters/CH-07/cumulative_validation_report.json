@@ -1,0 +1,515 @@
+{
+  "checkpoint_id": "CCKB-RELEASE-3-CHAPTER-CHECKPOINT-THROUGH-CH-06-B-2026-12-03",
+  "status": "DRAFT_REQUIRES_NEXT_REVIEW",
+  "source_input": {
+    "release": "CCKB-RELEASE-2.1-2026-12-02",
+    "archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+    "source_pdfs": {
+      "SRC-EN-2021-01": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+      "SRC-FR-2021-01": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+    }
+  },
+  "inventory": {
+    "verified_facts": 1859,
+    "eligible_facts": 1641,
+    "manual_review_only": 218,
+    "disposition_coverage": "100%"
+  },
+  "generated_questions": {
+    "en": 564,
+    "fr": 537,
+    "total": 1101,
+    "represented_eligible_facts": 1114,
+    "coverage_percent": 67.89
+  },
+  "chapter_coverage": {
+    "CH-01": {
+      "questions_en": 9,
+      "questions_fr": 8
+    },
+    "CH-02": {
+      "questions_en": 24,
+      "questions_fr": 23
+    },
+    "CH-03": {
+      "questions_en": 33,
+      "questions_fr": 31,
+      "eligible_en_represented": "33/33",
+      "eligible_fr_represented": "31/34"
+    },
+    "CH-04-B": {
+      "questions_en": 72,
+      "questions_fr": 70,
+      "eligible_en_represented": "75/75",
+      "eligible_fr_represented": "73/73"
+    },
+    "CH-04-C": {
+      "questions_en": 72,
+      "questions_fr": 72,
+      "eligible_en_represented": "73/73",
+      "eligible_fr_represented": "73/73",
+      "direct_bilingual_pairs": 71
+    },
+    "CH-04-D": {
+      "questions_en": 63,
+      "questions_fr": 58,
+      "eligible_en_represented": "64/64",
+      "eligible_fr_represented": "59/59",
+      "direct_bilingual_pairs": 57,
+      "non_parallel_en": 6,
+      "non_parallel_fr": 1,
+      "manual_review_only_en": 1,
+      "manual_review_only_fr": 7
+    },
+    "CH-05-A": {
+      "questions_en": 35,
+      "questions_fr": 35,
+      "eligible_en_represented": "35/35",
+      "eligible_fr_represented": "35/35",
+      "direct_bilingual_pairs": 34,
+      "unpaired_en": 1,
+      "unpaired_fr": 1,
+      "manual_review_only_en": 2,
+      "manual_review_only_fr": 2
+    },
+    "CH-05-B": {
+      "questions_en": 80,
+      "questions_fr": 74,
+      "eligible_en_represented": "80/80",
+      "eligible_fr_represented": "74/74",
+      "direct_bilingual_pairs": 74,
+      "unpaired_en": 6,
+      "unpaired_fr": 0,
+      "manual_review_only_en": 1,
+      "manual_review_only_fr": 7
+    },
+    "CH-06-A": {
+      "questions_en": 27,
+      "questions_fr": 21,
+      "eligible_en_represented": "27/27",
+      "eligible_fr_represented": "21/21",
+      "direct_bilingual_pairs": 20,
+      "unpaired_en": 7,
+      "unpaired_fr": 1,
+      "manual_review_only_en": 5,
+      "manual_review_only_fr": 8
+    },
+    "CH-06-B": {
+      "questions_en": 13,
+      "questions_fr": 14,
+      "eligible_en_represented": "13/13",
+      "eligible_fr_represented": "14/14",
+      "direct_bilingual_pairs": 12,
+      "unpaired_en": 1,
+      "unpaired_fr": 2,
+      "manual_review_only_en": 7,
+      "manual_review_only_fr": 4
+    }
+  },
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 564,
+      "mcq": 398,
+      "true_false": 166,
+      "mcq_percent": 70.57,
+      "true_false_percent": 29.43,
+      "true_false_answers": {
+        "FALSE": 83,
+        "TRUE": 83
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 101,
+        "B": 99,
+        "C": 99,
+        "D": 99
+      },
+      "correct_option_percentages": {
+        "A": 25.38,
+        "B": 24.87,
+        "C": 24.87,
+        "D": 24.87
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 537,
+      "mcq": 379,
+      "true_false": 158,
+      "mcq_percent": 70.58,
+      "true_false_percent": 29.42,
+      "true_false_answers": {
+        "FALSE": 79,
+        "TRUE": 79
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 96,
+        "B": 95,
+        "C": 94,
+        "D": 94
+      },
+      "correct_option_percentages": {
+        "A": 25.33,
+        "B": 25.07,
+        "C": 24.8,
+        "D": 24.8
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "automated_checks": {
+    "source_archive_integrity": "PASS_INHERITED_FROM_VERIFIED_PREFLIGHT",
+    "source_pdf_hashes": "PASS_INHERITED_FROM_VERIFIED_PREFLIGHT",
+    "fact_ledger_1859_unique_records": "PASS",
+    "manual_review_218_excluded": "PASS",
+    "question_ids_unique": "PASS",
+    "one_tested_fact_per_question_per_language": "PASS",
+    "question_fact_links_resolve": "PASS",
+    "distractor_support_facts_exist_and_not_manual": "PASS",
+    "mcq_four_A_to_D_options": "PASS",
+    "correct_answer_maps_to_option": "PASS",
+    "tf_false_items_have_single_element_and_correction": "PASS",
+    "true_false_balance_within_one_per_language": "PASS",
+    "correct_option_position_22_to_28_percent": "PASS",
+    "maximum_correct_letter_run_three": "PASS",
+    "learner_export_whitelist": "PASS",
+    "learner_answer_leak_scan": "PASS",
+    "chapter_03_candidate_attribution_scan": "PASS",
+    "chapter_03_layout_reference_scan": "PASS",
+    "chapter_03_source_provenance": "PASS",
+    "chapter_03_fact_disposition_coverage": "PASS",
+    "zip_integrity_and_sidecar": "PASS",
+    "ch04_b_source_hashes": "PASS",
+    "ch04_b_fact_coverage": "PASS",
+    "ch04_b_caption_and_list_mcq_only": "PASS",
+    "ch04_b_distractor_evidence": "PASS",
+    "ch04_b_provenance": "PASS",
+    "ch04_b_answer_distribution": "PASS",
+    "ch04_b_learner_export_whitelist": "PASS",
+    "ch04_c_source_hashes": "PASS",
+    "ch04_c_fact_coverage": "PASS",
+    "ch04_c_caption_and_list_mcq_only": "PASS",
+    "ch04_c_distractor_evidence": "PASS",
+    "ch04_c_provenance": "PASS",
+    "ch04_c_answer_distribution": "PASS",
+    "ch04_c_learner_export_whitelist": "PASS",
+    "pilot_source_link_correction_q0058_q0060": "PASS",
+    "cumulative_mcq_positions_after_ch04_c": "PASS",
+    "cumulative_tf_balance_after_ch04_c": "PASS",
+    "ch04_d_source_archive_sha256": "PASS",
+    "ch04_d_source_pdf_hashes": "PASS",
+    "ch04_d_lesson_fact_inventory": "PASS",
+    "ch04_d_eligible_fact_coverage": "PASS",
+    "ch04_d_manual_review_exclusion": "PASS",
+    "ch04_d_mcq_and_tf_structure": "PASS",
+    "ch04_d_caption_and_list_mcq_only": "PASS",
+    "ch04_d_option_evidence": "PASS",
+    "ch04_d_bilingual_alignment": "PASS",
+    "ch04_d_visual_inspection": "PASS",
+    "cumulative_mcq_positions_after_ch04_d": "PASS",
+    "cumulative_tf_balance_after_ch04_d": "PASS",
+    "cumulative_max_answer_run_after_ch04_d": "PASS",
+    "ch05_a_source_archive_sha256": "PASS",
+    "ch05_a_source_pdf_hashes": "PASS",
+    "ch05_a_lesson_records_37_each": "PASS",
+    "ch05_a_eligible_fact_ids_35_each": "PASS",
+    "ch05_a_all_eligible_facts_have_one_tested_question": "PASS",
+    "ch05_a_manual_review_only_excluded": "PASS",
+    "ch05_a_question_ids_unique": "PASS",
+    "ch05_a_exact_format_25_mcq_10_tf_each": "PASS",
+    "ch05_a_new_tf_answers_balanced_5_5": "PASS",
+    "ch05_a_mcq_four_distinct_options": "PASS",
+    "ch05_a_correct_key_maps_to_correct_answer": "PASS",
+    "ch05_a_false_tf_items_have_correction": "PASS",
+    "ch05_a_list_and_caption_facts_mcq_only": "PASS",
+    "ch05_a_distractors_from_eligible_same_language_facts": "PASS",
+    "ch05_a_four_option_evidence_entries_per_mcq": "PASS",
+    "ch05_a_bilingual_direct_question_pairs_34": "PASS",
+    "ch05_a_bilingual_unpaired_items_2": "PASS",
+    "ch05_a_bilingual_fact_alignments_36": "PASS",
+    "ch05_a_learner_export_whitelist": "PASS",
+    "ch05_a_answer_keys_separate": "PASS",
+    "ch05_a_question_fact_links_resolve": "PASS",
+    "ch05_a_coverage_register_reconciles": "PASS",
+    "ch05_a_source_page_images_present": "PASS",
+    "ch05_a_source_page_provenance": "PASS",
+    "ch05_a_cumulative_answer_positions_22_28_percent": "PASS",
+    "ch05_a_cumulative_tf_balance_within_one": "PASS",
+    "ch05_a_cumulative_max_correct_letter_run_le_3": "PASS",
+    "ch05_a_cumulative_fact_coverage_885": "PASS",
+    "ch05_a_prior_chapter_folders_preserved": "PASS",
+    "cumulative_mcq_positions_after_ch05_a": "PASS",
+    "cumulative_tf_balance_after_ch05_a": "PASS",
+    "ch05_b_source_archive_sha256": "PASS",
+    "ch05_b_source_pdf_hashes": "PASS",
+    "ch05_b_lesson_record_counts_81_each": "PASS",
+    "ch05_b_eligible_fact_counts_80_en_74_fr": "PASS",
+    "ch05_b_manual_review_only_excluded": "PASS",
+    "ch05_b_each_eligible_fact_has_exactly_one_tested_question": "PASS",
+    "ch05_b_question_ids_unique": "PASS",
+    "ch05_b_expected_question_format_counts": "PASS",
+    "ch05_b_new_tf_answer_keys_balanced": "PASS",
+    "ch05_b_mcq_four_distinct_options": "PASS",
+    "ch05_b_correct_answer_matches_correct_option": "PASS",
+    "ch05_b_false_tf_items_have_specific_corrections": "PASS",
+    "ch05_b_list_and_caption_facts_mcq_only": "PASS",
+    "ch05_b_tf_items_use_unrestricted_facts_only": "PASS",
+    "ch05_b_distractors_from_same_language_eligible_facts": "PASS",
+    "ch05_b_four_option_evidence_entries_per_mcq": "PASS",
+    "ch05_b_bilingual_fact_alignment_81_concepts": "PASS",
+    "ch05_b_bilingual_question_alignment_74_pairs_and_6_unpaired": "PASS",
+    "ch05_b_learner_export_whitelist": "PASS",
+    "ch05_b_answer_keys_separate": "PASS",
+    "ch05_b_source_page_provenance_25_to_27": "PASS",
+    "ch05_b_source_page_images_present": "PASS",
+    "ch05_b_caption_claim_overrides_are_complete_and_attributed": "PASS",
+    "ch05_b_question_fact_links_resolve": "PASS",
+    "ch05_b_coverage_register_reconciles": "PASS",
+    "ch05_b_cumulative_question_totals_524_502": "PASS",
+    "ch05_b_cumulative_fact_coverage_1039": "PASS",
+    "ch05_b_cumulative_mcq_positions_22_to_28_percent": "PASS",
+    "ch05_b_cumulative_tf_balance_within_one": "PASS",
+    "ch05_b_cumulative_max_answer_key_run_le_3": "PASS",
+    "ch05_b_prior_chapter_folders_preserved": "PASS",
+    "ch06_a_source_archive_hash": "PASS",
+    "ch06_a_source_pdf_hashes": "PASS",
+    "ch06_a_verified_lesson_fact_inventory_61": "PASS",
+    "ch06_a_eligible_fact_coverage_48_of_48": "PASS",
+    "ch06_a_manual_review_only_excluded_13": "PASS",
+    "ch06_a_question_ids_unique": "PASS",
+    "ch06_a_exact_question_counts_27_en_21_fr": "PASS",
+    "ch06_a_mcq_tf_allocation_19_8_en_15_6_fr": "PASS",
+    "ch06_a_tf_answer_keys_balanced": "PASS",
+    "ch06_a_mcq_options_four_distinct_choices": "PASS",
+    "ch06_a_correct_option_key_consistent": "PASS",
+    "ch06_a_false_tf_statements_have_corrections": "PASS",
+    "ch06_a_list_caption_facts_mcq_only": "PASS",
+    "ch06_a_distractors_supported_by_eligible_same_language_facts": "PASS",
+    "ch06_a_four_option_evidence_per_mcq": "PASS",
+    "ch06_a_bilingual_fact_alignment_32_rows": "PASS",
+    "ch06_a_direct_question_pairs_20_plus_8_unpaired": "PASS",
+    "ch06_a_learner_export_whitelist": "PASS",
+    "ch06_a_answer_keys_separate": "PASS",
+    "ch06_a_source_provenance_pages_28_29": "PASS",
+    "ch06_a_source_page_images_present": "PASS",
+    "ch06_a_duplicate_physical_page_scans_recorded": "PASS",
+    "ch06_a_question_fact_links_resolve": "PASS",
+    "ch06_a_coverage_register_reconciles": "PASS",
+    "ch06_a_cumulative_question_totals_551_523": "PASS",
+    "ch06_a_cumulative_fact_coverage_1087": "PASS",
+    "ch06_a_cumulative_mcq_positions_22_28_percent": "PASS",
+    "ch06_a_cumulative_tf_balance_exact": "PASS",
+    "ch06_a_cumulative_max_answer_run_le_3": "PASS",
+    "ch06_a_prior_chapter_folders_preserved": "PASS",
+    "ch06_b_fact_eligibility_and_counts": "PASS",
+    "ch06_b_all_eligible_fact_ids_generated": "PASS",
+    "ch06_b_manual_only_facts_excluded": "PASS",
+    "ch06_b_mcq_restrictions_respected": "PASS",
+    "ch06_b_bilingual_alignment_reconciles": "PASS",
+    "ch06_b_cumulative_banks_answer_keys_and_exports_reconcile": "PASS",
+    "ch06_b_cumulative_answer_positions_and_tf_balance": "PASS",
+    "ch06_b_duplicate_physical_pages_recorded": "PASS"
+  },
+  "deferred_or_pending": {
+    "independent_critic_and_blind_solve": "DEFERRED_AT_USER_REQUEST",
+    "semantic_collision_review": "DEFERRED_TO_NEXT_REVIEW_PHASE",
+    "human_editorial_review": "NOT_PERFORMED",
+    "global_70_30_reallocation": "PENDING_FULL_BANK",
+    "remaining_chapters": "CH-06-B onward pending",
+    "study_prompts": "PENDING",
+    "20_practice_exams": "PENDING",
+    "global_duplicate_and_ambiguity_review": "PENDING",
+    "final_release_acceptance": "PENDING",
+    "fact_coverage_note": "Some repeated source fact IDs may share question records; eligible fact-ID coverage is tracked independently from question count."
+  },
+  "CH03_source_discrepancies": [
+    {
+      "fact_id": "VF-R2-FR-LU-009-0006",
+      "disposition": "OTHER_DOCUMENTED_REASON",
+      "reason": "Registered claim says the term “peuples autochtones” refers to three groups, but the registered exact evidence excerpt concerns “Indien” and reserve communities."
+    },
+    {
+      "fact_id": "VF-R2.1-FR-LU-013-SPLIT-006",
+      "disposition": "OTHER_DOCUMENTED_REASON",
+      "reason": "Registered French caption claim says United States, while exact French caption excerpt says Canada."
+    },
+    {
+      "fact_id": "VF-R2-FR-LU-012-0003",
+      "disposition": "UNSUITABLE_QUESTION_FORMAT",
+      "reason": "LIST_QUESTION_ONLY fact is a single example, not an enumerated list or grouped set."
+    }
+  ],
+  "review_disclosure": {
+    "automated": "Structural, schema, provenance, count, link, distribution, learner whitelist and answer-key checks were executed programmatically.",
+    "model_assisted": "Source interpretation, item drafting, distractor rationale and language phrasing were model-assisted.",
+    "human": "No human editorial review is claimed."
+  },
+  "latest_batch": "CH-04-B",
+  "latest_batch_results": {
+    "questions_en": 72,
+    "questions_fr": 70,
+    "new_question_total": 142,
+    "newly_represented_fact_ids": 148,
+    "eligible_fact_ids_en": 87,
+    "eligible_fact_ids_fr": 85,
+    "previously_represented_en": 12,
+    "previously_represented_fr": 12,
+    "shared_fact_groups_per_language": 2,
+    "list_only_fact_fr0410_mcq_only": true,
+    "manual_review_facts_excluded": true,
+    "critic_deferred": true,
+    "blind_solve_deferred": true,
+    "human_review": "NOT_PERFORMED"
+  },
+  "cumulative_counts": {
+    "en": 274,
+    "fr": 263,
+    "total": 537,
+    "represented_fact_count": 546,
+    "eligible_fact_count": 1641,
+    "coverage_percent": 33.27
+  },
+  "cumulative_format_distribution": {
+    "en": {
+      "total_questions": 170,
+      "mcq": 122,
+      "true_false": 48,
+      "mcq_percent": 71.76,
+      "true_false_percent": 28.24,
+      "true_false_answers": {
+        "TRUE": 24,
+        "FALSE": 24
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 33,
+        "B": 31,
+        "C": 29,
+        "D": 29
+      },
+      "correct_option_percentages": {
+        "A": 27.05,
+        "B": 25.41,
+        "C": 23.77,
+        "D": 23.77
+      },
+      "max_correct_letter_run": 3,
+      "chapters_represented": {
+        "CH-11": 13,
+        "CH-09": 17,
+        "CH-02": 24,
+        "CH-04": 70,
+        "CH-07": 4,
+        "CH-01": 9,
+        "CH-03": 33
+      }
+    },
+    "fr": {
+      "total_questions": 164,
+      "mcq": 117,
+      "true_false": 47,
+      "mcq_percent": 71.34,
+      "true_false_percent": 28.66,
+      "true_false_answers": {
+        "TRUE": 24,
+        "FALSE": 23
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 30,
+        "B": 29,
+        "C": 29,
+        "D": 29
+      },
+      "correct_option_percentages": {
+        "A": 25.64,
+        "B": 24.79,
+        "C": 24.79,
+        "D": 24.79
+      },
+      "max_correct_letter_run": 2,
+      "chapters_represented": {
+        "CH-11": 14,
+        "CH-02": 23,
+        "CH-09": 17,
+        "CH-04": 68,
+        "CH-07": 3,
+        "CH-01": 8,
+        "CH-03": 31
+      }
+    }
+  },
+  "critic_and_blind_solve": "DEFERRED_BY_USER_REQUEST",
+  "human_editorial_review": "NOT_PERFORMED",
+  "checkpoint_manifest_file_count": "RECOMPUTED_AFTER_PACKAGE",
+  "checkpoint_sha256_note": "The final archive digest is provided in the adjacent .sha256 sidecar; it is not embedded here to avoid a self-referential archive hash.",
+  "batch_validation_report_checks": {
+    "source_archive_hash_matches": true,
+    "source_pdf_hashes_match": true,
+    "previous_question_ids_retained": true,
+    "new_question_ids_unique": true,
+    "cumulative_question_ids_unique": true,
+    "all_new_eligible_fact_ids_covered": true,
+    "manual_review_only_excluded": true,
+    "caption_and_list_restrictions_respected": true,
+    "question_provenance_complete": true,
+    "mcqs_four_distinct_options_one_key": true,
+    "option_level_distractor_evidence_complete": true,
+    "distractor_support_same_language_non_manual": true,
+    "true_false_balance_batch_within_one": true,
+    "false_tf_single_element_and_correction": true,
+    "cumulative_tf_balance_within_one": true,
+    "cumulative_mcq_answer_letters_within_22_28": true,
+    "cumulative_max_answer_letter_run_at_most_three": true,
+    "bilingual_question_alignment_ids_resolve": true,
+    "unpaired_bilingual_questions_explicitly_marked_not_parallel": true,
+    "learner_exports_whitelist_no_answer_metadata": true,
+    "zero_source_attribution_hits_in_learner_text": true,
+    "zero_layout_reference_hits_in_learner_text": true,
+    "visual_source_pages_present": true,
+    "question_fact_links_resolve": true,
+    "all_new_question_sources_resolve": true,
+    "all_new_question_alignments_unique": true
+  },
+  "CH04_C_known_repairs": [
+    {
+      "question_id": "EN-R3-Q0058",
+      "old_fact_id": "VF-WP4-EN-0552",
+      "new_fact_id": "VF-WP4-EN-0551"
+    },
+    {
+      "question_id": "EN-R3-Q0060",
+      "old_fact_id": "VF-WP4-EN-0555",
+      "new_fact_id": "VF-WP4-EN-0554"
+    }
+  ],
+  "known_source_conditions": [
+    "CH-06-A: Physical PDF pages 28 and 29 in both language source PDFs render byte-identically as duplicate scans of the same printed two-page spread; visual inspection recorded at 250 dpi, while fact-level original page-index provenance is preserved."
+  ],
+  "last_updated_batch": "CH-07",
+  "chapter_CH07": {
+    "automated_checks_passed": 17,
+    "automated_checks_total": 17,
+    "new_questions": {
+      "en": 53,
+      "fr": 43
+    },
+    "eligible_facts_represented": 101,
+    "pilot_questions_retained": 7,
+    "bilingual_pairs": 41,
+    "semantic_review": "DEFERRED",
+    "blind_solve": "DEFERRED",
+    "human_review": "NOT_PERFORMED"
+  },
+  "cumulative_question_counts": {
+    "en": 617,
+    "fr": 580,
+    "total": 1197
+  },
+  "cumulative_fact_coverage": {
+    "represented": 1215,
+    "eligible_inventory": 1641,
+    "percent": 74.04
+  }
+}

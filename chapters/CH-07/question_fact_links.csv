@@ -1,0 +1,185 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-R2-EN-LU-045-0013,EN-R3-Q0022,en,TESTED,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0014,EN-R3-Q0022,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0012,EN-R3-Q0022,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0011,EN-R3-Q0022,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0011,EN-R3-Q0027,en,TESTED,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0012,EN-R3-Q0027,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0012,EN-R3-Q0042,en,TESTED,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0011,EN-R3-Q0042,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0014,EN-R3-Q0045,en,TESTED,SRC-EN-2021-01,33,33,,
+VF-R2-EN-LU-045-0011,EN-R3-Q0045,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,,
+VF-R2-FR-LU-045-0011,FR-R3-Q0019,fr,TESTED,SRC-FR-2021-01,33,33,,
+VF-R2-FR-LU-045-0012,FR-R3-Q0019,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,,
+VF-R2-FR-LU-045-0012,FR-R3-Q0025,fr,TESTED,SRC-FR-2021-01,33,33,,
+VF-R2-FR-LU-045-0011,FR-R3-Q0025,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,,
+VF-R2-FR-LU-045-0014,FR-R3-Q0036,fr,TESTED,SRC-FR-2021-01,33,33,,
+VF-R2-FR-LU-045-0011,FR-R3-Q0036,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,,
+VF-R2-EN-LU-041-0001,EN-R3-Q0565,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0001,EN-R3-Q0565,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (Canadians choose representatives for the House of Commons.), not this alternative (Canadians appoint judges to the Supreme Court.)."
+VF-R2-EN-LU-041-0005,EN-R3-Q0566,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0005,EN-R3-Q0566,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (308 electoral districts, also called ridings or constituencies.), not this alternative (208 electoral districts.)."
+VF-R2-EN-LU-041-0006,EN-R3-Q0567,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0006,EN-R3-Q0567,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (By one MP elected by the citizens of that district.), not this alternative (By two MPs appointed by the Governor General.)."
+VF-R2-EN-LU-041-0007,EN-R3-Q0568,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0007,EN-R3-Q0568,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,B,"The cited source passage supports the keyed statement (The citizens of the MP’s district as well as all Canadians.), not this alternative (Only the people who voted for the MP.)."
+VF-R2-EN-LU-041-0009,EN-R3-Q0569,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0009,EN-R3-Q0569,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (The candidate and political party of their choice.), not this alternative (A candidate and a provincial premier.)."
+VF-R2-EN-LU-041-0011,EN-R3-Q0570,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0011,EN-R3-Q0570,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (Be a Canadian citizen, be at least 18 on voting day, and be on the voters’ list.), not this alternative (Be a permanent resident, be at least 18, and own property.)."
+VF-R2-EN-LU-041-0013,EN-R3-Q0571,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0013,EN-R3-Q0571,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (As a neutral agency of Parliament that produces voters’ lists from the National Register.), not this alternative (As a political party that nominates candidates.)."
+VF-R2-EN-LU-041-0014,EN-R3-Q0572,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0014,EN-R3-Q0572,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,B,"The cited source passage supports the keyed statement (After an election is called.), not this alternative (Only after the elector has voted.)."
+VF-R2-EN-LU-041-0015,EN-R3-Q0573,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0015,EN-R3-Q0573,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (When and where to vote, plus a telephone number for interpreter or other special services.), not this alternative (The elector’s chosen candidate and the elector’s marked ballot.)."
+VF-R2-EN-LU-041-0016,EN-R3-Q0574,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0016,EN-R3-Q0574,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (Ask to be added to the voters’ list, including on election day.), not this alternative (Vote without being on the voters’ list.)."
+VF-R2.1-EN-LU-041-SPLIT-002,EN-R3-Q0575,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2.1-EN-LU-041-SPLIT-002,EN-R3-Q0575,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,30,30,A,"The cited source passage supports the keyed statement (The Prime Minister.), not this alternative (The Chief Electoral Officer.)."
+VF-R2-EN-LU-041-0002,EN-R3-Q0576,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0003,EN-R3-Q0577,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0008,EN-R3-Q0578,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0010,EN-R3-Q0579,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-041-0017,EN-R3-Q0580,en,TESTED,SRC-EN-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-042-0004,EN-R3-Q0581,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-042-0004,EN-R3-Q0581,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,B,"The cited source passage supports the keyed statement (Immediately after the polling stations close.), not this alternative (Before the polling stations open.)."
+VF-R2-EN-LU-042-0005,EN-R3-Q0582,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-042-0005,EN-R3-Q0582,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,A,"The cited source passage supports the keyed statement (Radio, television and newspapers.), not this alternative (Only a mailed letter to each voter.)."
+VF-R2-EN-LU-042-0001,EN-R3-Q0583,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-042-0002,EN-R3-Q0584,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0003,EN-R3-Q0585,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0003,EN-R3-Q0585,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,A,"The cited source passage supports the keyed statement (The party in power holds at least half of the seats in the House of Commons.), not this alternative (The party in power holds fewer than half of the seats.)."
+VF-R2-EN-LU-043-0005,EN-R3-Q0586,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0005,EN-R3-Q0586,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,A,"The cited source passage supports the keyed statement (A vote on a major issue such as the budget.), not this alternative (A vote to select a municipal mayor.)."
+VF-R2-EN-LU-043-0008,EN-R3-Q0587,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0008,EN-R3-Q0587,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,B,"The cited source passage supports the keyed statement (The Prime Minister; most are chosen from among House of Commons members.), not this alternative (The Governor General chooses all ministers from the Senate.)."
+VF-R2-EN-LU-043-0009,EN-R3-Q0588,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0009,EN-R3-Q0588,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,A,"The cited source passage supports the keyed statement (They run federal government departments.), not this alternative (They supervise municipal police forces in every city.)."
+VF-R2-EN-LU-043-0010,EN-R3-Q0589,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0010,EN-R3-Q0589,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,A,"The cited source passage supports the keyed statement (Making important governing decisions, preparing the budget and proposing most new laws.), not this alternative (Running municipal elections, appointing judges and setting school-board boundaries.)."
+VF-R2-EN-LU-043-0011,EN-R3-Q0590,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0011,EN-R3-Q0590,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,A,"The cited source passage supports the keyed statement (All members of the House of Commons.), not this alternative (Only the Prime Minister.)."
+VF-R2-EN-LU-043-0013,EN-R3-Q0591,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0013,EN-R3-Q0591,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,31,31,B,"The cited source passage supports the keyed statement (They peacefully oppose government proposals or try to improve them.), not this alternative (They replace the courts in reviewing laws.)."
+VF-R2-EN-LU-043-0002,EN-R3-Q0592,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0004,EN-R3-Q0593,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0006,EN-R3-Q0594,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-043-0007,EN-R3-Q0595,en,TESTED,SRC-EN-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0001,EN-R3-Q0596,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0001,EN-R3-Q0596,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,A,"The cited source passage supports the keyed statement (That the elector’s name is on the voters’ list, and when and where to vote.), not this alternative (That the elector has already voted and which candidate they chose.)."
+VF-R2-EN-LU-044-0002,EN-R3-Q0597,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0002,EN-R3-Q0597,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,A,"The cited source passage supports the keyed statement (Call the local elections office to check that they are on the voters’ list.), not this alternative (Ask a candidate to issue a replacement ballot.)."
+VF-R2-EN-LU-044-0003,EN-R3-Q0598,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0003,EN-R3-Q0598,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,A,"The cited source passage supports the keyed statement (1-800-463-6868.), not this alternative (1-800-463-6869.)."
+VF-R2-EN-LU-044-0004,EN-R3-Q0599,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0004,EN-R3-Q0599,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,B,"The cited source passage supports the keyed statement (Voting at an advance poll or by special ballot.), not this alternative (Voting by asking a candidate to mark the ballot.)."
+VF-R2-EN-LU-044-0005,EN-R3-Q0600,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0005,EN-R3-Q0600,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,A,"The cited source passage supports the keyed statement (On the voter information card.), not this alternative (On the back of the marked ballot.)."
+VF-R2-EN-LU-044-0006,EN-R3-Q0601,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0006,EN-R3-Q0601,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,A,"The cited source passage supports the keyed statement (The voter information card and proof of identity and address.), not this alternative (Only a bank statement.)."
+VF-R2-EN-LU-044-0008,EN-R3-Q0602,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0008,EN-R3-Q0602,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,A,"The cited source passage supports the keyed statement (The elector goes behind the screen, marks and folds the ballot, then presents it to poll officials.), not this alternative (The elector marks the ballot at a public table and hands it to a candidate.)."
+VF-R2-EN-LU-044-0009,EN-R3-Q0603,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0009,EN-R3-Q0603,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,32,32,B,"The cited source passage supports the keyed statement (A poll official tears off the number and returns the ballot to the elector to deposit in the ballot box.), not this alternative (The elector keeps the number and takes the ballot home.)."
+VF-R2-EN-LU-044-0007,EN-R3-Q0604,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0010,EN-R3-Q0605,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-044-0011,EN-R3-Q0606,en,TESTED,SRC-EN-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0001,EN-R3-Q0607,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0001,EN-R3-Q0607,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,A,"The cited source passage supports the keyed statement (It plays an important role in citizens’ lives.), not this alternative (It replaces the federal Parliament.)."
+VF-R2-EN-LU-045-0003,EN-R3-Q0608,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0008,EN-R3-Q0608,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0003,EN-R3-Q0608,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,A,"The cited source passage supports the keyed statement (A mayor or reeve, together with councillors or aldermen.), not this alternative (A Prime Minister and Cabinet ministers.)."
+VF-R2-EN-LU-045-0004,EN-R3-Q0609,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2.1-EN-LU-045-SPLIT-004,EN-R3-Q0609,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0004,EN-R3-Q0609,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,A,"The cited source passage supports the keyed statement (They have municipal police forces.), not this alternative (Policing is handled only by the federal Cabinet.)."
+VF-R2-EN-LU-045-0010,EN-R3-Q0610,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0010,EN-R3-Q0610,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,B,"The cited source passage supports the keyed statement (A voice for First Nations, Métis and Inuit people in their relationships with governments.), not this alternative (A list of federal election candidates.)."
+VF-R2.1-EN-LU-045-SPLIT-001,EN-R3-Q0611,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2.1-EN-LU-045-SPLIT-001,EN-R3-Q0611,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,A,"The cited source passage supports the keyed statement (Urban or regional planning, streets and roads, sanitation and snow removal.), not this alternative (National defence, foreign policy and citizenship.)."
+VF-R2.1-EN-LU-045-SPLIT-002,EN-R3-Q0612,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2.1-EN-LU-045-SPLIT-002,EN-R3-Q0612,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,A,"The cited source passage supports the keyed statement (Firefighting, ambulance and other emergency services.), not this alternative (International trade and criminal justice.)."
+VF-R2.1-EN-LU-045-SPLIT-003,EN-R3-Q0613,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2.1-EN-LU-045-SPLIT-003,EN-R3-Q0613,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,A,"The cited source passage supports the keyed statement (Recreation facilities, public transit, and some local health and social services.), not this alternative (National defence, foreign policy and citizenship.)."
+VF-R2-EN-LU-045-0006,EN-R3-Q0614,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0006,EN-R3-Q0614,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,33,33,B,"The cited source passage supports the keyed statement (Find out the voting rules for their own province or territory and municipality.), not this alternative (Assume those rules are exactly the same as federal-election rules.)."
+VF-R2-EN-LU-045-0002,EN-R3-Q0615,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-045-0005,EN-R3-Q0616,en,TESTED,SRC-EN-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-046-0001,EN-R3-Q0617,en,TESTED,SRC-EN-2021-01,35,35,,Tested proposition; exact source ID retained.
+VF-R2-EN-LU-046-0001,EN-R3-Q0617,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,35,35,B,"The cited source passage supports the keyed statement (1895–1896.), not this alternative (1795–1796.)."
+VF-R2-FR-LU-041-0001,FR-R3-Q0538,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0001,FR-R3-Q0538,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,A,"The cited source passage supports the keyed statement (Choisir les personnes qui représenteront les Canadiens à la Chambre des communes.), not this alternative (Nommer les juges de la Cour suprême.)."
+VF-R2-FR-LU-041-0005,FR-R3-Q0539,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2.1-FR-LU-041-SPLIT-001,FR-R3-Q0539,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0005,FR-R3-Q0539,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,A,"The cited source passage supports the keyed statement (308 circonscriptions.), not this alternative (208 circonscriptions.)."
+VF-R2-FR-LU-041-0006,FR-R3-Q0540,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0006,FR-R3-Q0540,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,B,"The cited source passage supports the keyed statement (Par un député élu par les citoyens de cette circonscription.), not this alternative (Par deux députés nommés par le gouverneur général.)."
+VF-R2-FR-LU-041-0008,FR-R3-Q0541,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0008,FR-R3-Q0541,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,A,"The cited source passage supports the keyed statement (Les électeurs de sa circonscription ainsi que tous les Canadiens.), not this alternative (Uniquement les personnes qui ont voté pour lui.)."
+VF-R2-FR-LU-041-0009,FR-R3-Q0542,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0009,FR-R3-Q0542,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,A,"The cited source passage supports the keyed statement (Un citoyen canadien âgé de 18 ans ou plus.), not this alternative (Toute personne âgée de 16 ans ou plus.)."
+VF-R2-FR-LU-041-0011,FR-R3-Q0543,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0011,FR-R3-Q0543,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,A,"The cited source passage supports the keyed statement (Le candidat et le parti politique de leur choix.), not this alternative (Le gouverneur général et le premier ministre.)."
+VF-R2-FR-LU-041-0012,FR-R3-Q0544,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0012,FR-R3-Q0544,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,B,"The cited source passage supports the keyed statement (Celui qui obtient le plus grand nombre de votes.), not this alternative (Celui qui obtient le moins de votes.)."
+VF-R2-FR-LU-041-0015,FR-R3-Q0545,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0015,FR-R3-Q0545,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,30,30,A,"The cited source passage supports the keyed statement (Comme un organisme neutre du Parlement qui produit les listes électorales à partir du registre.), not this alternative (Comme un parti politique qui choisit les candidats.)."
+VF-R2-FR-LU-041-0002,FR-R3-Q0546,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0003,FR-R3-Q0547,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0007,FR-R3-Q0548,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-041-0010,FR-R3-Q0549,fr,TESTED,SRC-FR-2021-01,30,30,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-042-0001,FR-R3-Q0550,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-042-0001,FR-R3-Q0550,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Le droit de voter au scrutin secret.), not this alternative (Le droit de montrer son bulletin aux autres électeurs.)."
+VF-R2-FR-LU-042-0002,FR-R3-Q0551,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-042-0002,FR-R3-Q0551,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Personne ne peut regarder une personne voter ni regarder pour qui elle a voté.), not this alternative (Les électeurs doivent annoncer leur choix à voix haute.)."
+VF-R2-FR-LU-042-0003,FR-R3-Q0552,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-042-0003,FR-R3-Q0552,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,B,"The cited source passage supports the keyed statement (Il peut en discuter volontairement, mais personne ne peut insister pour qu’il révèle son choix.), not this alternative (Il doit révéler son choix à son employeur.)."
+VF-R2-FR-LU-042-0004,FR-R3-Q0553,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0003,FR-R3-Q0554,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0003,FR-R3-Q0554,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Le parti au pouvoir détient au moins la moitié des sièges à la Chambre des communes.), not this alternative (Le parti au pouvoir détient moins de la moitié des sièges.)."
+VF-R2-FR-LU-043-0004,FR-R3-Q0555,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0004,FR-R3-Q0555,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Le parti au pouvoir détient moins de la moitié des sièges.), not this alternative (Le parti au pouvoir détient au moins la moitié des sièges.)."
+VF-R2-FR-LU-043-0005,FR-R3-Q0556,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0005,FR-R3-Q0556,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Tant qu’ils conservent l’appui ou la confiance de la majorité des députés.), not this alternative (Jusqu’à ce que chaque député signe une pétition.)."
+VF-R2-FR-LU-043-0006,FR-R3-Q0557,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0006,FR-R3-Q0557,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,B,"The cited source passage supports the keyed statement (Un vote sur un enjeu important comme le budget.), not this alternative (Un sondage sur les préférences des électeurs.)."
+VF-R2-FR-LU-043-0008,FR-R3-Q0558,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0008,FR-R3-Q0558,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Il demande au gouverneur général de déclencher une élection.), not this alternative (Il demande à Élections Canada de nommer un nouveau Cabinet.)."
+VF-R2-FR-LU-043-0009,FR-R3-Q0559,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0009,FR-R3-Q0559,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Le premier ministre; la plupart sont choisis parmi les députés de la Chambre des communes.), not this alternative (Le directeur général des élections.)."
+VF-R2-FR-LU-043-0010,FR-R3-Q0560,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0010,FR-R3-Q0560,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,A,"The cited source passage supports the keyed statement (Ils dirigent les ministères du gouvernement fédéral.), not this alternative (Ils dirigent les bureaux de vote municipaux.)."
+VF-R2-FR-LU-043-0015,FR-R3-Q0561,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0015,FR-R3-Q0561,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,31,31,B,"The cited source passage supports the keyed statement (S’opposer pacifiquement aux propositions du gouvernement ou essayer de les améliorer.), not this alternative (Remplacer le gouverneur général.)."
+VF-R2-FR-LU-043-0002,FR-R3-Q0562,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0007,FR-R3-Q0563,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0012,FR-R3-Q0564,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-043-0013,FR-R3-Q0565,fr,TESTED,SRC-FR-2021-01,31,31,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0002,FR-R3-Q0566,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0002,FR-R3-Q0566,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,32,32,A,"The cited source passage supports the keyed statement (1-800-463-6868.), not this alternative (1-800-463-6869.)."
+VF-R2-FR-LU-044-0005,FR-R3-Q0567,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0005,FR-R3-Q0567,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,32,32,A,"The cited source passage supports the keyed statement (Inscrire un « X » dans le cercle à côté du nom du candidat choisi.), not this alternative (Écrire son nom sur chaque ligne.)."
+VF-R2-FR-LU-044-0006,FR-R3-Q0568,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0006,FR-R3-Q0568,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,32,32,A,"The cited source passage supports the keyed statement (Derrière l’isoloir.), not this alternative (Devant le candidat.)."
+VF-R2-FR-LU-044-0008,FR-R3-Q0569,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0008,FR-R3-Q0569,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,32,32,B,"The cited source passage supports the keyed statement (Il détache le numéro puis remet le bulletin à l’électeur pour qu’il le dépose dans l’urne.), not this alternative (Il inscrit le nom de l’électeur sur le bulletin.)."
+VF-R2-FR-LU-044-0009,FR-R3-Q0570,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0009,FR-R3-Q0570,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,32,32,A,"The cited source passage supports the keyed statement (Chaque bulletin est compté et les résultats sont rendus publics.), not this alternative (Les bulletins sont conservés sans être comptés.)."
+VF-R2-FR-LU-044-0007,FR-R3-Q0571,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-044-0010,FR-R3-Q0572,fr,TESTED,SRC-FR-2021-01,32,32,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0003,FR-R3-Q0573,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0008,FR-R3-Q0573,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0003,FR-R3-Q0573,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,A,"The cited source passage supports the keyed statement (Un maire ou un préfet et des conseillers municipaux ou échevins.), not this alternative (Un premier ministre et les ministres du Cabinet.)."
+VF-R2-FR-LU-045-0004,FR-R3-Q0574,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2.1-FR-LU-045-SPLIT-004,FR-R3-Q0574,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0004,FR-R3-Q0574,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,A,"The cited source passage supports the keyed statement (La plupart possèdent des services de police municipaux.), not this alternative (Ils sont tous administrés directement par le Cabinet fédéral.)."
+VF-R2-FR-LU-045-0010,FR-R3-Q0575,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0010,FR-R3-Q0575,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,B,"The cited source passage supports the keyed statement (Ils représentent les Premières Nations, les Métis et les Inuits dans leurs relations avec les gouvernements.), not this alternative (Ils nomment les députés à la Chambre des communes.)."
+VF-R2.1-FR-LU-045-SPLIT-002,FR-R3-Q0576,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2.1-FR-LU-045-SPLIT-002,FR-R3-Q0576,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,A,"The cited source passage supports the keyed statement (La lutte contre les incendies, les services ambulanciers et les autres services d’urgence.), not this alternative (La défense nationale et la politique étrangère.)."
+VF-R2-FR-LU-045-0006,FR-R3-Q0577,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0006,FR-R3-Q0577,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,33,33,B,"The cited source passage supports the keyed statement (Se renseigner sur les règles de sa province ou de son territoire et de sa municipalité.), not this alternative (Supposer que les règles fédérales s’appliquent partout.)."
+VF-R2-FR-LU-045-0001,FR-R3-Q0578,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-045-0002,FR-R3-Q0579,fr,TESTED,SRC-FR-2021-01,33,33,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-046-0001,FR-R3-Q0580,fr,TESTED,SRC-FR-2021-01,35,35,,Tested proposition; exact source ID retained.
+VF-R2-FR-LU-046-0001,FR-R3-Q0580,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,35,35,A,"The cited source passage supports the keyed statement (En 1895–1896.), not this alternative (En 1795–1796.)."

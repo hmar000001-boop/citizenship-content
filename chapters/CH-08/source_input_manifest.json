@@ -1,0 +1,56 @@
+{
+  "batch_id": "CH-08",
+  "scope": [
+    "LU-047",
+    "LU-048",
+    "LU-049"
+  ],
+  "input_release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "input_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdfs": [
+    {
+      "source_pdf_id": "SRC-EN-2021-01",
+      "filename": "discover-en.pdf",
+      "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+      "printed_pages": [
+        36,
+        37
+      ],
+      "physical_pdf_pages": [
+        36,
+        37
+      ]
+    },
+    {
+      "source_pdf_id": "SRC-FR-2021-01",
+      "filename": "decouvrir-fr.pdf",
+      "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+      "printed_pages": [
+        36,
+        37
+      ],
+      "physical_pdf_pages": [
+        36,
+        37
+      ]
+    }
+  ],
+  "page_rendering": {
+    "dpi": 250,
+    "physical_pdf_pages": [
+      36,
+      37
+    ],
+    "duplicate_scan_check": "Within each language PDF, physical page 36 and physical page 37 render byte-identically at 250 dpi.",
+    "visual_review": "Both physical pages inspected in both languages; text and right-margin captions compared to verified fact excerpts."
+  },
+  "facts": {
+    "verified_records_en": 25,
+    "verified_records_fr": 22,
+    "eligible_en": 24,
+    "eligible_fr": 16,
+    "manual_only_en": 1,
+    "manual_only_fr": 6
+  }
+}

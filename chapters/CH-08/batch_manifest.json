@@ -1,0 +1,158 @@
+{
+  "batch_id": "CH-08",
+  "scope": [
+    "LU-047",
+    "LU-048",
+    "LU-049"
+  ],
+  "status": "COMPLETED_DRAFT",
+  "file_count_excluding_batch_manifest": 9,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 399,
+      "sha256": "367f9b2b7f641c0954d7427c7b4df91208c946cd030c8d18dc621b3e8fbe9237"
+    },
+    {
+      "path": "batch_question_bank_en.jsonl",
+      "bytes": 92746,
+      "sha256": "456817a410a7e040710dac050250d0fc44452e7841100de61ee34b3b729f8f5a"
+    },
+    {
+      "path": "batch_question_bank_fr.jsonl",
+      "bytes": 64033,
+      "sha256": "30624218209f5e7354e874bef281031936fd0e34fc4dbb3371b3bba5c21e8ead"
+    },
+    {
+      "path": "batch_validation_report.json",
+      "bytes": 2041,
+      "sha256": "6715e3dfc5f1cbb2429c8945f675d3a73af2808e5ed5d9d0be20a230a610597a"
+    },
+    {
+      "path": "chapter_batch_report.md",
+      "bytes": 2223,
+      "sha256": "f2fa5636a53b8e91c203f6982a20e86926bb86350b52e77e7e8f13481c12909d"
+    },
+    {
+      "path": "cumulative_validation_report.json",
+      "bytes": 19038,
+      "sha256": "b6197ea9947a21ae20bd3549f0d35f69d5f5c8bac16f3b67337b2c1836b08d41"
+    },
+    {
+      "path": "current_generation_status.json",
+      "bytes": 12067,
+      "sha256": "8acccec4fb119f0df13ccb1455309574b2e0eda5e4e3874050762ff5b2b8f015"
+    },
+    {
+      "path": "independent_validation_report.json",
+      "bytes": 1551,
+      "sha256": "f75d05511848bceb301c2fcda58f440ad90173ef03835edb534c8203635ff9d9"
+    },
+    {
+      "path": "source_input_manifest.json",
+      "bytes": 1449,
+      "sha256": "a0792dee9f4223b39bd70cca692e1ecc51a5283251c485ec0d2a608e2ca7324e"
+    }
+  ],
+  "counts": {
+    "new_questions_en": 24,
+    "new_questions_fr": 16,
+    "eligible_fact_ids_en": 24,
+    "eligible_fact_ids_fr": 16,
+    "manual_only_en": 1,
+    "manual_only_fr": 6,
+    "bilingual_pairs": 16
+  },
+  "validation": {
+    "batch_id": "CH-08",
+    "status": "PASS",
+    "checks": {
+      "new_en_questions_24": true,
+      "new_fr_questions_16": true,
+      "en_format_17_mcq_7_tf": true,
+      "fr_format_11_mcq_5_tf": true,
+      "all_eligible_facts_generated": true,
+      "all_manual_only_not_generated": true,
+      "no_duplicate_new_question_ids": true,
+      "four_distinct_options_per_mcq": true,
+      "tf_option_fields_null": true,
+      "correct_answer_matches_keyed_option": true,
+      "answer_keys_match_master": true,
+      "learner_exports_no_answer_leaks": true,
+      "distractor_refs_all_same_language_eligible": true,
+      "distractor_ledger_four_rows_per_mcq": true,
+      "tested_fact_links_complete": true,
+      "bilingual_pairs_16": true,
+      "bilingual_pair_qids_exist": true,
+      "all_french_new_questions_paired": true,
+      "english_unpaired_count_8": true,
+      "learner_export_counts_match_banks": true,
+      "answer_key_counts_match_banks": true,
+      "cumulative_en_answer_positions_22_28": true,
+      "cumulative_fr_answer_positions_22_28": true,
+      "cumulative_en_tf_balance_within_one": true,
+      "cumulative_fr_tf_balance_within_one": true,
+      "max_consecutive_mcq_key_run_at_most_3": true,
+      "source_archive_and_pdf_hashes_match": true,
+      "physical_pages_36_37_render_identical": true,
+      "coverage_ledger_fact_rows_complete": true,
+      "no_CH08_pilot_questions_duplicated": true
+    },
+    "check_count": 30,
+    "new_questions": {
+      "en": 24,
+      "fr": 16
+    },
+    "formats": {
+      "en": {
+        "MCQ": 17,
+        "TRUE_FALSE": 7
+      },
+      "fr": {
+        "TRUE_FALSE": 5,
+        "MCQ": 11
+      }
+    },
+    "eligible_facts": {
+      "en": 24,
+      "fr": 16,
+      "total": 40
+    },
+    "manual_only": {
+      "en": 1,
+      "fr": 6,
+      "total": 7
+    },
+    "bilingual_question_pairs": 16,
+    "bilingual_unpaired": {
+      "en": 8,
+      "fr": 0
+    },
+    "deferred_reviews": [
+      "independent critic",
+      "blind-solve",
+      "semantic distractor plausibility/collision",
+      "human editorial review",
+      "final global format allocation",
+      "study prompts",
+      "practice exams"
+    ]
+  },
+  "question_bank_extract": {
+    "role": "NON_AUTHORITATIVE_BATCH_SCOPED_EXTRACT",
+    "lesson_scope": [
+      "LU-047",
+      "LU-048",
+      "LU-049"
+    ],
+    "derived_from": [
+      "../../cumulative_master/master_question_bank_en.jsonl",
+      "../../cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "files": {
+      "en": "batch_question_bank_en.jsonl",
+      "fr": "batch_question_bank_fr.jsonl"
+    },
+    "authority_note": "The only authoritative cumulative banks are cumulative_master/master_question_bank_en.jsonl and cumulative_master/master_question_bank_fr.jsonl."
+  }
+}

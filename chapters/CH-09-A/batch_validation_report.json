@@ -1,0 +1,84 @@
+{
+  "batch_id": "CH-09-A",
+  "status": "PASS",
+  "checks": {
+    "expected_lesson_inventory": true,
+    "new_en_41_and_fr_39": true,
+    "en_format_29_mcq_12_tf": true,
+    "fr_format_27_mcq_12_tf": true,
+    "all_eligible_facts_generated_once": true,
+    "all_manual_only_excluded": true,
+    "list_and_caption_only_must_be_mcq": true,
+    "mcq_four_distinct_options": true,
+    "mcq_key_matches_answer": true,
+    "tf_options_and_correct_option_null": true,
+    "tf_key_balance_exact": true,
+    "distractor_refs_same_language_and_eligible": true,
+    "distractor_ledger_has_four_rows_per_mcq": true,
+    "tested_fact_links_complete": true,
+    "answer_key_entries_match_new_questions": true,
+    "learner_exports_no_answers_or_source_ids": true,
+    "bilingual_pairs_34": true,
+    "bilingual_pair_qids_exist": true,
+    "bilingual_unpaired_7_en_5_fr": true,
+    "pilot_questions_preserved": true,
+    "learner_and_answer_key_counts_match_banks": true,
+    "cumulative_mcq_positions_22_28": true,
+    "cumulative_tf_balance_within_one": true,
+    "cumulative_mcq_run_at_most_three": true,
+    "source_archive_and_pdf_hashes_match": true,
+    "duplicate_page_scans_verified": true,
+    "all_scoped_fact_rows_present": true,
+    "no_ch09a_duplicate_existing_pilots": true,
+    "question_ids_unique_cumulative": true,
+    "all_question_source_pages_match_fact": true,
+    "en_fr_explanations_localized": true
+  },
+  "check_count": 31,
+  "new_questions": {
+    "en": 41,
+    "fr": 39
+  },
+  "formats": {
+    "en": {
+      "MCQ": 29,
+      "TRUE_FALSE": 12
+    },
+    "fr": {
+      "MCQ": 27,
+      "TRUE_FALSE": 12
+    }
+  },
+  "eligible_facts": {
+    "en": 41,
+    "fr": 39,
+    "total": 80
+  },
+  "manual_only": {
+    "en": 6,
+    "fr": 9,
+    "total": 15
+  },
+  "bilingual_question_pairs": 34,
+  "bilingual_unpaired": {
+    "en": 7,
+    "fr": 5
+  },
+  "preserved_existing_pilot_questions": {
+    "en": 17,
+    "fr": 17,
+    "lessons": [
+      "LU-062",
+      "LU-063"
+    ]
+  },
+  "deferred_reviews": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor plausibility/collision",
+    "human editorial review",
+    "final global format allocation",
+    "study prompts",
+    "practice exams"
+  ]
+}

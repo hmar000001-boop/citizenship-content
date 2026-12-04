@@ -1,0 +1,349 @@
+{
+  "release": "CCKB-RELEASE-3-DRAFT",
+  "last_completed_batch": "CH-08",
+  "completed_chapter_batches": [
+    "CH-01",
+    "CH-02",
+    "CH-03",
+    "CH-04-A1",
+    "CH-04-A2",
+    "CH-04-A3",
+    "CH-04-B",
+    "CH-04-C",
+    "CH-04-D",
+    "CH-05-A",
+    "CH-05-B",
+    "CH-06-A",
+    "CH-06-B",
+    "CH-07",
+    "CH-08"
+  ],
+  "question_counts": {
+    "en": 641,
+    "fr": 596,
+    "total": 1237
+  },
+  "eligible_inventory": 1641,
+  "eligible_facts_represented": 1255,
+  "coverage_percent": 76.48,
+  "represented_by_language": {
+    "en": {
+      "represented": 649,
+      "eligible": 831,
+      "coverage_percent": 78.1
+    },
+    "fr": {
+      "represented": 606,
+      "eligible": 810,
+      "coverage_percent": 74.81
+    }
+  },
+  "fact_disposition_counts": {
+    "OTHER_DOCUMENTED_REASON": 470,
+    "QUESTION_GENERATED": 1255,
+    "MANUAL_EDITORIAL_REVIEW_ONLY": 243,
+    "VISUAL_NOT_VERIFIABLE": 2,
+    "UNSUITABLE_QUESTION_FORMAT": 5,
+    "ALREADY_REPRESENTED": 6
+  },
+  "batch_CH01": {
+    "questions_en": 9,
+    "questions_fr": 8,
+    "eligible_en": 12,
+    "eligible_fr": 9,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH02": {
+    "questions_en": 24,
+    "questions_fr": 23,
+    "eligible_en": 24,
+    "eligible_fr": 23,
+    "status": "COMPLETED_DRAFT",
+    "en_tf_after_cumulative_balance_revision": {
+      "TRUE": 3,
+      "FALSE": 4
+    }
+  },
+  "batch_CH03": {
+    "questions_en": 33,
+    "questions_fr": 31,
+    "eligible_en": 33,
+    "eligible_fr": 34,
+    "represented_en": 33,
+    "represented_fr": 31,
+    "status": "COMPLETED_DRAFT",
+    "known_non_generation": {
+      "fr_source_evidence_mismatches": 2,
+      "fr_list_not_enumerated": 1
+    }
+  },
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 641,
+      "mcq": 452,
+      "true_false": 189,
+      "mcq_percent": 70.51,
+      "true_false_percent": 29.49,
+      "true_false_answers": {
+        "FALSE": 95,
+        "TRUE": 94
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 115,
+        "B": 112,
+        "C": 112,
+        "D": 113
+      },
+      "correct_option_percentages": {
+        "A": 25.44,
+        "B": 24.78,
+        "C": 24.78,
+        "D": 25.0
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 596,
+      "mcq": 420,
+      "true_false": 176,
+      "mcq_percent": 70.47,
+      "true_false_percent": 29.53,
+      "true_false_answers": {
+        "FALSE": 88,
+        "TRUE": 88
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 107,
+        "B": 106,
+        "C": 104,
+        "D": 103
+      },
+      "correct_option_percentages": {
+        "A": 25.48,
+        "B": 25.24,
+        "C": 24.76,
+        "D": 24.52
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "cumulative_ratio_status": "After CH-08: EN MCQ 70.51% / T-F 29.49%; FR MCQ 70.47% / T-F 29.53%. Cumulative MCQ answer positions remain within 22–28%; T/F answer-key differences are EN 1 and FR 0. Global final format allocation remains pending.",
+  "critic_and_blind_solve": "DEFERRED_BY_USER_REQUEST",
+  "human_editorial_review": "NOT_PERFORMED",
+  "study_prompts": "PENDING",
+  "practice_exams": "PENDING",
+  "final_release_zip": "NOT_CREATED",
+  "represented_fact_count": 1255,
+  "eligible_fact_count": 1641,
+  "latest_batch": "CH-08",
+  "completed_chapter_subbatches": [
+    "CH-04-A1",
+    "CH-04-A2",
+    "CH-04-A3",
+    "CH-04-B",
+    "CH-04-C",
+    "CH-04-D",
+    "CH-05-A",
+    "CH-05-B",
+    "CH-06-A",
+    "CH-06-B"
+  ],
+  "cumulative_question_counts": {
+    "en": 641,
+    "fr": 596
+  },
+  "total_questions": 1237,
+  "latest_batch_question_counts": {
+    "en": 24,
+    "fr": 16
+  },
+  "human_review": "NOT_PERFORMED",
+  "next_batch": "CH-09 (next chapter generation batch)",
+  "cumulative_format_distribution_note": "Recomputed from current merged master banks after CH-04-A3.",
+  "batch_CH04_A2": {
+    "questions_en": 19,
+    "questions_fr": 20,
+    "eligible_en": 22,
+    "eligible_fr": 23,
+    "previously_represented_en": 3,
+    "previously_represented_fr": 3,
+    "new_questions_en": 19,
+    "new_questions_fr": 20,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH04_A3": {
+    "questions_en": 32,
+    "questions_fr": 29,
+    "eligible_en": 36,
+    "eligible_fr": 34,
+    "represented_en": 33,
+    "represented_fr": 31,
+    "status": "COMPLETED_DRAFT",
+    "records_en": 43,
+    "records_fr": 41
+  },
+  "notes": [
+    "CH-04-A3: three duplicate/reconstructed fact-ID overlaps linked to shared question records; 64 new eligible fact IDs represented by 61 new questions.",
+    "CH-04-B: LU-021–LU-025 generated; split/reconstructed proposition overlaps linked to shared questions. Caption/list-only facts restricted to MCQ; manual-review-only facts excluded; source page 19 duplicate scan recorded.",
+    "CH-04-C: LU-026–LU-027 generated; 73 new eligible fact IDs per language represented by 72 new questions per language because Agnes Macphail caption/body duplicate records are grouped.",
+    "CH-04-C: repaired pilot source links EN-R3-Q0058 (EN-0551) and EN-R3-Q0060 (EN-0554); corresponding bilingual fact alignment pointers updated.",
+    "CH-04-C: 71 direct bilingual question pairs; one non-equivalent-to-eligible partner item per language remains unpaired.",
+    "CH-04-D: LU-028–LU-029 authored; 64 EN and 59 FR eligible fact IDs represented by 63 EN and 58 FR questions after merging Juno Beach caption/main-text duplicate per language; manual-only facts excluded; 57 direct bilingual question pairs and 7 non-parallel items recorded; PDF physical pages 22–23 are duplicate scans and visually reviewed at 250 dpi.",
+    "CH-05-A: LU-030–LU-032 authored. EN/FR each have 37 verified records, 35 eligible and 2 manual-review-only; 35 questions per language (25 MCQ, 10 T/F). All eligible fact IDs represented. List-restricted facts and Toronto caption are MCQ-only. 34 direct bilingual question pairs; GATT EN and living-standard maintenance FR unpaired because the corresponding other-language fact is manual-review-only. Source page 24 rendered and visually inspected at 250 dpi. Critic, blind-solve, semantic collision and human review remain deferred.",
+    "CH-05-B: LU-033–LU-035 authored. EN 81 records / 80 eligible / 1 manual-only; FR 81 / 74 / 7. Added 80 EN and 74 FR questions (EN 56 MCQ + 24 T/F; FR 52 MCQ + 22 T/F). All eligible facts represented; 74 direct bilingual pairs; six English-only questions correspond to French manual-review-only facts. List/caption facts MCQ-only. Source pages 25–27 visually inspected at 250 dpi. Critic, blind-solve, semantic collision and human review remain deferred.",
+    "CH-06-A: LU-036–LU-038 authored. EN 32 verified records / 27 eligible / 5 manual-only; FR 29 records / 21 eligible / 8 manual-only. Added 27 EN and 21 FR questions. List/caption-restricted facts MCQ-only; 20 direct question alignments, 7 EN and 1 FR item remain unpaired due language-specific manual-review-only or missing verified fact counterpart. Physical PDF pages 28 and 29 are byte-identical duplicate scans and were visually inspected at 250 dpi; original per-fact page provenance retained.",
+    "CH-06-B: LU-039–LU-040 authored. EN 20 verified records / 13 eligible / 7 manual-only; FR 18 records / 14 eligible / 4 manual-only. Added 13 EN and 14 FR questions (EN 9 MCQ + 4 T/F; FR 10 MCQ + 4 T/F). All eligible facts represented; list, caption and visual facts MCQ-only. 12 direct bilingual question pairs; one English caption question and two French list questions remain unpaired because the counterpart is absent or manual-review-only. Printed page 29 rendered at 250 dpi; physical PDF pages 28–29 are byte-identical duplicate scans in both editions. Critic, blind-solve, semantic collision and human review remain deferred."
+  ],
+  "batch_CH04_B": {
+    "questions_en": 72,
+    "questions_fr": 70,
+    "verified_records_en": 90,
+    "verified_records_fr": 93,
+    "eligible_fact_ids_en": 87,
+    "eligible_fact_ids_fr": 85,
+    "previously_represented_en": 12,
+    "previously_represented_fr": 12,
+    "newly_represented_fact_ids_en": 75,
+    "newly_represented_fact_ids_fr": 73,
+    "manual_review_only_en": 3,
+    "manual_review_only_fr": 8,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH04_C": {
+    "questions_en": 72,
+    "questions_fr": 72,
+    "verified_records_en": 78,
+    "verified_records_fr": 78,
+    "eligible_fact_ids_en": 76,
+    "eligible_fact_ids_fr": 76,
+    "previously_represented_en": 3,
+    "previously_represented_fr": 3,
+    "newly_represented_fact_ids_en": 73,
+    "newly_represented_fact_ids_fr": 73,
+    "mcq_en": 50,
+    "mcq_fr": 50,
+    "true_false_en": 22,
+    "true_false_fr": 22,
+    "manual_review_only_excluded_en": 2,
+    "manual_review_only_excluded_fr": 2,
+    "bilingual_direct_pairs": 71,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH04_D": {
+    "questions_en": 63,
+    "questions_fr": 58,
+    "eligible_en": 64,
+    "eligible_fr": 59,
+    "represented_en": 64,
+    "represented_fr": 59,
+    "records_en": 65,
+    "records_fr": 66,
+    "manual_review_only_en": 1,
+    "manual_review_only_fr": 7,
+    "direct_bilingual_question_alignments": 57,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH05_A": {
+    "questions_en": 35,
+    "questions_fr": 35,
+    "eligible_en": 35,
+    "eligible_fr": 35,
+    "represented_en": 35,
+    "represented_fr": 35,
+    "records_en": 37,
+    "records_fr": 37,
+    "manual_review_only_en": 2,
+    "manual_review_only_fr": 2,
+    "mcq_en": 25,
+    "mcq_fr": 25,
+    "true_false_en": 10,
+    "true_false_fr": 10,
+    "direct_bilingual_question_alignments": 34,
+    "unpaired_en": 1,
+    "unpaired_fr": 1,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH05_B": {
+    "questions_en": 80,
+    "questions_fr": 74,
+    "eligible_en": 80,
+    "eligible_fr": 74,
+    "represented_en": 80,
+    "represented_fr": 74,
+    "records_en": 81,
+    "records_fr": 81,
+    "manual_review_only_en": 1,
+    "manual_review_only_fr": 7,
+    "mcq_en": 56,
+    "mcq_fr": 52,
+    "true_false_en": 24,
+    "true_false_fr": 22,
+    "direct_bilingual_question_alignments": 74,
+    "unpaired_en": 6,
+    "unpaired_fr": 0,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH06_A": {
+    "questions_en": 27,
+    "questions_fr": 21,
+    "verified_records_en": 32,
+    "verified_records_fr": 29,
+    "eligible_fact_ids_en": 27,
+    "eligible_fact_ids_fr": 21,
+    "manual_review_only_en": 5,
+    "manual_review_only_fr": 8,
+    "mcq_en": 19,
+    "mcq_fr": 15,
+    "true_false_en": 8,
+    "true_false_fr": 6,
+    "direct_bilingual_question_alignments": 20,
+    "unpaired_en": 7,
+    "unpaired_fr": 1,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH06_B": {
+    "questions_en": 13,
+    "questions_fr": 14,
+    "verified_records_en": 20,
+    "verified_records_fr": 18,
+    "eligible_fact_ids_en": 13,
+    "eligible_fact_ids_fr": 14,
+    "manual_review_only_en": 7,
+    "manual_review_only_fr": 4,
+    "mcq_en": 9,
+    "mcq_fr": 10,
+    "true_false_en": 4,
+    "true_false_fr": 4,
+    "direct_bilingual_question_pairs": 12,
+    "unpaired_questions_en": 1,
+    "unpaired_questions_fr": 2,
+    "newly_represented_fact_ids_en": 13,
+    "newly_represented_fact_ids_fr": 14,
+    "status": "COMPLETED_DRAFT"
+  },
+  "batch_CH07": {
+    "questions_en": 53,
+    "questions_fr": 43,
+    "existing_pilot_questions_retained_en": 4,
+    "existing_pilot_questions_retained_fr": 3,
+    "eligible_en": 59,
+    "eligible_fr": 49,
+    "represented_new_facts_en": 55,
+    "represented_new_facts_fr": 46,
+    "status": "COMPLETED_DRAFT",
+    "note": "108 eligible fact records represented; 7 prior pilot questions retained; 96 new questions authored; duplicate fact propositions share one question."
+  },
+  "batch_CH08": {
+    "questions_en": 24,
+    "questions_fr": 16,
+    "eligible_en": 24,
+    "eligible_fr": 16,
+    "manual_only_en": 1,
+    "manual_only_fr": 6,
+    "bilingual_pairs": 16,
+    "status": "COMPLETED_DRAFT",
+    "note": "40 eligible fact IDs represented; 16 direct bilingual pairs; source page 36–37 duplicate scan relationship documented."
+  }
+}

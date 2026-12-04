@@ -1,0 +1,24 @@
+{
+  "batch_id": "CH-07",
+  "status": "AUTOMATED_INDEPENDENT_STRUCTURAL_AUDIT_PASS",
+  "checks": {
+    "new_en_questions_53": true,
+    "new_fr_questions_43": true,
+    "en_types_37_16": true,
+    "fr_types_30_13": true,
+    "all_eligible_fact_ids_linked": true,
+    "all_manual_only_not_generated": true,
+    "no_duplicate_new_question_ids": true,
+    "every_question_exactly_4_options_or_tf": true,
+    "correct_option_consistent": true,
+    "learner_no_answer_leaks": true,
+    "pair_count_41": true,
+    "all_pair_qids_exist": true,
+    "answer_letter_percentages_in_range": true,
+    "tf_balance_within_1": true,
+    "no_mcq_key_run_over_3": true,
+    "true_false_balanced_batch_en": true,
+    "true_false_balanced_batch_fr": true
+  },
+  "note": "This automated record-level audit does not constitute semantic critic review, blind-solve or human editorial review; those are deferred."
+}
