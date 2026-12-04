@@ -1,0 +1,82 @@
+{
+  "batch_id": "CH-04-D",
+  "status": "COMPLETED_DRAFT",
+  "scope": [
+    "LU-028",
+    "LU-029"
+  ],
+  "automated_checks": {
+    "source_archive_sha256": true,
+    "source_pdf_hashes": true,
+    "lesson_record_counts": true,
+    "eligible_fact_counts": true,
+    "all_eligible_fact_ids_covered": true,
+    "manual_review_facts_excluded": true,
+    "question_ids_unique": true,
+    "mcq_four_distinct_options": true,
+    "mcq_correct_key_maps": true,
+    "tf_false_items_have_correction": true,
+    "caption_and_list_facts_mcq_only": true,
+    "distractors_from_eligible_same_language_facts": true,
+    "distractor_option_evidence_four_per_mcq": true,
+    "bilingual_direct_pair_count": true,
+    "unpaired_items_explicitly_marked": true,
+    "learner_export_whitelist": true,
+    "answer_keys_separate": true,
+    "no_manual_fact_used_as_distractor": true,
+    "question_fact_links_resolve": true,
+    "visual_review_files_present": true,
+    "duplicate_physical_page_scans_recorded": true,
+    "batch_70_30_nearest_integer_ratio": true,
+    "batch_tf_balance_within_one": true,
+    "cumulative_answer_positions_targeted": true,
+    "archive_base_preserved": true
+  },
+  "counts": {
+    "en": {
+      "verified_records": 65,
+      "eligible_fact_ids": 64,
+      "manual_review_only_excluded": 1,
+      "newly_represented_fact_ids": 64,
+      "questions_added": 63,
+      "mcq": 44,
+      "true_false": 19,
+      "true_false_answer_balance": {
+        "TRUE": 10,
+        "FALSE": 9
+      }
+    },
+    "fr": {
+      "verified_records": 66,
+      "eligible_fact_ids": 59,
+      "manual_review_only_excluded": 7,
+      "newly_represented_fact_ids": 59,
+      "questions_added": 58,
+      "mcq": 41,
+      "true_false": 17,
+      "true_false_answer_balance": {
+        "TRUE": 8,
+        "FALSE": 9
+      }
+    }
+  },
+  "direct_bilingual_question_alignments": 57,
+  "non_parallel_question_items": {
+    "en": 6,
+    "fr": 1
+  },
+  "known_source_conditions": [
+    "The English and French physical PDF pages 22 and 23 are duplicate scans of the same printed spread; both were rendered and compared at 250 dpi.",
+    "Juno Beach body and caption facts express the same core capture proposition and share one question per language.",
+    "French Phil Edwards caption extracts were incomplete subordinate clauses in the fact file; learner option statements use complete caption-attributed sentences, preserving the page-supported content."
+  ],
+  "deferred": [
+    "independent critic",
+    "blind-solve",
+    "human editorial review",
+    "semantic distractor collision/plausibility review",
+    "global final 70/30 reallocation",
+    "study prompts",
+    "practice exams"
+  ]
+}

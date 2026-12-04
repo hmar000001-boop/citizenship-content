@@ -1,0 +1,55 @@
+{
+  "input_release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "input_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdfs": [
+    {
+      "source_pdf_id": "SRC-EN-2021-01",
+      "filename": "discover-en.pdf",
+      "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d"
+    },
+    {
+      "source_pdf_id": "SRC-FR-2021-01",
+      "filename": "decouvrir-fr.pdf",
+      "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+    }
+  ],
+  "fact_files": [
+    {
+      "language": "en",
+      "lesson_id": "LU-030",
+      "path": "03_facts/verified/lesson-level/en/LU-030.json",
+      "sha256": "48e75531d3645eeb64d353d94e566d27bd4d3452b24eff35cef6ca384f1ea272"
+    },
+    {
+      "language": "en",
+      "lesson_id": "LU-031",
+      "path": "03_facts/verified/lesson-level/en/LU-031.json",
+      "sha256": "a6cd27a6cac667422fb1331df516b0c81b0fc2eef67aa1117d89be0b185d1041"
+    },
+    {
+      "language": "en",
+      "lesson_id": "LU-032",
+      "path": "03_facts/verified/lesson-level/en/LU-032.json",
+      "sha256": "d669a8d2ff733b9c4584f168d97202dba6237bab269a15ac598c11eb5b1fd364"
+    },
+    {
+      "language": "fr",
+      "lesson_id": "LU-030",
+      "path": "03_facts/verified/lesson-level/fr/LU-030.json",
+      "sha256": "89eb05d4fc0e02a374ff7da16ff17adeca7d952b3c9fc9f7ed712c65038d2dee"
+    },
+    {
+      "language": "fr",
+      "lesson_id": "LU-031",
+      "path": "03_facts/verified/lesson-level/fr/LU-031.json",
+      "sha256": "79e8f6f60397b3529c12186e8b4a012d40d4c49ed645a25e98333b52effd7dcb"
+    },
+    {
+      "language": "fr",
+      "lesson_id": "LU-032",
+      "path": "03_facts/verified/lesson-level/fr/LU-032.json",
+      "sha256": "d29317d2bf78323bd1dc178d68e0943bc2ad55f95e724218f2a6cd6a0b7ea5e4"
+    }
+  ]
+}

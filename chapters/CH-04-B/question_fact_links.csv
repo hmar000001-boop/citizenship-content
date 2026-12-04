@@ -1,0 +1,547 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-R2-EN-LU-021-0001,EN-R3-Q0203,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-021-0004,EN-R3-Q0204,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0003,EN-R3-Q0204,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0005,EN-R3-Q0204,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0002,EN-R3-Q0204,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-EN-LU-021-0002,EN-R3-Q0204,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-021-0011,EN-R3-Q0205,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0002,EN-R3-Q0205,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0003,EN-R3-Q0205,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-EN-LU-021-0007,EN-R3-Q0205,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0003,EN-R3-Q0205,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-021-0004,EN-R3-Q0206,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-021-0005,EN-R3-Q0207,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-021-0004,EN-R3-Q0208,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0003,EN-R3-Q0208,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0005,EN-R3-Q0208,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0007,EN-R3-Q0208,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-EN-LU-021-0007,EN-R3-Q0208,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-R2-EN-LU-021-0004,EN-R3-Q0209,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0008,EN-R3-Q0209,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-EN-LU-021-0003,EN-R3-Q0209,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0005,EN-R3-Q0209,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0008,EN-R3-Q0209,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-R2-EN-LU-021-0004,EN-R3-Q0210,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0003,EN-R3-Q0210,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0010,EN-R3-Q0210,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-EN-LU-021-0005,EN-R3-Q0210,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0010,EN-R3-Q0210,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-R2-EN-LU-021-0004,EN-R3-Q0211,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0003,EN-R3-Q0211,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0005,EN-R3-Q0211,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-R2-EN-LU-021-0011,EN-R3-Q0211,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-EN-LU-021-0011,EN-R3-Q0211,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0402,EN-R3-Q0212,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0403,EN-R3-Q0213,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0411,EN-R3-Q0213,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0213,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0213,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0403,EN-R3-Q0213,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0404,EN-R3-Q0214,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0215,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0405,EN-R3-Q0215,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0416,EN-R3-Q0215,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0215,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0405,EN-R3-Q0215,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0406,EN-R3-Q0216,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0217,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0217,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0407,EN-R3-Q0217,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0417,EN-R3-Q0217,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0407,EN-R3-Q0217,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0218,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0218,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0218,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0408,EN-R3-Q0218,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0408,EN-R3-Q0218,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0410,EN-R3-Q0219,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0220,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0416,EN-R3-Q0220,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0220,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0402,EN-R3-Q0220,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0411,EN-R3-Q0220,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0416,EN-R3-Q0221,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0412,EN-R3-Q0221,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0417,EN-R3-Q0221,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0402,EN-R3-Q0221,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0412,EN-R3-Q0221,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0413,EN-R3-Q0222,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0223,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0223,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0414,EN-R3-Q0223,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0402,EN-R3-Q0223,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0414,EN-R3-Q0223,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0224,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0224,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0402,EN-R3-Q0224,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0415,EN-R3-Q0224,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0415,EN-R3-Q0224,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0416,EN-R3-Q0225,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0411,EN-R3-Q0225,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0225,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0402,EN-R3-Q0225,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0225,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0226,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0226,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0416,EN-R3-Q0226,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0402,EN-R3-Q0226,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0226,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0227,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0227,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0418,EN-R3-Q0227,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0422,EN-R3-Q0227,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0423,EN-R3-Q0227,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0417,EN-R3-Q0227,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0418,EN-R3-Q0227,en,TESTED,SRC-EN-2021-01,18,18,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-EN-0422,EN-R3-Q0227,en,TESTED,SRC-EN-2021-01,18,18,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-EN-0423,EN-R3-Q0227,en,TESTED,SRC-EN-2021-01,18,18,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-EN-0419,EN-R3-Q0228,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0229,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0229,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0229,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0420,EN-R3-Q0229,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0420,EN-R3-Q0229,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0421,EN-R3-Q0230,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0424,EN-R3-Q0231,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0411,EN-R3-Q0231,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0231,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0231,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0424,EN-R3-Q0231,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0232,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0425,EN-R3-Q0232,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0416,EN-R3-Q0232,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0417,EN-R3-Q0232,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0425,EN-R3-Q0232,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0411,EN-R3-Q0233,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0416,EN-R3-Q0233,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0426,EN-R3-Q0233,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0417,EN-R3-Q0233,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0426,EN-R3-Q0233,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0431,EN-R3-Q0234,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0430,EN-R3-Q0234,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0432,EN-R3-Q0234,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0427,EN-R3-Q0234,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0427,EN-R3-Q0234,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0428,EN-R3-Q0235,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0429,EN-R3-Q0236,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0430,EN-R3-Q0237,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0428,EN-R3-Q0237,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0431,EN-R3-Q0237,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0427,EN-R3-Q0237,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0430,EN-R3-Q0237,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0428,EN-R3-Q0238,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0431,EN-R3-Q0238,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0430,EN-R3-Q0238,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0427,EN-R3-Q0238,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0431,EN-R3-Q0238,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0428,EN-R3-Q0239,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0431,EN-R3-Q0239,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0432,EN-R3-Q0239,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0430,EN-R3-Q0239,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0432,EN-R3-Q0239,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0428,EN-R3-Q0240,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0431,EN-R3-Q0240,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0430,EN-R3-Q0240,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0433,EN-R3-Q0240,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0433,EN-R3-Q0240,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0434,EN-R3-Q0241,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0428,EN-R3-Q0241,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0431,EN-R3-Q0241,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0430,EN-R3-Q0241,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,18,18,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0434,EN-R3-Q0241,en,TESTED,SRC-EN-2021-01,18,18,,Primary tested fact.
+VF-WP4-EN-0451,EN-R3-Q0242,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0439,EN-R3-Q0242,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0452,EN-R3-Q0242,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0445,EN-R3-Q0242,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0439,EN-R3-Q0242,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0451,EN-R3-Q0243,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0452,EN-R3-Q0243,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0444,EN-R3-Q0243,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0445,EN-R3-Q0243,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0444,EN-R3-Q0243,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0440,EN-R3-Q0244,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0244,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0244,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0445,EN-R3-Q0244,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0445,EN-R3-Q0244,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0446,EN-R3-Q0245,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0447,EN-R3-Q0246,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0454,EN-R3-Q0246,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0440,EN-R3-Q0246,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0246,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0246,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0447,EN-R3-Q0246,en,TESTED,SRC-EN-2021-01,19,19,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-EN-0454,EN-R3-Q0246,en,TESTED,SRC-EN-2021-01,19,19,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-EN-0440,EN-R3-Q0247,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0448,EN-R3-Q0247,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0437,EN-R3-Q0247,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0247,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0448,EN-R3-Q0247,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0449,EN-R3-Q0248,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0450,EN-R3-Q0249,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0440,EN-R3-Q0250,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0250,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0250,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0452,EN-R3-Q0250,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0250,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0440,EN-R3-Q0251,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0251,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0251,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0452,EN-R3-Q0251,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0452,EN-R3-Q0251,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0453,EN-R3-Q0252,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0440,EN-R3-Q0252,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0252,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0252,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0453,EN-R3-Q0252,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0440,EN-R3-Q0253,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0455,EN-R3-Q0253,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0437,EN-R3-Q0253,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0253,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0455,EN-R3-Q0253,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0440,EN-R3-Q0254,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0254,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0456,EN-R3-Q0254,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0451,EN-R3-Q0254,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0456,EN-R3-Q0254,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0457,EN-R3-Q0255,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0440,EN-R3-Q0256,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0437,EN-R3-Q0256,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0451,EN-R3-Q0256,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0458,EN-R3-Q0256,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0458,EN-R3-Q0256,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0460,EN-R3-Q0257,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0463,EN-R3-Q0258,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0259,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0475,EN-R3-Q0259,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0259,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0466,EN-R3-Q0259,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0464,EN-R3-Q0259,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0260,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0465,EN-R3-Q0260,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0475,EN-R3-Q0260,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0260,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0465,EN-R3-Q0260,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0466,EN-R3-Q0261,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0467,EN-R3-Q0262,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0468,EN-R3-Q0263,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0264,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0264,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0469,EN-R3-Q0264,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0480,EN-R3-Q0264,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0469,EN-R3-Q0264,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0265,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0265,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0265,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0471,EN-R3-Q0265,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0471,EN-R3-Q0265,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0472,EN-R3-Q0266,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0464,EN-R3-Q0266,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0266,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0266,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0472,EN-R3-Q0266,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0473,EN-R3-Q0267,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0268,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0474,EN-R3-Q0268,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0480,EN-R3-Q0268,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0466,EN-R3-Q0268,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0474,EN-R3-Q0268,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0269,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0269,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0269,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0466,EN-R3-Q0269,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0269,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0476,EN-R3-Q0270,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0464,EN-R3-Q0270,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0270,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0466,EN-R3-Q0270,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0476,EN-R3-Q0270,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0271,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0477,EN-R3-Q0271,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0475,EN-R3-Q0271,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0271,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0477,EN-R3-Q0271,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0478,EN-R3-Q0272,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0464,EN-R3-Q0272,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0272,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0272,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0478,EN-R3-Q0272,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0464,EN-R3-Q0273,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0479,EN-R3-Q0273,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0475,EN-R3-Q0273,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0466,EN-R3-Q0273,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0479,EN-R3-Q0273,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-WP4-EN-0480,EN-R3-Q0274,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-EN-0464,EN-R3-Q0274,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,B,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0475,EN-R3-Q0274,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,C,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0466,EN-R3-Q0274,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,19,19,D,This is a different source-supported detail; it does not answer the stem about the named subject or event.
+VF-WP4-EN-0480,EN-R3-Q0274,en,TESTED,SRC-EN-2021-01,19,19,,Primary tested fact.
+VF-R2-FR-LU-021-0005,FR-R3-Q0194,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0002,FR-R3-Q0194,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-FR-LU-021-0004,FR-R3-Q0194,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0003,FR-R3-Q0194,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0002,FR-R3-Q0194,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-021-0013,FR-R3-Q0195,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0009,FR-R3-Q0195,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0003,FR-R3-Q0195,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-FR-LU-021-0002,FR-R3-Q0195,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0003,FR-R3-Q0195,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-021-0004,FR-R3-Q0196,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-021-0005,FR-R3-Q0197,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-021-0005,FR-R3-Q0198,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0004,FR-R3-Q0198,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0003,FR-R3-Q0198,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0006,FR-R3-Q0198,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-FR-LU-021-0006,FR-R3-Q0198,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-021-0007,FR-R3-Q0199,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-FR-LU-021-0005,FR-R3-Q0199,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0004,FR-R3-Q0199,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0003,FR-R3-Q0199,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0007,FR-R3-Q0199,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-021-0005,FR-R3-Q0200,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0009,FR-R3-Q0200,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-FR-LU-021-0004,FR-R3-Q0200,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0003,FR-R3-Q0200,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0009,FR-R3-Q0200,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-R2-FR-LU-021-0005,FR-R3-Q0201,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0004,FR-R3-Q0201,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0013,FR-R3-Q0201,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-R2-FR-LU-021-0003,FR-R3-Q0201,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-R2-FR-LU-021-0013,FR-R3-Q0201,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0402,FR-R3-Q0202,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0203,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0203,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0203,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0405,FR-R3-Q0203,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0405,FR-R3-Q0203,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0406,FR-R3-Q0204,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0407,FR-R3-Q0205,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0426,FR-R3-Q0205,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0205,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0205,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0407,FR-R3-Q0205,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0206,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0408,FR-R3-Q0206,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0419,FR-R3-Q0206,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0206,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0408,FR-R3-Q0206,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0207,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0207,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0410,FR-R3-Q0207,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0417,FR-R3-Q0207,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0410,FR-R3-Q0207,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0208,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0208,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0208,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0411,FR-R3-Q0208,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0411,FR-R3-Q0208,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0412,FR-R3-Q0209,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0413,FR-R3-Q0210,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0414,FR-R3-Q0211,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0426,FR-R3-Q0211,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0211,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0211,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0414,FR-R3-Q0211,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0212,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0415,FR-R3-Q0212,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0419,FR-R3-Q0212,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0212,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0415,FR-R3-Q0212,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0213,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0213,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0416,FR-R3-Q0213,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0417,FR-R3-Q0213,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0416,FR-R3-Q0213,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0417,FR-R3-Q0214,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0426,FR-R3-Q0215,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0419,FR-R3-Q0215,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0215,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0418,FR-R3-Q0215,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0422,FR-R3-Q0215,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0423,FR-R3-Q0215,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0418,FR-R3-Q0215,fr,TESTED,SRC-FR-2021-01,18,18,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-FR-0422,FR-R3-Q0215,fr,TESTED,SRC-FR-2021-01,18,18,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-FR-0423,FR-R3-Q0215,fr,TESTED,SRC-FR-2021-01,18,18,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-FR-0419,FR-R3-Q0216,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0420,FR-R3-Q0217,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0426,FR-R3-Q0217,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0217,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0408,FR-R3-Q0217,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0420,FR-R3-Q0217,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0421,FR-R3-Q0218,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0419,FR-R3-Q0219,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0424,FR-R3-Q0219,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0417,FR-R3-Q0219,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0408,FR-R3-Q0219,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0424,FR-R3-Q0219,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0419,FR-R3-Q0220,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0220,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0425,FR-R3-Q0220,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0408,FR-R3-Q0220,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0425,FR-R3-Q0220,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0419,FR-R3-Q0221,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0417,FR-R3-Q0221,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0408,FR-R3-Q0221,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0426,FR-R3-Q0221,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0426,FR-R3-Q0221,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0427,FR-R3-Q0222,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0435,FR-R3-Q0222,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0430,FR-R3-Q0222,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0431,FR-R3-Q0222,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0427,FR-R3-Q0222,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0428,FR-R3-Q0223,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0435,FR-R3-Q0224,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0429,FR-R3-Q0224,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0430,FR-R3-Q0224,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0431,FR-R3-Q0224,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0429,FR-R3-Q0224,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0435,FR-R3-Q0225,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0428,FR-R3-Q0225,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0430,FR-R3-Q0225,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0427,FR-R3-Q0225,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0430,FR-R3-Q0225,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0435,FR-R3-Q0226,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0428,FR-R3-Q0226,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0430,FR-R3-Q0226,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0431,FR-R3-Q0226,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0431,FR-R3-Q0226,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0432,FR-R3-Q0227,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0428,FR-R3-Q0227,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0430,FR-R3-Q0227,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0427,FR-R3-Q0227,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0432,FR-R3-Q0227,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0433,FR-R3-Q0228,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0428,FR-R3-Q0229,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0434,FR-R3-Q0229,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0430,FR-R3-Q0229,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0427,FR-R3-Q0229,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0434,FR-R3-Q0229,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0428,FR-R3-Q0230,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0430,FR-R3-Q0230,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0435,FR-R3-Q0230,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0427,FR-R3-Q0230,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,18,18,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0435,FR-R3-Q0230,fr,TESTED,SRC-FR-2021-01,18,18,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0231,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0231,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0454,FR-R3-Q0231,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0440,FR-R3-Q0231,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0440,FR-R3-Q0231,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0445,FR-R3-Q0232,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0451,FR-R3-Q0232,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0232,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0232,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0445,FR-R3-Q0232,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0446,FR-R3-Q0233,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0234,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0447,FR-R3-Q0234,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0450,FR-R3-Q0234,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0234,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0447,FR-R3-Q0234,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0235,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0235,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0448,FR-R3-Q0235,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0455,FR-R3-Q0235,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0444,FR-R3-Q0235,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0448,FR-R3-Q0235,fr,TESTED,SRC-FR-2021-01,19,19,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-FR-0455,FR-R3-Q0235,fr,TESTED,SRC-FR-2021-01,19,19,,Repeated/reconstructed source fact linked to the shared question.
+VF-WP4-FR-0449,FR-R3-Q0236,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0450,FR-R3-Q0237,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0238,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0239,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0239,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0239,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0452,FR-R3-Q0239,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0452,FR-R3-Q0239,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0453,FR-R3-Q0240,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0451,FR-R3-Q0240,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0240,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0240,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0453,FR-R3-Q0240,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0241,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0454,FR-R3-Q0241,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0450,FR-R3-Q0241,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0241,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0454,FR-R3-Q0241,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0242,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0242,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0456,FR-R3-Q0242,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0444,FR-R3-Q0242,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0456,FR-R3-Q0242,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0243,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0243,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0243,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0457,FR-R3-Q0243,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0457,FR-R3-Q0243,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0458,FR-R3-Q0244,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0451,FR-R3-Q0244,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0450,FR-R3-Q0244,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0244,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0458,FR-R3-Q0244,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0451,FR-R3-Q0245,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0459,FR-R3-Q0245,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0450,FR-R3-Q0245,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0444,FR-R3-Q0245,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0459,FR-R3-Q0245,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0246,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0464,FR-R3-Q0247,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0248,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0248,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0248,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0467,FR-R3-Q0248,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0248,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0249,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0249,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0249,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0466,FR-R3-Q0249,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0466,FR-R3-Q0249,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0467,FR-R3-Q0250,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0468,FR-R3-Q0251,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0469,FR-R3-Q0252,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0470,FR-R3-Q0253,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0461,FR-R3-Q0253,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0253,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0253,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0470,FR-R3-Q0253,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0254,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0471,FR-R3-Q0254,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0463,FR-R3-Q0254,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0254,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0471,FR-R3-Q0254,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0255,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0255,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0473,FR-R3-Q0255,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0465,FR-R3-Q0255,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0473,FR-R3-Q0255,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0474,FR-R3-Q0256,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0257,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0257,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0257,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0475,FR-R3-Q0257,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0475,FR-R3-Q0257,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0476,FR-R3-Q0258,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0477,FR-R3-Q0259,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0461,FR-R3-Q0259,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0259,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0259,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0477,FR-R3-Q0259,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0260,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0478,FR-R3-Q0260,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0463,FR-R3-Q0260,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0260,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0478,FR-R3-Q0260,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0261,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0261,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0479,FR-R3-Q0261,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0465,FR-R3-Q0261,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0479,FR-R3-Q0261,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0461,FR-R3-Q0262,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0262,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0262,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0480,FR-R3-Q0262,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0480,FR-R3-Q0262,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.
+VF-WP4-FR-0481,FR-R3-Q0263,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,A,Primary tested proposition; shared source fact records linked to one answer.
+VF-WP4-FR-0461,FR-R3-Q0263,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,B,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0463,FR-R3-Q0263,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,C,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0465,FR-R3-Q0263,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,19,19,D,Il s’agit d’un autre élément appuyé par la source; il ne répond pas à la question sur le sujet ou l’événement nommé.
+VF-WP4-FR-0481,FR-R3-Q0263,fr,TESTED,SRC-FR-2021-01,19,19,,Primary tested fact.

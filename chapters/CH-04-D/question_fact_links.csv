@@ -1,0 +1,379 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-WP4-EN-0559,EN-R3-Q0347,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0560,EN-R3-Q0348,en,TESTED,SRC-EN-2021-01,22,22,A,Correct option evidence.
+VF-WP4-EN-0565,EN-R3-Q0348,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about whom Canadians remember.
+VF-WP4-EN-0564,EN-R3-Q0348,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about whom Canadians remember.
+VF-WP4-EN-0563,EN-R3-Q0348,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about whom Canadians remember.
+VF-WP4-EN-0561,EN-R3-Q0349,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0562,EN-R3-Q0350,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0561,EN-R3-Q0351,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about the number who had served.
+VF-WP4-EN-0563,EN-R3-Q0351,en,TESTED,SRC-EN-2021-01,22,22,B,Correct option evidence.
+VF-WP4-EN-0559,EN-R3-Q0351,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about the number who had served.
+VF-WP4-EN-0560,EN-R3-Q0351,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about the number who had served.
+VF-WP4-EN-0564,EN-R3-Q0352,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0565,EN-R3-Q0353,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0563,EN-R3-Q0354,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about when “In Flanders Fields” is recited.
+VF-WP4-EN-0561,EN-R3-Q0354,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about when “In Flanders Fields” is recited.
+VF-WP4-EN-0566,EN-R3-Q0354,en,TESTED,SRC-EN-2021-01,22,22,C,Correct option evidence.
+VF-WP4-EN-0562,EN-R3-Q0354,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about when “In Flanders Fields” is recited.
+VF-WP4-EN-0571,EN-R3-Q0355,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0576,EN-R3-Q0356,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about Canada’s role in the Commonwealth.
+VF-WP4-EN-0577,EN-R3-Q0356,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about Canada’s role in the Commonwealth.
+VF-WP4-EN-0575,EN-R3-Q0356,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about Canada’s role in the Commonwealth.
+VF-WP4-EN-0572,EN-R3-Q0356,en,TESTED,SRC-EN-2021-01,22,22,D,Correct option evidence.
+VF-WP4-EN-0573,EN-R3-Q0357,en,TESTED,SRC-EN-2021-01,22,22,A,Correct option evidence.
+VF-WP4-EN-0582,EN-R3-Q0357,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about examples of successor states of the Empire.
+VF-WP4-EN-0581,EN-R3-Q0357,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about examples of successor states of the Empire.
+VF-WP4-EN-0580,EN-R3-Q0357,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about examples of successor states of the Empire.
+VF-WP4-EN-0574,EN-R3-Q0358,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0575,EN-R3-Q0359,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0576,EN-R3-Q0360,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0585,EN-R3-Q0361,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about businesses during the Great Depression.
+VF-WP4-EN-0577,EN-R3-Q0361,en,TESTED,SRC-EN-2021-01,22,22,B,Correct option evidence.
+VF-WP4-EN-0584,EN-R3-Q0361,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about businesses during the Great Depression.
+VF-WP4-EN-0586,EN-R3-Q0361,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about businesses during the Great Depression.
+VF-WP4-EN-0585,EN-R3-Q0362,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about the difficulties faced by Western Canadian farmers.
+VF-WP4-EN-0584,EN-R3-Q0362,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about the difficulties faced by Western Canadian farmers.
+VF-WP4-EN-0578,EN-R3-Q0362,en,TESTED,SRC-EN-2021-01,22,22,C,Correct option evidence.
+VF-WP4-EN-0583,EN-R3-Q0362,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about the difficulties faced by Western Canadian farmers.
+VF-WP4-EN-0587,EN-R3-Q0363,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about the proposed social safety net.
+VF-WP4-EN-0588,EN-R3-Q0363,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about the proposed social safety net.
+VF-WP4-EN-0571,EN-R3-Q0363,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about the proposed social safety net.
+VF-WP4-EN-0579,EN-R3-Q0363,en,TESTED,SRC-EN-2021-01,22,22,D,Correct option evidence.
+VF-WP4-EN-0580,EN-R3-Q0364,en,TESTED,SRC-EN-2021-01,22,22,A,Correct option evidence.
+VF-WP4-EN-0574,EN-R3-Q0364,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about the role of the Bank of Canada.
+VF-WP4-EN-0575,EN-R3-Q0364,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about the role of the Bank of Canada.
+VF-WP4-EN-0576,EN-R3-Q0364,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about the role of the Bank of Canada.
+VF-WP4-EN-0581,EN-R3-Q0365,en,TESTED,SRC-EN-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0572,EN-R3-Q0366,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about immigration during the period.
+VF-WP4-EN-0582,EN-R3-Q0366,en,TESTED,SRC-EN-2021-01,22,22,B,Correct option evidence.
+VF-WP4-EN-0571,EN-R3-Q0366,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about immigration during the period.
+VF-WP4-EN-0573,EN-R3-Q0366,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about immigration during the period.
+VF-WP4-EN-0587,EN-R3-Q0367,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about refugees attempting to flee Nazi Germany in 1939.
+VF-WP4-EN-0571,EN-R3-Q0367,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about refugees attempting to flee Nazi Germany in 1939.
+VF-WP4-EN-0583,EN-R3-Q0367,en,TESTED,SRC-EN-2021-01,22,22,C,Correct option evidence.
+VF-WP4-EN-0588,EN-R3-Q0367,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about refugees attempting to flee Nazi Germany in 1939.
+VF-WP4-EN-0573,EN-R3-Q0368,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s background and birthplace.
+VF-WP4-EN-0572,EN-R3-Q0368,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s background and birthplace.
+VF-WP4-EN-0571,EN-R3-Q0368,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s background and birthplace.
+VF-WP4-EN-0584,EN-R3-Q0368,en,TESTED,SRC-EN-2021-01,22,22,D,Correct option evidence.
+VF-WP4-EN-0585,EN-R3-Q0369,en,TESTED,SRC-EN-2021-01,22,22,A,Correct option evidence.
+VF-WP4-EN-0588,EN-R3-Q0369,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s Olympic medals.
+VF-WP4-EN-0571,EN-R3-Q0369,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s Olympic medals.
+VF-WP4-EN-0572,EN-R3-Q0369,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s Olympic medals.
+VF-WP4-EN-0577,EN-R3-Q0370,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s medical education.
+VF-WP4-EN-0586,EN-R3-Q0370,en,TESTED,SRC-EN-2021-01,22,22,B,Correct option evidence.
+VF-WP4-EN-0578,EN-R3-Q0370,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s medical education.
+VF-WP4-EN-0579,EN-R3-Q0370,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s medical education.
+VF-WP4-EN-0585,EN-R3-Q0371,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s wartime rank.
+VF-WP4-EN-0586,EN-R3-Q0371,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s wartime rank.
+VF-WP4-EN-0587,EN-R3-Q0371,en,TESTED,SRC-EN-2021-01,22,22,C,Correct option evidence.
+VF-WP4-EN-0588,EN-R3-Q0371,en,DISTRACTOR,SRC-EN-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s wartime rank.
+VF-WP4-EN-0572,EN-R3-Q0372,en,DISTRACTOR,SRC-EN-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s medical work in Montreal.
+VF-WP4-EN-0573,EN-R3-Q0372,en,DISTRACTOR,SRC-EN-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s medical work in Montreal.
+VF-WP4-EN-0571,EN-R3-Q0372,en,DISTRACTOR,SRC-EN-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about Phil Edwards’s medical work in Montreal.
+VF-WP4-EN-0588,EN-R3-Q0372,en,TESTED,SRC-EN-2021-01,22,22,D,Correct option evidence.
+VF-WP4-EN-0589,EN-R3-Q0373,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0593,EN-R3-Q0373,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the purpose of the Allied invasion.
+VF-WP4-EN-0592,EN-R3-Q0373,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the purpose of the Allied invasion.
+VF-WP4-EN-0591,EN-R3-Q0373,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the purpose of the Allied invasion.
+VF-WP4-EN-0590,EN-R3-Q0374,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0591,EN-R3-Q0375,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0596,EN-R3-Q0376,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Canadian troops at Juno Beach.
+VF-WP4-EN-0592,EN-R3-Q0376,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0598,EN-R3-Q0376,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0595,EN-R3-Q0376,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Canadian troops at Juno Beach.
+VF-WP4-EN-0594,EN-R3-Q0376,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Canadian troops at Juno Beach.
+VF-WP4-EN-0595,EN-R3-Q0377,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the painting depicting the capture of Juno Beach.
+VF-WP4-EN-0597,EN-R3-Q0377,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the painting depicting the capture of Juno Beach.
+VF-WP4-EN-0593,EN-R3-Q0377,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0596,EN-R3-Q0377,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the painting depicting the capture of Juno Beach.
+VF-WP4-EN-0594,EN-R3-Q0378,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0593,EN-R3-Q0379,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the liberation of the Netherlands.
+VF-WP4-EN-0596,EN-R3-Q0379,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the liberation of the Netherlands.
+VF-WP4-EN-0594,EN-R3-Q0379,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the liberation of the Netherlands.
+VF-WP4-EN-0595,EN-R3-Q0379,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-EN-0596,EN-R3-Q0380,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0597,EN-R3-Q0381,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0590,EN-R3-Q0381,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the duration of the war in Europe.
+VF-WP4-EN-0592,EN-R3-Q0381,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the duration of the war in Europe.
+VF-WP4-EN-0591,EN-R3-Q0381,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the duration of the war in Europe.
+VF-WP4-EN-0599,EN-R3-Q0382,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0627,EN-R3-Q0383,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Adolf Hitler’s political role.
+VF-WP4-EN-0600,EN-R3-Q0383,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0599,EN-R3-Q0383,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Adolf Hitler’s political role.
+VF-WP4-EN-0601,EN-R3-Q0383,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Adolf Hitler’s political role.
+VF-WP4-EN-0601,EN-R3-Q0384,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0617,EN-R3-Q0385,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the extent of Nazi conquest in Europe.
+VF-WP4-EN-0616,EN-R3-Q0385,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the extent of Nazi conquest in Europe.
+VF-WP4-EN-0602,EN-R3-Q0385,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0618,EN-R3-Q0385,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the extent of Nazi conquest in Europe.
+VF-WP4-EN-0610,EN-R3-Q0386,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Canada’s wartime alliance.
+VF-WP4-EN-0609,EN-R3-Q0386,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about Canada’s wartime alliance.
+VF-WP4-EN-0611,EN-R3-Q0386,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Canada’s wartime alliance.
+VF-WP4-EN-0603,EN-R3-Q0386,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-EN-0604,EN-R3-Q0387,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0626,EN-R3-Q0387,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about Canadian and Newfoundland wartime service.
+VF-WP4-EN-0627,EN-R3-Q0387,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Canadian and Newfoundland wartime service.
+VF-WP4-EN-0599,EN-R3-Q0387,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Canadian and Newfoundland wartime service.
+VF-WP4-EN-0612,EN-R3-Q0388,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Newfoundland’s status during the war.
+VF-WP4-EN-0605,EN-R3-Q0388,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0610,EN-R3-Q0388,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Newfoundland’s status during the war.
+VF-WP4-EN-0611,EN-R3-Q0388,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Newfoundland’s status during the war.
+VF-WP4-EN-0615,EN-R3-Q0389,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the population figure in the guide passage.
+VF-WP4-EN-0616,EN-R3-Q0389,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the population figure in the guide passage.
+VF-WP4-EN-0606,EN-R3-Q0389,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0613,EN-R3-Q0389,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the population figure in the guide passage.
+VF-WP4-EN-0610,EN-R3-Q0390,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the number killed among those who served.
+VF-WP4-EN-0609,EN-R3-Q0390,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the number killed among those who served.
+VF-WP4-EN-0611,EN-R3-Q0390,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the number killed among those who served.
+VF-WP4-EN-0607,EN-R3-Q0390,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-EN-0608,EN-R3-Q0391,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0615,EN-R3-Q0391,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the defence of Hong Kong.
+VF-WP4-EN-0612,EN-R3-Q0391,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the defence of Hong Kong.
+VF-WP4-EN-0613,EN-R3-Q0391,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the defence of Hong Kong.
+VF-WP4-EN-0609,EN-R3-Q0392,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0615,EN-R3-Q0393,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the RCAF’s participation in the Battle of Britain.
+VF-WP4-EN-0610,EN-R3-Q0393,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0616,EN-R3-Q0393,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the RCAF’s participation in the Battle of Britain.
+VF-WP4-EN-0613,EN-R3-Q0393,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the RCAF’s participation in the Battle of Britain.
+VF-WP4-EN-0617,EN-R3-Q0394,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Commonwealth aircrew in Europe.
+VF-WP4-EN-0616,EN-R3-Q0394,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about Commonwealth aircrew in Europe.
+VF-WP4-EN-0611,EN-R3-Q0394,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0618,EN-R3-Q0394,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Commonwealth aircrew in Europe.
+VF-WP4-EN-0617,EN-R3-Q0395,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Canada’s contribution to the Allied air effort.
+VF-WP4-EN-0618,EN-R3-Q0395,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about Canada’s contribution to the Allied air effort.
+VF-WP4-EN-0616,EN-R3-Q0395,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Canada’s contribution to the Allied air effort.
+VF-WP4-EN-0612,EN-R3-Q0395,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-EN-0613,EN-R3-Q0396,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0626,EN-R3-Q0396,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the British Commonwealth Air Training Plan.
+VF-WP4-EN-0625,EN-R3-Q0396,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the British Commonwealth Air Training Plan.
+VF-WP4-EN-0624,EN-R3-Q0396,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the British Commonwealth Air Training Plan.
+VF-WP4-EN-0619,EN-R3-Q0397,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the support provided by Canada’s Merchant Navy.
+VF-WP4-EN-0615,EN-R3-Q0397,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0618,EN-R3-Q0397,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the support provided by Canada’s Merchant Navy.
+VF-WP4-EN-0620,EN-R3-Q0397,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the support provided by Canada’s Merchant Navy.
+VF-WP4-EN-0608,EN-R3-Q0398,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Canada’s navy at the end of the Second World War.
+VF-WP4-EN-0607,EN-R3-Q0398,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about Canada’s navy at the end of the Second World War.
+VF-WP4-EN-0616,EN-R3-Q0398,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0609,EN-R3-Q0398,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Canada’s navy at the end of the Second World War.
+VF-WP4-EN-0606,EN-R3-Q0399,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Japan’s invasion of the Aleutian Islands.
+VF-WP4-EN-0607,EN-R3-Q0399,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about Japan’s invasion of the Aleutian Islands.
+VF-WP4-EN-0608,EN-R3-Q0399,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Japan’s invasion of the Aleutian Islands.
+VF-WP4-EN-0617,EN-R3-Q0399,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-EN-0618,EN-R3-Q0400,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0599,EN-R3-Q0400,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the attack on a Vancouver Island lighthouse.
+VF-WP4-EN-0600,EN-R3-Q0400,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the attack on a Vancouver Island lighthouse.
+VF-WP4-EN-0627,EN-R3-Q0400,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the attack on a Vancouver Island lighthouse.
+VF-WP4-EN-0601,EN-R3-Q0401,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about Japanese fire balloons over Canada.
+VF-WP4-EN-0619,EN-R3-Q0401,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0599,EN-R3-Q0401,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about Japanese fire balloons over Canada.
+VF-WP4-EN-0600,EN-R3-Q0401,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about Japanese fire balloons over Canada.
+VF-WP4-EN-0613,EN-R3-Q0402,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the treatment of Canadian prisoners of war at Hong Kong.
+VF-WP4-EN-0616,EN-R3-Q0402,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the treatment of Canadian prisoners of war at Hong Kong.
+VF-WP4-EN-0620,EN-R3-Q0402,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0615,EN-R3-Q0402,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the treatment of Canadian prisoners of war at Hong Kong.
+VF-WP4-EN-0621,EN-R3-Q0403,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0621,EN-R3-Q0404,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the duration of the war in the Pacific.
+VF-WP4-EN-0620,EN-R3-Q0404,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the duration of the war in the Pacific.
+VF-WP4-EN-0619,EN-R3-Q0404,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the duration of the war in the Pacific.
+VF-WP4-EN-0622,EN-R3-Q0404,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-EN-0623,EN-R3-Q0405,en,TESTED,SRC-EN-2021-01,23,23,A,Correct option evidence.
+VF-WP4-EN-0625,EN-R3-Q0405,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the forced relocation of Japanese Canadians.
+VF-WP4-EN-0622,EN-R3-Q0405,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about the forced relocation of Japanese Canadians.
+VF-WP4-EN-0624,EN-R3-Q0405,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the forced relocation of Japanese Canadians.
+VF-WP4-EN-0617,EN-R3-Q0406,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about what happened to Japanese Canadians’ property.
+VF-WP4-EN-0624,EN-R3-Q0406,en,TESTED,SRC-EN-2021-01,23,23,B,Correct option evidence.
+VF-WP4-EN-0618,EN-R3-Q0406,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about what happened to Japanese Canadians’ property.
+VF-WP4-EN-0619,EN-R3-Q0406,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about what happened to Japanese Canadians’ property.
+VF-WP4-EN-0609,EN-R3-Q0407,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about the military and RCMP assessment of danger.
+VF-WP4-EN-0611,EN-R3-Q0407,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about the military and RCMP assessment of danger.
+VF-WP4-EN-0625,EN-R3-Q0407,en,TESTED,SRC-EN-2021-01,23,23,C,Correct option evidence.
+VF-WP4-EN-0610,EN-R3-Q0407,en,DISTRACTOR,SRC-EN-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about the military and RCMP assessment of danger.
+VF-WP4-EN-0626,EN-R3-Q0408,en,TESTED,SRC-EN-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-EN-0621,EN-R3-Q0409,en,DISTRACTOR,SRC-EN-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about compensation for victims.
+VF-WP4-EN-0622,EN-R3-Q0409,en,DISTRACTOR,SRC-EN-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about compensation for victims.
+VF-WP4-EN-0623,EN-R3-Q0409,en,DISTRACTOR,SRC-EN-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about compensation for victims.
+VF-WP4-EN-0627,EN-R3-Q0409,en,TESTED,SRC-EN-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0560,FR-R3-Q0336,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0562,FR-R3-Q0337,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0563,FR-R3-Q0338,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0564,FR-R3-Q0339,fr,TESTED,SRC-FR-2021-01,22,22,A,Correct option evidence.
+VF-WP4-FR-0560,FR-R3-Q0339,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about le nombre de personnes ayant servi.
+VF-WP4-FR-0567,FR-R3-Q0339,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about le nombre de personnes ayant servi.
+VF-WP4-FR-0568,FR-R3-Q0339,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about le nombre de personnes ayant servi.
+VF-WP4-FR-0565,FR-R3-Q0340,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0566,FR-R3-Q0341,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0562,FR-R3-Q0342,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about le moment où « In Flanders Fields » est récité.
+VF-WP4-FR-0560,FR-R3-Q0342,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about le moment où « In Flanders Fields » est récité.
+VF-WP4-FR-0568,FR-R3-Q0342,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about le moment où « In Flanders Fields » est récité.
+VF-WP4-FR-0567,FR-R3-Q0342,fr,TESTED,SRC-FR-2021-01,22,22,D,Correct option evidence.
+VF-WP4-FR-0563,FR-R3-Q0343,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about l’adaptation française du poème.
+VF-WP4-FR-0568,FR-R3-Q0343,fr,TESTED,SRC-FR-2021-01,22,22,B,Correct option evidence.
+VF-WP4-FR-0565,FR-R3-Q0343,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about l’adaptation française du poème.
+VF-WP4-FR-0564,FR-R3-Q0343,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about l’adaptation française du poème.
+VF-WP4-FR-0582,FR-R3-Q0344,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about la place du Canada dans le Commonwealth.
+VF-WP4-FR-0583,FR-R3-Q0344,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about la place du Canada dans le Commonwealth.
+VF-WP4-FR-0574,FR-R3-Q0344,fr,TESTED,SRC-FR-2021-01,22,22,C,Correct option evidence.
+VF-WP4-FR-0580,FR-R3-Q0344,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about la place du Canada dans le Commonwealth.
+VF-WP4-FR-0589,FR-R3-Q0345,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about des exemples d’États successeurs de l’Empire.
+VF-WP4-FR-0590,FR-R3-Q0345,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about des exemples d’États successeurs de l’Empire.
+VF-WP4-FR-0588,FR-R3-Q0345,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about des exemples d’États successeurs de l’Empire.
+VF-WP4-FR-0575,FR-R3-Q0345,fr,TESTED,SRC-FR-2021-01,22,22,D,Correct option evidence.
+VF-WP4-FR-0576,FR-R3-Q0346,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0577,FR-R3-Q0347,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0578,FR-R3-Q0348,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0579,FR-R3-Q0349,fr,TESTED,SRC-FR-2021-01,22,22,A,Correct option evidence.
+VF-WP4-FR-0587,FR-R3-Q0349,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about les entreprises pendant la Grande Dépression.
+VF-WP4-FR-0588,FR-R3-Q0349,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about les entreprises pendant la Grande Dépression.
+VF-WP4-FR-0589,FR-R3-Q0349,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about les entreprises pendant la Grande Dépression.
+VF-WP4-FR-0577,FR-R3-Q0350,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about les difficultés des agriculteurs de l’Ouest canadien.
+VF-WP4-FR-0580,FR-R3-Q0350,fr,TESTED,SRC-FR-2021-01,22,22,B,Correct option evidence.
+VF-WP4-FR-0578,FR-R3-Q0350,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about les difficultés des agriculteurs de l’Ouest canadien.
+VF-WP4-FR-0576,FR-R3-Q0350,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about les difficultés des agriculteurs de l’Ouest canadien.
+VF-WP4-FR-0583,FR-R3-Q0351,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about le rôle de la Banque du Canada.
+VF-WP4-FR-0579,FR-R3-Q0351,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about le rôle de la Banque du Canada.
+VF-WP4-FR-0582,FR-R3-Q0351,fr,TESTED,SRC-FR-2021-01,22,22,C,Correct option evidence.
+VF-WP4-FR-0580,FR-R3-Q0351,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about le rôle de la Banque du Canada.
+VF-WP4-FR-0583,FR-R3-Q0352,fr,TESTED,SRC-FR-2021-01,22,22,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0585,FR-R3-Q0353,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about l’immigration pendant cette période.
+VF-WP4-FR-0586,FR-R3-Q0353,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about l’immigration pendant cette période.
+VF-WP4-FR-0587,FR-R3-Q0353,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about l’immigration pendant cette période.
+VF-WP4-FR-0584,FR-R3-Q0353,fr,TESTED,SRC-FR-2021-01,22,22,D,Correct option evidence.
+VF-WP4-FR-0585,FR-R3-Q0354,fr,TESTED,SRC-FR-2021-01,22,22,A,Correct option evidence.
+VF-WP4-FR-0576,FR-R3-Q0354,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about les réfugiés qui tentent de fuir l’Allemagne nazie en 1939.
+VF-WP4-FR-0578,FR-R3-Q0354,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about les réfugiés qui tentent de fuir l’Allemagne nazie en 1939.
+VF-WP4-FR-0577,FR-R3-Q0354,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about les réfugiés qui tentent de fuir l’Allemagne nazie en 1939.
+VF-WP4-FR-0585,FR-R3-Q0355,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about les origines et le lieu de naissance de Phil Edwards.
+VF-WP4-FR-0586,FR-R3-Q0355,fr,TESTED,SRC-FR-2021-01,22,22,B,Correct option evidence.
+VF-WP4-FR-0588,FR-R3-Q0355,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about les origines et le lieu de naissance de Phil Edwards.
+VF-WP4-FR-0587,FR-R3-Q0355,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about les origines et le lieu de naissance de Phil Edwards.
+VF-WP4-FR-0588,FR-R3-Q0356,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about les médailles olympiques de Phil Edwards.
+VF-WP4-FR-0589,FR-R3-Q0356,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about les médailles olympiques de Phil Edwards.
+VF-WP4-FR-0587,FR-R3-Q0356,fr,TESTED,SRC-FR-2021-01,22,22,C,Correct option evidence.
+VF-WP4-FR-0586,FR-R3-Q0356,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about les médailles olympiques de Phil Edwards.
+VF-WP4-FR-0579,FR-R3-Q0357,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about la formation médicale de Phil Edwards.
+VF-WP4-FR-0580,FR-R3-Q0357,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about la formation médicale de Phil Edwards.
+VF-WP4-FR-0582,FR-R3-Q0357,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about la formation médicale de Phil Edwards.
+VF-WP4-FR-0588,FR-R3-Q0357,fr,TESTED,SRC-FR-2021-01,22,22,D,Correct option evidence.
+VF-WP4-FR-0589,FR-R3-Q0358,fr,TESTED,SRC-FR-2021-01,22,22,A,Correct option evidence.
+VF-WP4-FR-0582,FR-R3-Q0358,fr,DISTRACTOR,SRC-FR-2021-01,22,22,B,Distractor fact is accurate in its own context but does not answer the stem about le grade militaire de Phil Edwards pendant la guerre.
+VF-WP4-FR-0579,FR-R3-Q0358,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about le grade militaire de Phil Edwards pendant la guerre.
+VF-WP4-FR-0580,FR-R3-Q0358,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about le grade militaire de Phil Edwards pendant la guerre.
+VF-WP4-FR-0582,FR-R3-Q0359,fr,DISTRACTOR,SRC-FR-2021-01,22,22,A,Distractor fact is accurate in its own context but does not answer the stem about le travail médical de Phil Edwards à Montréal.
+VF-WP4-FR-0590,FR-R3-Q0359,fr,TESTED,SRC-FR-2021-01,22,22,B,Correct option evidence.
+VF-WP4-FR-0583,FR-R3-Q0359,fr,DISTRACTOR,SRC-FR-2021-01,22,22,C,Distractor fact is accurate in its own context but does not answer the stem about le travail médical de Phil Edwards à Montréal.
+VF-WP4-FR-0584,FR-R3-Q0359,fr,DISTRACTOR,SRC-FR-2021-01,22,22,D,Distractor fact is accurate in its own context but does not answer the stem about le travail médical de Phil Edwards à Montréal.
+VF-WP4-FR-0598,FR-R3-Q0360,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about l’objectif de l’invasion alliée.
+VF-WP4-FR-0596,FR-R3-Q0360,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about l’objectif de l’invasion alliée.
+VF-WP4-FR-0591,FR-R3-Q0360,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0597,FR-R3-Q0360,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about l’objectif de l’invasion alliée.
+VF-WP4-FR-0592,FR-R3-Q0361,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0593,FR-R3-Q0362,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0592,FR-R3-Q0363,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about les soldats canadiens à la plage Juno.
+VF-WP4-FR-0591,FR-R3-Q0363,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about les soldats canadiens à la plage Juno.
+VF-WP4-FR-0593,FR-R3-Q0363,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about les soldats canadiens à la plage Juno.
+VF-WP4-FR-0594,FR-R3-Q0363,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0600,FR-R3-Q0363,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0595,FR-R3-Q0364,fr,TESTED,SRC-FR-2021-01,23,23,A,Correct option evidence.
+VF-WP4-FR-0592,FR-R3-Q0364,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le tableau représentant la prise de la plage Juno.
+VF-WP4-FR-0591,FR-R3-Q0364,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le tableau représentant la prise de la plage Juno.
+VF-WP4-FR-0593,FR-R3-Q0364,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about le tableau représentant la prise de la plage Juno.
+VF-WP4-FR-0596,FR-R3-Q0365,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0596,FR-R3-Q0366,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about la libération des Pays-Bas.
+VF-WP4-FR-0597,FR-R3-Q0366,fr,TESTED,SRC-FR-2021-01,23,23,B,Correct option evidence.
+VF-WP4-FR-0595,FR-R3-Q0366,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about la libération des Pays-Bas.
+VF-WP4-FR-0598,FR-R3-Q0366,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about la libération des Pays-Bas.
+VF-WP4-FR-0598,FR-R3-Q0367,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0591,FR-R3-Q0368,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about la durée de la guerre en Europe.
+VF-WP4-FR-0593,FR-R3-Q0368,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about la durée de la guerre en Europe.
+VF-WP4-FR-0599,FR-R3-Q0368,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0592,FR-R3-Q0368,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about la durée de la guerre en Europe.
+VF-WP4-FR-0601,FR-R3-Q0369,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0608,FR-R3-Q0370,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le rôle politique d’Adolf Hitler.
+VF-WP4-FR-0607,FR-R3-Q0370,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le rôle politique d’Adolf Hitler.
+VF-WP4-FR-0609,FR-R3-Q0370,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le rôle politique d’Adolf Hitler.
+VF-WP4-FR-0602,FR-R3-Q0370,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0603,FR-R3-Q0371,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0604,FR-R3-Q0372,fr,TESTED,SRC-FR-2021-01,23,23,A,Correct option evidence.
+VF-WP4-FR-0605,FR-R3-Q0372,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about l’étendue des conquêtes nazies en Europe.
+VF-WP4-FR-0603,FR-R3-Q0372,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about l’étendue des conquêtes nazies en Europe.
+VF-WP4-FR-0606,FR-R3-Q0372,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about l’étendue des conquêtes nazies en Europe.
+VF-WP4-FR-0603,FR-R3-Q0373,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about l’alliance du Canada pendant la guerre.
+VF-WP4-FR-0605,FR-R3-Q0373,fr,TESTED,SRC-FR-2021-01,23,23,B,Correct option evidence.
+VF-WP4-FR-0602,FR-R3-Q0373,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about l’alliance du Canada pendant la guerre.
+VF-WP4-FR-0601,FR-R3-Q0373,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about l’alliance du Canada pendant la guerre.
+VF-WP4-FR-0603,FR-R3-Q0374,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le service militaire des Canadiens et des Terre-Neuviens.
+VF-WP4-FR-0602,FR-R3-Q0374,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le service militaire des Canadiens et des Terre-Neuviens.
+VF-WP4-FR-0606,FR-R3-Q0374,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0604,FR-R3-Q0374,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about le service militaire des Canadiens et des Terre-Neuviens.
+VF-WP4-FR-0604,FR-R3-Q0375,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le statut de Terre-Neuve pendant la guerre.
+VF-WP4-FR-0603,FR-R3-Q0375,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le statut de Terre-Neuve pendant la guerre.
+VF-WP4-FR-0605,FR-R3-Q0375,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le statut de Terre-Neuve pendant la guerre.
+VF-WP4-FR-0607,FR-R3-Q0375,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0608,FR-R3-Q0376,fr,TESTED,SRC-FR-2021-01,23,23,A,Correct option evidence.
+VF-WP4-FR-0620,FR-R3-Q0376,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le chiffre de population donné dans le passage du guide.
+VF-WP4-FR-0621,FR-R3-Q0376,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le chiffre de population donné dans le passage du guide.
+VF-WP4-FR-0619,FR-R3-Q0376,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about le chiffre de population donné dans le passage du guide.
+VF-WP4-FR-0611,FR-R3-Q0377,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le nombre de personnes tuées parmi celles qui ont servi.
+VF-WP4-FR-0609,FR-R3-Q0377,fr,TESTED,SRC-FR-2021-01,23,23,B,Correct option evidence.
+VF-WP4-FR-0614,FR-R3-Q0377,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le nombre de personnes tuées parmi celles qui ont servi.
+VF-WP4-FR-0612,FR-R3-Q0377,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about le nombre de personnes tuées parmi celles qui ont servi.
+VF-WP4-FR-0620,FR-R3-Q0378,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about la défense de Hong Kong.
+VF-WP4-FR-0619,FR-R3-Q0378,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about la défense de Hong Kong.
+VF-WP4-FR-0610,FR-R3-Q0378,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0621,FR-R3-Q0378,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about la défense de Hong Kong.
+VF-WP4-FR-0611,FR-R3-Q0379,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0614,FR-R3-Q0380,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about la participation de l’ARC à la bataille d’Angleterre.
+VF-WP4-FR-0610,FR-R3-Q0380,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about la participation de l’ARC à la bataille d’Angleterre.
+VF-WP4-FR-0611,FR-R3-Q0380,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about la participation de l’ARC à la bataille d’Angleterre.
+VF-WP4-FR-0612,FR-R3-Q0380,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0614,FR-R3-Q0381,fr,TESTED,SRC-FR-2021-01,23,23,A,Correct option evidence.
+VF-WP4-FR-0610,FR-R3-Q0381,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about la contribution du Canada à l’effort aérien allié.
+VF-WP4-FR-0611,FR-R3-Q0381,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about la contribution du Canada à l’effort aérien allié.
+VF-WP4-FR-0612,FR-R3-Q0381,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about la contribution du Canada à l’effort aérien allié.
+VF-WP4-FR-0621,FR-R3-Q0382,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le Programme d’entraînement aérien du Commonwealth britannique.
+VF-WP4-FR-0615,FR-R3-Q0382,fr,TESTED,SRC-FR-2021-01,23,23,B,Correct option evidence.
+VF-WP4-FR-0620,FR-R3-Q0382,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le Programme d’entraînement aérien du Commonwealth britannique.
+VF-WP4-FR-0622,FR-R3-Q0382,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about le Programme d’entraînement aérien du Commonwealth britannique.
+VF-WP4-FR-0624,FR-R3-Q0383,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le soutien apporté par la Marine marchande du Canada.
+VF-WP4-FR-0627,FR-R3-Q0383,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le soutien apporté par la Marine marchande du Canada.
+VF-WP4-FR-0617,FR-R3-Q0383,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0626,FR-R3-Q0383,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about le soutien apporté par la Marine marchande du Canada.
+VF-WP4-FR-0605,FR-R3-Q0384,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about la marine canadienne à la fin de la Seconde Guerre mondiale.
+VF-WP4-FR-0606,FR-R3-Q0384,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about la marine canadienne à la fin de la Seconde Guerre mondiale.
+VF-WP4-FR-0607,FR-R3-Q0384,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about la marine canadienne à la fin de la Seconde Guerre mondiale.
+VF-WP4-FR-0618,FR-R3-Q0384,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0619,FR-R3-Q0385,fr,TESTED,SRC-FR-2021-01,23,23,A,Correct option evidence.
+VF-WP4-FR-0622,FR-R3-Q0385,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about l’invasion des îles Aléoutiennes par le Japon.
+VF-WP4-FR-0623,FR-R3-Q0385,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about l’invasion des îles Aléoutiennes par le Japon.
+VF-WP4-FR-0621,FR-R3-Q0385,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about l’invasion des îles Aléoutiennes par le Japon.
+VF-WP4-FR-0602,FR-R3-Q0386,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about l’attaque contre un phare de l’île de Vancouver.
+VF-WP4-FR-0620,FR-R3-Q0386,fr,TESTED,SRC-FR-2021-01,23,23,B,Correct option evidence.
+VF-WP4-FR-0629,FR-R3-Q0386,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about l’attaque contre un phare de l’île de Vancouver.
+VF-WP4-FR-0601,FR-R3-Q0386,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about l’attaque contre un phare de l’île de Vancouver.
+VF-WP4-FR-0627,FR-R3-Q0387,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about les ballons incendiaires japonais au-dessus du Canada.
+VF-WP4-FR-0629,FR-R3-Q0387,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about les ballons incendiaires japonais au-dessus du Canada.
+VF-WP4-FR-0621,FR-R3-Q0387,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0601,FR-R3-Q0387,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about les ballons incendiaires japonais au-dessus du Canada.
+VF-WP4-FR-0604,FR-R3-Q0388,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about le traitement des prisonniers de guerre canadiens à Hong Kong.
+VF-WP4-FR-0602,FR-R3-Q0388,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about le traitement des prisonniers de guerre canadiens à Hong Kong.
+VF-WP4-FR-0603,FR-R3-Q0388,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about le traitement des prisonniers de guerre canadiens à Hong Kong.
+VF-WP4-FR-0622,FR-R3-Q0388,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.
+VF-WP4-FR-0623,FR-R3-Q0389,fr,TESTED,SRC-FR-2021-01,23,23,,Tested fact; T/F statement is evaluated against the verified source claim.
+VF-WP4-FR-0624,FR-R3-Q0390,fr,TESTED,SRC-FR-2021-01,23,23,A,Correct option evidence.
+VF-WP4-FR-0629,FR-R3-Q0390,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about la durée de la guerre dans le Pacifique.
+VF-WP4-FR-0602,FR-R3-Q0390,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about la durée de la guerre dans le Pacifique.
+VF-WP4-FR-0601,FR-R3-Q0390,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about la durée de la guerre dans le Pacifique.
+VF-WP4-FR-0619,FR-R3-Q0391,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about ce qui est arrivé aux biens des Canadiens d’origine japonaise.
+VF-WP4-FR-0626,FR-R3-Q0391,fr,TESTED,SRC-FR-2021-01,23,23,B,Correct option evidence.
+VF-WP4-FR-0620,FR-R3-Q0391,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about ce qui est arrivé aux biens des Canadiens d’origine japonaise.
+VF-WP4-FR-0618,FR-R3-Q0391,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about ce qui est arrivé aux biens des Canadiens d’origine japonaise.
+VF-WP4-FR-0619,FR-R3-Q0392,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about l’évaluation du danger par l’armée et la GRC.
+VF-WP4-FR-0618,FR-R3-Q0392,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about l’évaluation du danger par l’armée et la GRC.
+VF-WP4-FR-0627,FR-R3-Q0392,fr,TESTED,SRC-FR-2021-01,23,23,C,Correct option evidence.
+VF-WP4-FR-0620,FR-R3-Q0392,fr,DISTRACTOR,SRC-FR-2021-01,23,23,D,Distractor fact is accurate in its own context but does not answer the stem about l’évaluation du danger par l’armée et la GRC.
+VF-WP4-FR-0627,FR-R3-Q0393,fr,DISTRACTOR,SRC-FR-2021-01,23,23,A,Distractor fact is accurate in its own context but does not answer the stem about l’indemnisation des victimes.
+VF-WP4-FR-0602,FR-R3-Q0393,fr,DISTRACTOR,SRC-FR-2021-01,23,23,B,Distractor fact is accurate in its own context but does not answer the stem about l’indemnisation des victimes.
+VF-WP4-FR-0601,FR-R3-Q0393,fr,DISTRACTOR,SRC-FR-2021-01,23,23,C,Distractor fact is accurate in its own context but does not answer the stem about l’indemnisation des victimes.
+VF-WP4-FR-0629,FR-R3-Q0393,fr,TESTED,SRC-FR-2021-01,23,23,D,Correct option evidence.

@@ -1,0 +1,57 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-WP4-EN-0635,en,CH-05,LU-030,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,MANUAL_REVIEW_ONLY,SRC-EN-2021-01,24,24,Trade and economic growth — left-column body; Full same-page PDF text block(s): 6,"Postwar Canada enjoyed record prosperity and 
+material progress. The world’s restrictive trading 
+policies in the Depression era were opened up 
+by such treaties as the General Agreement on 
+Tariffs and Trade (GATT), now the World Trade 
+Organization (WTO). The discovery of oil in 
+Alberta in 1947 began Canada’s modern energy 
+industry. In 1951, for the first time, a majority of 
+Canadians were able to afford adequate food, 
+shelter and clothing. Between 1945 and 1970, 
+as Canada drew closer to the United States and 
+other trading partners, the country enjoyed one 
+of the strongest economies among industrialized 
+nations. Today, Canadians enjoy one of the 
+world’s highest standards of living—maintained 
+by the hard work of Canadians and by trade with 
+other nations, in particular the United States.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded by Release 2.1 eligibility metadata; not used as a tested fact or distractor pending manual editorial disposition.
+VF-WP4-EN-0645,en,CH-05,LU-032,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,MANUAL_REVIEW_ONLY,SRC-EN-2021-01,24,24,International engagement — left-column body; Full same-page PDF text block(s): 10,"The Cold War began when several liberated 
+countries of eastern Europe became part of a 
+Communist bloc controlled by the Soviet Union 
+under the dictator Josef Stalin.  Canada joined 
+with other democratic countries of the West 
+to form the North Atlantic Treaty Organization 
+(NATO), a military alliance, and with the United 
+States in the North American Aerospace Defence 
+Command (NORAD).",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded by Release 2.1 eligibility metadata; not used as a tested fact or distractor pending manual editorial disposition.
+VF-WP4-FR-0631,fr,CH-05,LU-030,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,MANUAL_REVIEW_ONLY,SRC-FR-2021-01,24,24,Commerce et croissance économique — texte de la colonne gauche; Full same-page PDF text block(s): 5,"Le Canada d’après-guerre connaît une prospérité 
+record et d’importants progrès. Des traités 
+comme l’Accord général sur les tarifs douaniers 
+et le commerce (GATT), aujourd’hui l’Organisation 
+mondiale du commerce (OMC), permettent 
+d’assouplir les politiques commerciales restrictives 
+appliquées partout dans le monde pendant la 
+Grande Dépression. La découverte de gisements 
+de pétrole en Alberta en 1947 lance l’industrie 
+énergétique moderne du Canada. En 1951, pour la 
+première fois, une majorité de Canadiens peuvent 
+se nourrir, se loger et se vêtir de manière adéquate. 
+Entre 1945 et 1970, le Canada se rapproche des 
+États-Unis et d’autres partenaires commerciaux, 
+et l’économie canadienne devient l’une des plus 
+florissantes parmi les nations industrialisées. 
+Aujourd’hui, le niveau de vie des Canadiens – 
+maintenu par leur travail acharné et leurs échanges 
+commerciaux avec d’autres pays, notamment les 
+États-Unis – est l’un des plus élevés du monde.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded by Release 2.1 eligibility metadata; not used as a tested fact or distractor pending manual editorial disposition.
+VF-WP4-FR-0647,fr,CH-05,LU-032,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,MANUAL_REVIEW_ONLY,SRC-FR-2021-01,24,24,Engagement international — texte de la colonne gauche; Full same-page PDF text block(s): 9,"La Guerre froide débute quand plusieurs 
+pays libérés d’Europe de l’Est deviennent 
+membres d’un bloc communiste contrôlé 
+par l’Union soviétique sous la dictature de 
+Joseph Staline. Le Canada s’unit à d’autres 
+pays démocratiques de l’Occident pour former 
+l’Organisation du traité de l’Atlantique Nord 
+(OTAN), une alliance militaire, et aux États‑Unis 
+pour créer le Commandement de la défense 
+aérospatiale de l’Amérique du Nord (NORAD).",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded by Release 2.1 eligibility metadata; not used as a tested fact or distractor pending manual editorial disposition.

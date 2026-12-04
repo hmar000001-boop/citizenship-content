@@ -1,0 +1,38 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-WP4-EN-0492,en,CH-04,LU-026,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-EN-2021-01,20,20,caption: westbound Pacific Express; Full same-page PDF text block(s): 3,"Members of the train 
+crew pose with a 
+westbound Pacific 
+Express, at the 
+first crossing of the 
+Illecillewaet River near 
+Glacier, B.C., 1886",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-EN-0543,en,CH-04,LU-027,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-EN-2021-01,21,21,"Right-side caption group (top to bottom); Full same-page PDF text block(s): 0,8","The First World War
+The Vimy Memorial in 
+France honours those 
+who served and died in 
+the Battle of Vimy Ridge 
+on April 9, 1917, the first 
+British victory of the First 
+World War",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-FR-0508,fr,CH-04,LU-027,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,21,21,La Première Guerre mondiale; Full same-page PDF text block(s): 1,"La plupart des Canadiens sont fiers de faire partie 
+de l’Empire britannique. Plus de 7 000 se portent 
+volontaires pour participer à la guerre d’Afrique 
+du Sud (1899-1902), communément appelée 
+la guerre des Boers, où plus de 260 d’entre 
+eux trouvent la mort. En 1900, des Canadiens 
+combattent dans les batailles de Paardeberg 
+(« montagne aux chevaux ») et de Lillefontein, 
+des victoires qui renforcent la fierté nationale au 
+Canada.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-FR-0544,fr,CH-04,LU-027,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,21,21,"Légende latérale droite (de haut en bas); Full same-page PDF text block(s): 0,8","La Première Guerre mondiale
+Le monument 
+commémoratif de 
+Vimy, en France, rend 
+hommage à ceux qui 
+ont servi et qui ont 
+été tués à la bataille 
+de la crête de Vimy le 
+9 avril 1917, la première 
+victoire britannique 
+de la Première Guerre 
+mondiale",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.

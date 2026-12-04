@@ -1,0 +1,7 @@
+﻿language,source_pdf_id,printed_pages,physical_pdf_pages,rendered_file,render_dpi,inspection_status,notes
+en,SRC-EN-2021-01,17,17,source_verification/en/physical-pdf-page-17.png,250,VISUALLY_INSPECTED,High-resolution 250 dpi render inspected; text blocks and relevant page content were checked against the same-language text layer.
+en,SRC-EN-2021-01,18–19,18,source_verification/en/physical-pdf-page-18.png,250,VISUALLY_INSPECTED,"High-resolution 250 dpi render inspected for Confederation, Dominion captions and expansion content; the printed spread includes pp.18–19."
+en,SRC-EN-2021-01,18–19,19,source_verification/en/physical-pdf-page-19.png,250,DUPLICATE_SCAN_IDENTIFIED,Physical PDF page 19 retained as provenance; pixel-identical to physical page 18 in this source PDF and not counted as independent visual evidence.
+fr,SRC-FR-2021-01,17,17,source_verification/fr/physical-pdf-page-17.png,250,VISUALLY_INSPECTED,High-resolution 250 dpi render inspected; text blocks and relevant page content were checked against the same-language text layer.
+fr,SRC-FR-2021-01,18–19,18,source_verification/fr/physical-pdf-page-18.png,250,VISUALLY_INSPECTED,"High-resolution 250 dpi render inspected for Confederation, Dominion captions and expansion content; the printed spread includes pp.18–19."
+fr,SRC-FR-2021-01,18–19,19,source_verification/fr/physical-pdf-page-19.png,250,DUPLICATE_SCAN_IDENTIFIED,Physical PDF page 19 retained as provenance; pixel-identical to physical page 18 in this source PDF and not counted as independent visual evidence.

@@ -1,0 +1,124 @@
+﻿fact_id,language,time_sensitivity,temporal_scope,generated_question_id,time_anchor_in_stem,note
+VF-WP4-EN-0559,en,STABLE,Guide description of an annual commemoration.,EN-R3-Q0347,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0560,en,STABLE,Contemporary framing in the 2021 guide; retain its stated scope.,EN-R3-Q0348,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0561,en,STABLE,Guide description of an annual commemorative practice.,EN-R3-Q0349,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0562,en,STABLE,Guide description of an annual commemorative practice; preserve the precise time formulation.,EN-R3-Q0350,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0563,en,STABLE,Aggregate figure as stated by the 2021 guide; scope is the preceding Remembrance Day passage.,EN-R3-Q0351,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0564,en,STABLE,Aggregate figure as stated by the 2021 guide; scope is the preceding Remembrance Day passage.,EN-R3-Q0352,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0565,en,STABLE,Biographical and publication-era attribution as stated in the guide.,EN-R3-Q0353,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0566,en,STABLE,The guide’s description of commemorative reception.,EN-R3-Q0354,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0571,en,STABLE,Historical description of the post-First-World-War transition; wording is retained as the guide presents it.,EN-R3-Q0355,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0572,en,GUIDE_DATE_SCOPED,Present-tense wording in the 2021 guide; not a claim about Canada’s status in 2026.,EN-R3-Q0356,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0573,en,STABLE,Examples only; preserve the guide’s grouping without adding or updating countries.,EN-R3-Q0357,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0574,en,STABLE,Period characterization as stated in the guide.,EN-R3-Q0358,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0575,en,STABLE,Preserve the guide’s stated causal framing and alternative name.,EN-R3-Q0359,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0576,en,STABLE,Statistic with its explicit year; do not detach the percentage from 1933.,EN-R3-Q0360,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0577,en,STABLE,Qualitative scale remains “many”; no additional count inferred.,EN-R3-Q0361,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0578,en,STABLE,Retain the source’s geographic comparison and both stated causes.,EN-R3-Q0362,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0579,en,STABLE,"Describes growing demand, not necessarily enactment of every listed measure.",EN-R3-Q0363,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0580,en,STABLE,Retain the guide’s concise description of the institution’s role.,EN-R3-Q0364,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0581,en,STABLE,Explicit year as stated by the guide.,EN-R3-Q0365,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0582,en,STABLE,The source does not specify a numerical magnitude or a more precise start/end date in this sentence.,EN-R3-Q0366,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0583,en,STABLE,Preserve “many” and the 1939 reference; do not substitute a later policy description.,EN-R3-Q0367,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0584,en,STABLE,Caption biography; retain the historical place name used by the English edition.,EN-R3-Q0368,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0585,en,STABLE,Preserve the three listed Olympic years; the guide does not allocate a medal count by year in this caption.,EN-R3-Q0369,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0586,en,STABLE,Caption biography; preserve the institution name as printed.,EN-R3-Q0370,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0587,en,STABLE,Preserve the rank and service period stated by the caption.,EN-R3-Q0371,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0588,en,STABLE,Preserve the caption’s wording “expert”; do not infer a formal specialty credential.,EN-R3-Q0372,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0589,en,STABLE,Second World War; source-era account.,EN-R3-Q0373,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0590,en,STABLE,1943–44.,EN-R3-Q0374,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0591,en,STABLE,"June 6, 1944.",EN-R3-Q0375,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0592,en,STABLE,"June 6, 1944; D-Day.",EN-R3-Q0376,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0593,en,STABLE,The guide’s account of D-Day.,EN-R3-Q0377,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0594,en,STABLE,"D-Day, June 6, 1944.",EN-R3-Q0378,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0595,en,STABLE,1944–45.,EN-R3-Q0379,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0596,en,STABLE,"May 8, 1945.",EN-R3-Q0380,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0597,en,STABLE,"European war, 1939–1945 as framed by the guide.",EN-R3-Q0381,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0598,en,STABLE,"Second World War; D-Day, June 6, 1944.",EN-R3-Q0376,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0599,en,STABLE,1939.,EN-R3-Q0382,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0600,en,STABLE,At the beginning of the Second World War as described by the guide.,EN-R3-Q0383,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0601,en,STABLE,1939; beginning of the Second World War.,EN-R3-Q0384,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0602,en,STABLE,"Second World War, as framed by the guide.",EN-R3-Q0385,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0603,en,STABLE,Second World War.,EN-R3-Q0386,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0604,en,STABLE,Second World War.,EN-R3-Q0387,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0605,en,STABLE,The guide’s Second World War context.,EN-R3-Q0388,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0606,en,STABLE,Second World War passage; guide’s historical context.,EN-R3-Q0389,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0607,en,STABLE,Second World War.,EN-R3-Q0390,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0608,en,STABLE,1941.,EN-R3-Q0391,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0609,en,STABLE,1942.,EN-R3-Q0392,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0610,en,STABLE,Second World War.,EN-R3-Q0393,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0611,en,STABLE,Second World War.,EN-R3-Q0394,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0612,en,STABLE,Second World War.,EN-R3-Q0395,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0613,en,STABLE,Second World War.,EN-R3-Q0396,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0615,en,STABLE,Second World War.,EN-R3-Q0397,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0616,en,STABLE,At the end of the Second World War.,EN-R3-Q0398,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0617,en,STABLE,"Pacific war, Second World War.",EN-R3-Q0399,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0618,en,STABLE,"Pacific war, Second World War.",EN-R3-Q0400,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0619,en,STABLE,"Pacific war, Second World War.",EN-R3-Q0401,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0620,en,STABLE,Second World War; Pacific war.,EN-R3-Q0402,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0621,en,STABLE,"August 14, 1945.",EN-R3-Q0403,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0622,en,STABLE,"Pacific war; ending August 14, 1945.",EN-R3-Q0404,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0623,en,STABLE,Second World War.,EN-R3-Q0405,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0624,en,STABLE,Second World War.,EN-R3-Q0406,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0625,en,STABLE,Second World War.,EN-R3-Q0407,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0626,en,STABLE,1988.,EN-R3-Q0408,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0627,en,STABLE,The 1988 apology/redress passage.,EN-R3-Q0409,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0560,fr,STABLE,Description d’une commémoration annuelle dans le guide.,FR-R3-Q0336,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0562,fr,STABLE,Description d’une pratique commémorative selon le guide.,FR-R3-Q0337,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0563,fr,STABLE,Description d’une pratique commémorative; préserver la formulation temporelle exacte.,FR-R3-Q0338,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0564,fr,STABLE,Chiffre global tel que donné dans l’édition 2021; portée liée au passage précédent.,FR-R3-Q0339,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0565,fr,STABLE,Chiffre global tel que donné dans l’édition 2021; portée liée au passage précédent.,FR-R3-Q0340,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0566,fr,STABLE,Attribution biographique et chronologique telle qu’indiquée dans le guide.,FR-R3-Q0341,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0567,fr,STABLE,Description de la réception commémorative selon le guide.,FR-R3-Q0342,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0568,fr,STABLE,Élément explicite dans l’édition française; aucune mention équivalente de Jean Pariseau n’est ajoutée à partir de l’édition anglaise.,FR-R3-Q0343,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0574,fr,GUIDE_DATE_SCOPED,Formulation au présent dans le guide de 2021; ne pas la présenter comme une vérification du statut en 2026.,FR-R3-Q0344,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0575,fr,STABLE,Exemples seulement; conserver le regroupement du guide sans ajouter ni actualiser de pays.,FR-R3-Q0345,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0576,fr,STABLE,Caractérisation de la période selon le guide.,FR-R3-Q0346,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0577,fr,STABLE,Conserver le lien causal formulé par le guide et la date précisée.,FR-R3-Q0347,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0578,fr,STABLE,Statistique avec l’année explicitement indiquée; conserver la forme numérique française.,FR-R3-Q0348,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0579,fr,STABLE,Conserver l’échelle qualitative « de nombreuses »; aucun nombre supplémentaire n’est inféré.,FR-R3-Q0349,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0580,fr,STABLE,Conserver la comparaison géographique et les deux causes données.,FR-R3-Q0350,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0582,fr,STABLE,Conserver la brève description du rôle de l’institution telle qu’elle apparaît dans le guide.,FR-R3-Q0351,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0583,fr,STABLE,Année explicite telle qu’indiquée dans le guide.,FR-R3-Q0352,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0584,fr,STABLE,La phrase ne précise ni ampleur numérique ni dates de début et de fin plus précises.,FR-R3-Q0353,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0585,fr,STABLE,Conserver « beaucoup » et la référence à 1939; ne pas substituer une description de politique ultérieure.,FR-R3-Q0354,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0586,fr,STABLE,Biographie de légende; conserver le nom de lieu historique et la parenthèse tels qu’imprimés en français.,FR-R3-Q0355,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0587,fr,STABLE,Conserver les trois années; la légende ne répartit pas le nombre de médailles par année.,FR-R3-Q0356,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0588,fr,STABLE,Biographie de légende; conserver le nom de l’établissement tel qu’imprimé.,FR-R3-Q0357,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0589,fr,STABLE,Conserver le rang et la période de service indiqués dans la légende.,FR-R3-Q0358,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0590,fr,STABLE,Conserver la formulation française « médecin spécialiste »; ne pas harmoniser avec le choix lexical anglais « expert ».,FR-R3-Q0359,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0591,fr,STABLE,Seconde Guerre mondiale; récit du guide.,FR-R3-Q0360,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0592,fr,STABLE,1943-1944.,FR-R3-Q0361,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0593,fr,STABLE,6 juin 1944.,FR-R3-Q0362,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0594,fr,STABLE,6 juin 1944; jour J.,FR-R3-Q0363,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0595,fr,STABLE,Récit du guide sur le jour J.,FR-R3-Q0364,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0596,fr,STABLE,"Jour J, 6 juin 1944.",FR-R3-Q0365,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0597,fr,STABLE,1944-1945.,FR-R3-Q0366,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0598,fr,STABLE,8 mai 1945.,FR-R3-Q0367,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0599,fr,STABLE,Guerre en Europe; période décrite par le guide.,FR-R3-Q0368,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0600,fr,STABLE,Seconde Guerre mondiale; 6 juin 1944 (jour J).,FR-R3-Q0363,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0601,fr,STABLE,1939.,FR-R3-Q0369,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0602,fr,STABLE,"Début de la Seconde Guerre mondiale, selon le guide.",FR-R3-Q0370,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0603,fr,STABLE,1939; début de la Seconde Guerre mondiale.,FR-R3-Q0371,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0604,fr,STABLE,"Seconde Guerre mondiale, selon le guide.",FR-R3-Q0372,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0605,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0373,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0606,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0374,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0607,fr,STABLE,Contexte de la Seconde Guerre mondiale présenté par le guide.,FR-R3-Q0375,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0608,fr,STABLE,Contexte historique de la Seconde Guerre mondiale.,FR-R3-Q0376,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0609,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0377,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0610,fr,STABLE,1941.,FR-R3-Q0378,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0611,fr,STABLE,1942.,FR-R3-Q0379,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0612,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0380,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0614,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0381,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0615,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0382,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0617,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0383,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0618,fr,STABLE,À la fin de la Seconde Guerre mondiale.,FR-R3-Q0384,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0619,fr,STABLE,"Guerre du Pacifique, Seconde Guerre mondiale.",FR-R3-Q0385,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0620,fr,STABLE,"Guerre du Pacifique, Seconde Guerre mondiale.",FR-R3-Q0386,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0621,fr,STABLE,"Guerre du Pacifique, Seconde Guerre mondiale.",FR-R3-Q0387,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0622,fr,STABLE,Seconde Guerre mondiale; guerre du Pacifique.,FR-R3-Q0388,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0623,fr,STABLE,14 août 1945.,FR-R3-Q0389,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0624,fr,STABLE,Guerre du Pacifique; fin le 14 août 1945.,FR-R3-Q0390,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0626,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0391,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0627,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0392,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0629,fr,STABLE,Passage sur les excuses et les réparations de 1988.,FR-R3-Q0393,True,Guide-era proposition; do not silently update beyond the 2021 source.

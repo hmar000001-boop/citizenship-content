@@ -1,0 +1,549 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-WP4-EN-0481,EN-R3-Q0275,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0482,EN-R3-Q0276,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0483,EN-R3-Q0277,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0489,EN-R3-Q0278,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe the driving of the last spike.
+VF-WP4-EN-0504,EN-R3-Q0278,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe the driving of the last spike.
+VF-WP4-EN-0505,EN-R3-Q0278,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe the driving of the last spike.
+VF-WP4-EN-0484,EN-R3-Q0278,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0484,EN-R3-Q0278,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0488,EN-R3-Q0279,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe Donald Smith.
+VF-WP4-EN-0500,EN-R3-Q0279,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe Donald Smith.
+VF-WP4-EN-0485,EN-R3-Q0279,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0501,EN-R3-Q0279,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe Donald Smith.
+VF-WP4-EN-0485,EN-R3-Q0279,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0496,EN-R3-Q0280,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe financing of the railway project.
+VF-WP4-EN-0489,EN-R3-Q0280,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe financing of the railway project.
+VF-WP4-EN-0505,EN-R3-Q0280,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe financing of the railway project.
+VF-WP4-EN-0486,EN-R3-Q0280,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0486,EN-R3-Q0280,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0487,EN-R3-Q0281,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0485,EN-R3-Q0282,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe discrimination against Chinese railway workers.
+VF-WP4-EN-0501,EN-R3-Q0282,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe discrimination against Chinese railway workers.
+VF-WP4-EN-0488,EN-R3-Q0282,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0494,EN-R3-Q0282,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe discrimination against Chinese railway workers.
+VF-WP4-EN-0488,EN-R3-Q0282,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0505,EN-R3-Q0283,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe the Head Tax.
+VF-WP4-EN-0484,EN-R3-Q0283,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe the Head Tax.
+VF-WP4-EN-0504,EN-R3-Q0283,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe the Head Tax.
+VF-WP4-EN-0489,EN-R3-Q0283,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0489,EN-R3-Q0283,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0490,EN-R3-Q0284,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0483,EN-R3-Q0285,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe the railway’s “ribbons of steel”.
+VF-WP4-EN-0482,EN-R3-Q0285,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe the railway’s “ribbons of steel”.
+VF-WP4-EN-0491,EN-R3-Q0285,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0495,EN-R3-Q0285,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe the railway’s “ribbons of steel”.
+VF-WP4-EN-0491,EN-R3-Q0285,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0483,EN-R3-Q0286,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe the Chinese workers’ camp at Kamloops.
+VF-WP4-EN-0482,EN-R3-Q0286,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe the Chinese workers’ camp at Kamloops.
+VF-WP4-EN-0495,EN-R3-Q0286,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe the Chinese workers’ camp at Kamloops.
+VF-WP4-EN-0493,EN-R3-Q0286,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0493,EN-R3-Q0286,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0494,EN-R3-Q0287,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0495,EN-R3-Q0288,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0496,EN-R3-Q0289,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0487,EN-R3-Q0290,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe American immigration to Canada.
+VF-WP4-EN-0497,EN-R3-Q0290,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0486,EN-R3-Q0290,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe American immigration to Canada.
+VF-WP4-EN-0499,EN-R3-Q0290,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe American immigration to Canada.
+VF-WP4-EN-0497,EN-R3-Q0290,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0503,EN-R3-Q0291,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe Sir Wilfrid Laurier’s place in Canadian political history.
+VF-WP4-EN-0485,EN-R3-Q0291,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe Sir Wilfrid Laurier’s place in Canadian political history.
+VF-WP4-EN-0498,EN-R3-Q0291,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0495,EN-R3-Q0291,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe Sir Wilfrid Laurier’s place in Canadian political history.
+VF-WP4-EN-0498,EN-R3-Q0291,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0487,EN-R3-Q0292,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe Laurier’s encouragement of western immigration.
+VF-WP4-EN-0497,EN-R3-Q0292,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe Laurier’s encouragement of western immigration.
+VF-WP4-EN-0486,EN-R3-Q0292,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe Laurier’s encouragement of western immigration.
+VF-WP4-EN-0499,EN-R3-Q0292,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0499,EN-R3-Q0292,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0503,EN-R3-Q0293,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe the 2021 guide’s statement about Laurier’s portrait.
+VF-WP4-EN-0500,EN-R3-Q0293,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0485,EN-R3-Q0293,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe the 2021 guide’s statement about Laurier’s portrait.
+VF-WP4-EN-0488,EN-R3-Q0293,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe the 2021 guide’s statement about Laurier’s portrait.
+VF-WP4-EN-0500,EN-R3-Q0293,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0488,EN-R3-Q0294,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe railway-enabled settlement of the West.
+VF-WP4-EN-0485,EN-R3-Q0294,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe railway-enabled settlement of the West.
+VF-WP4-EN-0501,EN-R3-Q0294,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0494,EN-R3-Q0294,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe railway-enabled settlement of the West.
+VF-WP4-EN-0501,EN-R3-Q0294,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0495,EN-R3-Q0295,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,This option is a different source-supported detail and does not describe Ukrainian immigration to the West.
+VF-WP4-EN-0482,EN-R3-Q0295,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe Ukrainian immigration to the West.
+VF-WP4-EN-0498,EN-R3-Q0295,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe Ukrainian immigration to the West.
+VF-WP4-EN-0502,EN-R3-Q0295,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0502,EN-R3-Q0295,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0503,EN-R3-Q0296,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0484,EN-R3-Q0297,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,"This option is a different source-supported detail and does not describe immigration from Germany, France, Norway and Sweden."
+VF-WP4-EN-0504,EN-R3-Q0297,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0489,EN-R3-Q0297,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,"This option is a different source-supported detail and does not describe immigration from Germany, France, Norway and Sweden."
+VF-WP4-EN-0490,EN-R3-Q0297,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,"This option is a different source-supported detail and does not describe immigration from Germany, France, Norway and Sweden."
+VF-WP4-EN-0504,EN-R3-Q0297,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0505,EN-R3-Q0298,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0489,EN-R3-Q0298,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,B,This option is a different source-supported detail and does not describe the development of western agriculture.
+VF-WP4-EN-0484,EN-R3-Q0298,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,C,This option is a different source-supported detail and does not describe the development of western agriculture.
+VF-WP4-EN-0486,EN-R3-Q0298,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,20,20,D,This option is a different source-supported detail and does not describe the development of western agriculture.
+VF-WP4-EN-0505,EN-R3-Q0298,en,TESTED,SRC-EN-2021-01,20,20,,Primary tested fact.
+VF-WP4-EN-0506,EN-R3-Q0299,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0507,EN-R3-Q0300,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0515,EN-R3-Q0301,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Canadian deaths in the South African War.
+VF-WP4-EN-0514,EN-R3-Q0301,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Canadian deaths in the South African War.
+VF-WP4-EN-0508,EN-R3-Q0301,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0526,EN-R3-Q0301,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Canadian deaths in the South African War.
+VF-WP4-EN-0508,EN-R3-Q0301,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0547,EN-R3-Q0302,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the battles of Paardeberg and Lillefontein.
+VF-WP4-EN-0548,EN-R3-Q0302,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the battles of Paardeberg and Lillefontein.
+VF-WP4-EN-0545,EN-R3-Q0302,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the battles of Paardeberg and Lillefontein.
+VF-WP4-EN-0509,EN-R3-Q0302,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0509,EN-R3-Q0302,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0537,EN-R3-Q0303,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the effect of the South African War victories.
+VF-WP4-EN-0510,EN-R3-Q0303,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0513,EN-R3-Q0303,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the effect of the South African War victories.
+VF-WP4-EN-0529,EN-R3-Q0303,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the effect of the South African War victories.
+VF-WP4-EN-0510,EN-R3-Q0303,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0511,EN-R3-Q0304,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0512,EN-R3-Q0305,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0513,EN-R3-Q0306,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0514,EN-R3-Q0307,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0528,EN-R3-Q0307,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Canadian service in the First World War.
+VF-WP4-EN-0508,EN-R3-Q0307,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe Canadian service in the First World War.
+VF-WP4-EN-0526,EN-R3-Q0307,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Canadian service in the First World War.
+VF-WP4-EN-0514,EN-R3-Q0307,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0515,EN-R3-Q0308,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0516,EN-R3-Q0309,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0533,EN-R3-Q0310,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Canadian soldiers on the battlefield.
+VF-WP4-EN-0506,EN-R3-Q0310,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Canadian soldiers on the battlefield.
+VF-WP4-EN-0517,EN-R3-Q0310,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0527,EN-R3-Q0310,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Canadian soldiers on the battlefield.
+VF-WP4-EN-0517,EN-R3-Q0310,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0533,EN-R3-Q0311,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Canada’s experience on the Western Front.
+VF-WP4-EN-0506,EN-R3-Q0311,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Canada’s experience on the Western Front.
+VF-WP4-EN-0525,EN-R3-Q0311,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe Canada’s experience on the Western Front.
+VF-WP4-EN-0518,EN-R3-Q0311,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0518,EN-R3-Q0311,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0519,EN-R3-Q0312,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0530,EN-R3-Q0313,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the casualty figure given in the Vimy sentence.
+VF-WP4-EN-0520,EN-R3-Q0313,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0554,EN-R3-Q0313,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the casualty figure given in the Vimy sentence.
+VF-WP4-EN-0556,EN-R3-Q0313,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the casualty figure given in the Vimy sentence.
+VF-WP4-EN-0520,EN-R3-Q0313,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0521,EN-R3-Q0314,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0534,EN-R3-Q0314,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the reputation earned at Vimy.
+VF-WP4-EN-0552,EN-R3-Q0314,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the reputation earned at Vimy.
+VF-WP4-EN-0555,EN-R3-Q0314,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the reputation earned at Vimy.
+VF-WP4-EN-0521,EN-R3-Q0314,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0530,EN-R3-Q0315,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the Canadian officer’s Atlantic-to-Pacific statement.
+VF-WP4-EN-0554,EN-R3-Q0315,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the Canadian officer’s Atlantic-to-Pacific statement.
+VF-WP4-EN-0522,EN-R3-Q0315,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0556,EN-R3-Q0315,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the Canadian officer’s Atlantic-to-Pacific statement.
+VF-WP4-EN-0522,EN-R3-Q0315,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0523,EN-R3-Q0316,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0553,EN-R3-Q0317,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe internment of former Austro-Hungarian subjects.
+VF-WP4-EN-0513,EN-R3-Q0317,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe internment of former Austro-Hungarian subjects.
+VF-WP4-EN-0546,EN-R3-Q0317,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe internment of former Austro-Hungarian subjects.
+VF-WP4-EN-0524,EN-R3-Q0317,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0524,EN-R3-Q0317,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0525,EN-R3-Q0318,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0531,EN-R3-Q0319,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the term “enemy aliens”.
+VF-WP4-EN-0526,EN-R3-Q0319,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0519,EN-R3-Q0319,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the term “enemy aliens”.
+VF-WP4-EN-0508,EN-R3-Q0319,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the term “enemy aliens”.
+VF-WP4-EN-0526,EN-R3-Q0319,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0527,EN-R3-Q0320,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0506,EN-R3-Q0320,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the number of internment labour camps.
+VF-WP4-EN-0533,EN-R3-Q0320,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the number of internment labour camps.
+VF-WP4-EN-0517,EN-R3-Q0320,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the number of internment labour camps.
+VF-WP4-EN-0527,EN-R3-Q0320,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0528,EN-R3-Q0321,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0510,EN-R3-Q0322,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Sir Arthur Currie’s command.
+VF-WP4-EN-0555,EN-R3-Q0322,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Sir Arthur Currie’s command.
+VF-WP4-EN-0529,EN-R3-Q0322,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0537,EN-R3-Q0322,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Sir Arthur Currie’s command.
+VF-WP4-EN-0529,EN-R3-Q0322,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0554,EN-R3-Q0323,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the Canadian Corps in the last hundred days.
+VF-WP4-EN-0556,EN-R3-Q0323,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the Canadian Corps in the last hundred days.
+VF-WP4-EN-0507,EN-R3-Q0323,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the Canadian Corps in the last hundred days.
+VF-WP4-EN-0530,EN-R3-Q0323,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0530,EN-R3-Q0323,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0526,EN-R3-Q0324,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the Battle of Amiens.
+VF-WP4-EN-0531,EN-R3-Q0324,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0519,EN-R3-Q0324,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the Battle of Amiens.
+VF-WP4-EN-0508,EN-R3-Q0324,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the Battle of Amiens.
+VF-WP4-EN-0531,EN-R3-Q0324,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0532,EN-R3-Q0325,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0512,EN-R3-Q0325,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,"This option is a different source-supported detail and does not describe the German description of August 8, 1918."
+VF-WP4-EN-0549,EN-R3-Q0325,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,"This option is a different source-supported detail and does not describe the German description of August 8, 1918."
+VF-WP4-EN-0545,EN-R3-Q0325,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,"This option is a different source-supported detail and does not describe the German description of August 8, 1918."
+VF-WP4-EN-0532,EN-R3-Q0325,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0506,EN-R3-Q0326,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the battles following Amiens.
+VF-WP4-EN-0517,EN-R3-Q0326,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the battles following Amiens.
+VF-WP4-EN-0533,EN-R3-Q0326,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0527,EN-R3-Q0326,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the battles following Amiens.
+VF-WP4-EN-0533,EN-R3-Q0326,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0534,EN-R3-Q0327,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0523,EN-R3-Q0328,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Canadian deaths in the First World War.
+VF-WP4-EN-0511,EN-R3-Q0328,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Canadian deaths in the First World War.
+VF-WP4-EN-0514,EN-R3-Q0328,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe Canadian deaths in the First World War.
+VF-WP4-EN-0535,EN-R3-Q0328,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0535,EN-R3-Q0328,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0536,EN-R3-Q0329,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0513,EN-R3-Q0330,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the effect of the war on national and imperial pride.
+VF-WP4-EN-0537,EN-R3-Q0330,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0510,EN-R3-Q0330,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the effect of the war on national and imperial pride.
+VF-WP4-EN-0524,EN-R3-Q0330,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the effect of the war on national and imperial pride.
+VF-WP4-EN-0537,EN-R3-Q0330,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0538,EN-R3-Q0331,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0509,EN-R3-Q0331,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the Fort Garry Horse caption.
+VF-WP4-EN-0547,EN-R3-Q0331,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the Fort Garry Horse caption.
+VF-WP4-EN-0548,EN-R3-Q0331,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the Fort Garry Horse caption.
+VF-WP4-EN-0538,EN-R3-Q0331,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0517,EN-R3-Q0332,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Sir Arthur Currie as a reserve officer.
+VF-WP4-EN-0518,EN-R3-Q0332,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Sir Arthur Currie as a reserve officer.
+VF-WP4-EN-0539,EN-R3-Q0332,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0533,EN-R3-Q0332,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Sir Arthur Currie as a reserve officer.
+VF-WP4-EN-0539,EN-R3-Q0332,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0532,EN-R3-Q0333,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the caption’s description of Currie.
+VF-WP4-EN-0512,EN-R3-Q0333,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the caption’s description of Currie.
+VF-WP4-EN-0549,EN-R3-Q0333,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the caption’s description of Currie.
+VF-WP4-EN-0540,EN-R3-Q0333,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0540,EN-R3-Q0333,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0508,EN-R3-Q0334,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the First World War maple leaf cap badge.
+VF-WP4-EN-0541,EN-R3-Q0334,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0515,EN-R3-Q0334,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the First World War maple leaf cap badge.
+VF-WP4-EN-0514,EN-R3-Q0334,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the First World War maple leaf cap badge.
+VF-WP4-EN-0541,EN-R3-Q0334,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0542,EN-R3-Q0335,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0506,EN-R3-Q0335,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the maple leaf as a Canadian military symbol.
+VF-WP4-EN-0527,EN-R3-Q0335,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the maple leaf as a Canadian military symbol.
+VF-WP4-EN-0533,EN-R3-Q0335,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the maple leaf as a Canadian military symbol.
+VF-WP4-EN-0542,EN-R3-Q0335,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0509,EN-R3-Q0336,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe voting eligibility at Confederation.
+VF-WP4-EN-0512,EN-R3-Q0336,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe voting eligibility at Confederation.
+VF-WP4-EN-0545,EN-R3-Q0336,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0532,EN-R3-Q0336,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe voting eligibility at Confederation.
+VF-WP4-EN-0545,EN-R3-Q0336,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0509,EN-R3-Q0337,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the prevalence of property-based voting restrictions.
+VF-WP4-EN-0524,EN-R3-Q0337,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the prevalence of property-based voting restrictions.
+VF-WP4-EN-0513,EN-R3-Q0337,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the prevalence of property-based voting restrictions.
+VF-WP4-EN-0546,EN-R3-Q0337,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0546,EN-R3-Q0337,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0509,EN-R3-Q0338,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the women’s suffrage movement.
+VF-WP4-EN-0547,EN-R3-Q0338,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0512,EN-R3-Q0338,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the women’s suffrage movement.
+VF-WP4-EN-0524,EN-R3-Q0338,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the women’s suffrage movement.
+VF-WP4-EN-0547,EN-R3-Q0338,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0548,EN-R3-Q0339,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0509,EN-R3-Q0339,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Dr. Emily Stowe and women’s suffrage.
+VF-WP4-EN-0512,EN-R3-Q0339,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe Dr. Emily Stowe and women’s suffrage.
+VF-WP4-EN-0524,EN-R3-Q0339,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Dr. Emily Stowe and women’s suffrage.
+VF-WP4-EN-0548,EN-R3-Q0339,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0512,EN-R3-Q0340,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe Emily Stowe’s medical career.
+VF-WP4-EN-0532,EN-R3-Q0340,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Emily Stowe’s medical career.
+VF-WP4-EN-0549,EN-R3-Q0340,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0509,EN-R3-Q0340,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Emily Stowe’s medical career.
+VF-WP4-EN-0549,EN-R3-Q0340,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0521,EN-R3-Q0341,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe nurses’ voting rights in the 1917 measure.
+VF-WP4-EN-0534,EN-R3-Q0341,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe nurses’ voting rights in the 1917 measure.
+VF-WP4-EN-0529,EN-R3-Q0341,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe nurses’ voting rights in the 1917 measure.
+VF-WP4-EN-0552,EN-R3-Q0341,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0552,EN-R3-Q0341,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0524,EN-R3-Q0342,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the next group covered by the 1917 measure.
+VF-WP4-EN-0553,EN-R3-Q0342,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0509,EN-R3-Q0342,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the next group covered by the 1917 measure.
+VF-WP4-EN-0513,EN-R3-Q0342,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe the next group covered by the 1917 measure.
+VF-WP4-EN-0553,EN-R3-Q0342,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0555,EN-R3-Q0343,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). Shared caption/body records express the same proposition.
+VF-WP4-EN-0544,EN-R3-Q0343,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,Correct option is supported by the tested source fact(s). Shared caption/body records express the same proposition.
+VF-WP4-EN-0521,EN-R3-Q0343,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe Agnes Macphail’s place in Canadian political history.
+VF-WP4-EN-0534,EN-R3-Q0343,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe Agnes Macphail’s place in Canadian political history.
+VF-WP4-EN-0529,EN-R3-Q0343,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe Agnes Macphail’s place in Canadian political history.
+VF-WP4-EN-0555,EN-R3-Q0343,en,TESTED,SRC-EN-2021-01,21,21,,Repeated/reconstructed caption and main-text fact IDs linked to one question; no duplicate learner item.
+VF-WP4-EN-0544,EN-R3-Q0343,en,TESTED,SRC-EN-2021-01,21,21,,Repeated/reconstructed caption and main-text fact IDs linked to one question; no duplicate learner item.
+VF-WP4-EN-0507,EN-R3-Q0344,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe women’s suffrage in Quebec.
+VF-WP4-EN-0530,EN-R3-Q0344,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe women’s suffrage in Quebec.
+VF-WP4-EN-0556,EN-R3-Q0344,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0521,EN-R3-Q0344,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe women’s suffrage in Quebec.
+VF-WP4-EN-0556,EN-R3-Q0344,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0521,EN-R3-Q0345,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe the Bluebird nurses.
+VF-WP4-EN-0534,EN-R3-Q0345,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,This option is a different source-supported detail and does not describe the Bluebird nurses.
+VF-WP4-EN-0552,EN-R3-Q0345,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe the Bluebird nurses.
+VF-WP4-EN-0557,EN-R3-Q0345,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0557,EN-R3-Q0345,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-EN-0523,EN-R3-Q0346,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,A,This option is a different source-supported detail and does not describe nurses who served overseas.
+VF-WP4-EN-0558,EN-R3-Q0346,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-EN-0536,EN-R3-Q0346,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,C,This option is a different source-supported detail and does not describe nurses who served overseas.
+VF-WP4-EN-0535,EN-R3-Q0346,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,21,21,D,This option is a different source-supported detail and does not describe nurses who served overseas.
+VF-WP4-EN-0558,EN-R3-Q0346,en,TESTED,SRC-EN-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0482,FR-R3-Q0264,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0483,FR-R3-Q0265,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0484,FR-R3-Q0266,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0492,FR-R3-Q0267,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la pose du dernier crampon.
+VF-WP4-FR-0485,FR-R3-Q0267,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0498,FR-R3-Q0267,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la pose du dernier crampon.
+VF-WP4-FR-0497,FR-R3-Q0267,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la pose du dernier crampon.
+VF-WP4-FR-0485,FR-R3-Q0267,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0502,FR-R3-Q0268,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas Donald Smith.
+VF-WP4-FR-0498,FR-R3-Q0268,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas Donald Smith.
+VF-WP4-FR-0486,FR-R3-Q0268,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0501,FR-R3-Q0268,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas Donald Smith.
+VF-WP4-FR-0486,FR-R3-Q0268,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0492,FR-R3-Q0269,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le financement du projet ferroviaire.
+VF-WP4-FR-0498,FR-R3-Q0269,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas le financement du projet ferroviaire.
+VF-WP4-FR-0502,FR-R3-Q0269,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le financement du projet ferroviaire.
+VF-WP4-FR-0487,FR-R3-Q0269,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0487,FR-R3-Q0269,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0488,FR-R3-Q0270,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0504,FR-R3-Q0271,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la discrimination envers les travailleurs chinois.
+VF-WP4-FR-0489,FR-R3-Q0271,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0501,FR-R3-Q0271,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la discrimination envers les travailleurs chinois.
+VF-WP4-FR-0503,FR-R3-Q0271,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la discrimination envers les travailleurs chinois.
+VF-WP4-FR-0489,FR-R3-Q0271,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0482,FR-R3-Q0272,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la taxe d’entrée.
+VF-WP4-FR-0500,FR-R3-Q0272,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la taxe d’entrée.
+VF-WP4-FR-0490,FR-R3-Q0272,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0506,FR-R3-Q0272,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la taxe d’entrée.
+VF-WP4-FR-0490,FR-R3-Q0272,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0491,FR-R3-Q0273,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0487,FR-R3-Q0274,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les « rubans d’acier » du CFCP.
+VF-WP4-FR-0485,FR-R3-Q0274,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les « rubans d’acier » du CFCP.
+VF-WP4-FR-0498,FR-R3-Q0274,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas les « rubans d’acier » du CFCP.
+VF-WP4-FR-0492,FR-R3-Q0274,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0492,FR-R3-Q0274,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0493,FR-R3-Q0275,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0483,FR-R3-Q0275,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la légende de l’équipe du train près de Glacier.
+VF-WP4-FR-0484,FR-R3-Q0275,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la légende de l’équipe du train près de Glacier.
+VF-WP4-FR-0496,FR-R3-Q0275,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la légende de l’équipe du train près de Glacier.
+VF-WP4-FR-0493,FR-R3-Q0275,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0484,FR-R3-Q0276,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le camp de travailleurs chinois à Kamloops.
+VF-WP4-FR-0494,FR-R3-Q0276,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0496,FR-R3-Q0276,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le camp de travailleurs chinois à Kamloops.
+VF-WP4-FR-0505,FR-R3-Q0276,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le camp de travailleurs chinois à Kamloops.
+VF-WP4-FR-0494,FR-R3-Q0276,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0495,FR-R3-Q0277,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0496,FR-R3-Q0278,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0497,FR-R3-Q0279,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0487,FR-R3-Q0280,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration américaine au Canada.
+VF-WP4-FR-0502,FR-R3-Q0280,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration américaine au Canada.
+VF-WP4-FR-0498,FR-R3-Q0280,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0486,FR-R3-Q0280,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration américaine au Canada.
+VF-WP4-FR-0498,FR-R3-Q0280,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0495,FR-R3-Q0281,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la place de sir Wilfrid Laurier dans l’histoire politique du Canada.
+VF-WP4-FR-0503,FR-R3-Q0281,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la place de sir Wilfrid Laurier dans l’histoire politique du Canada.
+VF-WP4-FR-0505,FR-R3-Q0281,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la place de sir Wilfrid Laurier dans l’histoire politique du Canada.
+VF-WP4-FR-0499,FR-R3-Q0281,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0499,FR-R3-Q0281,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0500,FR-R3-Q0282,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0490,FR-R3-Q0282,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les encouragements de Laurier à l’immigration vers l’Ouest.
+VF-WP4-FR-0482,FR-R3-Q0282,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas les encouragements de Laurier à l’immigration vers l’Ouest.
+VF-WP4-FR-0506,FR-R3-Q0282,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les encouragements de Laurier à l’immigration vers l’Ouest.
+VF-WP4-FR-0500,FR-R3-Q0282,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0491,FR-R3-Q0283,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la mention du portrait de Laurier dans le guide de 2021.
+VF-WP4-FR-0501,FR-R3-Q0283,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0486,FR-R3-Q0283,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la mention du portrait de Laurier dans le guide de 2021.
+VF-WP4-FR-0489,FR-R3-Q0283,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la mention du portrait de Laurier dans le guide de 2021.
+VF-WP4-FR-0501,FR-R3-Q0283,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0486,FR-R3-Q0284,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’établissement dans l’Ouest rendu possible par le chemin de fer.
+VF-WP4-FR-0498,FR-R3-Q0284,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’établissement dans l’Ouest rendu possible par le chemin de fer.
+VF-WP4-FR-0502,FR-R3-Q0284,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0487,FR-R3-Q0284,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas l’établissement dans l’Ouest rendu possible par le chemin de fer.
+VF-WP4-FR-0502,FR-R3-Q0284,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0489,FR-R3-Q0285,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration ukrainienne dans l’Ouest.
+VF-WP4-FR-0499,FR-R3-Q0285,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration ukrainienne dans l’Ouest.
+VF-WP4-FR-0491,FR-R3-Q0285,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration ukrainienne dans l’Ouest.
+VF-WP4-FR-0503,FR-R3-Q0285,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0503,FR-R3-Q0285,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0504,FR-R3-Q0286,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0505,FR-R3-Q0287,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0495,FR-R3-Q0287,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,"Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration d’Allemagne, de France, de Norvège et de Suède."
+VF-WP4-FR-0484,FR-R3-Q0287,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,"Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration d’Allemagne, de France, de Norvège et de Suède."
+VF-WP4-FR-0496,FR-R3-Q0287,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,"Cette option présente un autre fait appuyé par la source et ne décrit pas l’immigration d’Allemagne, de France, de Norvège et de Suède."
+VF-WP4-FR-0505,FR-R3-Q0287,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0497,FR-R3-Q0288,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le développement de l’agriculture dans l’Ouest.
+VF-WP4-FR-0506,FR-R3-Q0288,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0488,FR-R3-Q0288,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le développement de l’agriculture dans l’Ouest.
+VF-WP4-FR-0485,FR-R3-Q0288,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,20,20,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le développement de l’agriculture dans l’Ouest.
+VF-WP4-FR-0506,FR-R3-Q0288,fr,TESTED,SRC-FR-2021-01,20,20,,Primary tested fact.
+VF-WP4-FR-0507,FR-R3-Q0289,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0509,FR-R3-Q0290,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0525,FR-R3-Q0291,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les batailles de Paardeberg et de Lillefontein.
+VF-WP4-FR-0549,FR-R3-Q0291,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les batailles de Paardeberg et de Lillefontein.
+VF-WP4-FR-0510,FR-R3-Q0291,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0538,FR-R3-Q0291,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les batailles de Paardeberg et de Lillefontein.
+VF-WP4-FR-0510,FR-R3-Q0291,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0527,FR-R3-Q0292,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’effet des victoires de la guerre d’Afrique du Sud.
+VF-WP4-FR-0551,FR-R3-Q0292,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’effet des victoires de la guerre d’Afrique du Sud.
+VF-WP4-FR-0514,FR-R3-Q0292,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas l’effet des victoires de la guerre d’Afrique du Sud.
+VF-WP4-FR-0511,FR-R3-Q0292,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0511,FR-R3-Q0292,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0512,FR-R3-Q0293,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0513,FR-R3-Q0294,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0514,FR-R3-Q0295,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0515,FR-R3-Q0296,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0528,FR-R3-Q0296,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la participation canadienne à la Première Guerre mondiale.
+VF-WP4-FR-0537,FR-R3-Q0296,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la participation canadienne à la Première Guerre mondiale.
+VF-WP4-FR-0550,FR-R3-Q0296,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la participation canadienne à la Première Guerre mondiale.
+VF-WP4-FR-0515,FR-R3-Q0296,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0516,FR-R3-Q0297,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0517,FR-R3-Q0298,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0547,FR-R3-Q0299,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les soldats canadiens sur le champ de bataille.
+VF-WP4-FR-0518,FR-R3-Q0299,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0546,FR-R3-Q0299,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas les soldats canadiens sur le champ de bataille.
+VF-WP4-FR-0548,FR-R3-Q0299,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les soldats canadiens sur le champ de bataille.
+VF-WP4-FR-0518,FR-R3-Q0299,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0532,FR-R3-Q0300,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’expérience du Canada sur le front de l’Ouest.
+VF-WP4-FR-0530,FR-R3-Q0300,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’expérience du Canada sur le front de l’Ouest.
+VF-WP4-FR-0519,FR-R3-Q0300,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0550,FR-R3-Q0300,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas l’expérience du Canada sur le front de l’Ouest.
+VF-WP4-FR-0519,FR-R3-Q0300,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0520,FR-R3-Q0301,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0531,FR-R3-Q0302,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le chiffre des victimes dans la phrase sur Vimy.
+VF-WP4-FR-0555,FR-R3-Q0302,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas le chiffre des victimes dans la phrase sur Vimy.
+VF-WP4-FR-0557,FR-R3-Q0302,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le chiffre des victimes dans la phrase sur Vimy.
+VF-WP4-FR-0521,FR-R3-Q0302,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0521,FR-R3-Q0302,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0522,FR-R3-Q0303,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0534,FR-R3-Q0303,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la réputation obtenue à Vimy.
+VF-WP4-FR-0535,FR-R3-Q0303,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la réputation obtenue à Vimy.
+VF-WP4-FR-0552,FR-R3-Q0303,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la réputation obtenue à Vimy.
+VF-WP4-FR-0522,FR-R3-Q0303,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0531,FR-R3-Q0304,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la déclaration de l’officier canadien sur l’Atlantique et le Pacifique.
+VF-WP4-FR-0523,FR-R3-Q0304,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0555,FR-R3-Q0304,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la déclaration de l’officier canadien sur l’Atlantique et le Pacifique.
+VF-WP4-FR-0557,FR-R3-Q0304,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la déclaration de l’officier canadien sur l’Atlantique et le Pacifique.
+VF-WP4-FR-0523,FR-R3-Q0304,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0524,FR-R3-Q0305,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0510,FR-R3-Q0306,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’internement d’anciens ressortissants austro-hongrois.
+VF-WP4-FR-0549,FR-R3-Q0306,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’internement d’anciens ressortissants austro-hongrois.
+VF-WP4-FR-0525,FR-R3-Q0306,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0538,FR-R3-Q0306,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas l’internement d’anciens ressortissants austro-hongrois.
+VF-WP4-FR-0525,FR-R3-Q0306,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0526,FR-R3-Q0307,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0511,FR-R3-Q0308,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’expression « ressortissants d’un pays ennemi ».
+VF-WP4-FR-0551,FR-R3-Q0308,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’expression « ressortissants d’un pays ennemi ».
+VF-WP4-FR-0514,FR-R3-Q0308,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas l’expression « ressortissants d’un pays ennemi ».
+VF-WP4-FR-0527,FR-R3-Q0308,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0527,FR-R3-Q0308,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0528,FR-R3-Q0309,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0520,FR-R3-Q0309,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas le nombre de camps de travail.
+VF-WP4-FR-0550,FR-R3-Q0309,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le nombre de camps de travail.
+VF-WP4-FR-0532,FR-R3-Q0309,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le nombre de camps de travail.
+VF-WP4-FR-0528,FR-R3-Q0309,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0529,FR-R3-Q0310,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0509,FR-R3-Q0311,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le commandement de sir Arthur Currie.
+VF-WP4-FR-0530,FR-R3-Q0311,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0519,FR-R3-Q0311,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le commandement de sir Arthur Currie.
+VF-WP4-FR-0507,FR-R3-Q0311,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le commandement de sir Arthur Currie.
+VF-WP4-FR-0530,FR-R3-Q0311,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0555,FR-R3-Q0312,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le Corps canadien durant les cent derniers jours.
+VF-WP4-FR-0557,FR-R3-Q0312,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas le Corps canadien durant les cent derniers jours.
+VF-WP4-FR-0531,FR-R3-Q0312,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0554,FR-R3-Q0312,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le Corps canadien durant les cent derniers jours.
+VF-WP4-FR-0531,FR-R3-Q0312,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0519,FR-R3-Q0313,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la bataille d’Amiens.
+VF-WP4-FR-0550,FR-R3-Q0313,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la bataille d’Amiens.
+VF-WP4-FR-0509,FR-R3-Q0313,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la bataille d’Amiens.
+VF-WP4-FR-0532,FR-R3-Q0313,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0532,FR-R3-Q0313,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0533,FR-R3-Q0314,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0507,FR-R3-Q0314,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la description allemande du 8 août 1918.
+VF-WP4-FR-0516,FR-R3-Q0314,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la description allemande du 8 août 1918.
+VF-WP4-FR-0509,FR-R3-Q0314,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la description allemande du 8 août 1918.
+VF-WP4-FR-0533,FR-R3-Q0314,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0522,FR-R3-Q0315,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les batailles qui suivent Amiens.
+VF-WP4-FR-0534,FR-R3-Q0315,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0552,FR-R3-Q0315,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas les batailles qui suivent Amiens.
+VF-WP4-FR-0554,FR-R3-Q0315,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les batailles qui suivent Amiens.
+VF-WP4-FR-0534,FR-R3-Q0315,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0535,FR-R3-Q0316,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0524,FR-R3-Q0317,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les morts canadiens de la Première Guerre mondiale.
+VF-WP4-FR-0515,FR-R3-Q0317,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les morts canadiens de la Première Guerre mondiale.
+VF-WP4-FR-0536,FR-R3-Q0317,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0517,FR-R3-Q0317,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les morts canadiens de la Première Guerre mondiale.
+VF-WP4-FR-0536,FR-R3-Q0317,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0537,FR-R3-Q0318,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0510,FR-R3-Q0319,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’effet de la guerre sur la fierté nationale et impériale.
+VF-WP4-FR-0514,FR-R3-Q0319,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’effet de la guerre sur la fierté nationale et impériale.
+VF-WP4-FR-0525,FR-R3-Q0319,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas l’effet de la guerre sur la fierté nationale et impériale.
+VF-WP4-FR-0538,FR-R3-Q0319,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0538,FR-R3-Q0319,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0539,FR-R3-Q0320,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0513,FR-R3-Q0320,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la légende du sergent du Fort Garry Horse.
+VF-WP4-FR-0546,FR-R3-Q0320,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la légende du sergent du Fort Garry Horse.
+VF-WP4-FR-0547,FR-R3-Q0320,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la légende du sergent du Fort Garry Horse.
+VF-WP4-FR-0539,FR-R3-Q0320,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0507,FR-R3-Q0321,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas sir Arthur Currie comme officier de réserve.
+VF-WP4-FR-0540,FR-R3-Q0321,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0516,FR-R3-Q0321,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas sir Arthur Currie comme officier de réserve.
+VF-WP4-FR-0529,FR-R3-Q0321,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas sir Arthur Currie comme officier de réserve.
+VF-WP4-FR-0540,FR-R3-Q0321,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0530,FR-R3-Q0322,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la description de Currie dans la légende.
+VF-WP4-FR-0509,FR-R3-Q0322,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la description de Currie dans la légende.
+VF-WP4-FR-0541,FR-R3-Q0322,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0519,FR-R3-Q0322,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la description de Currie dans la légende.
+VF-WP4-FR-0541,FR-R3-Q0322,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0535,FR-R3-Q0323,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas l’écusson de casquette à feuille d’érable de la Première Guerre mondiale.
+VF-WP4-FR-0522,FR-R3-Q0323,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas l’écusson de casquette à feuille d’érable de la Première Guerre mondiale.
+VF-WP4-FR-0534,FR-R3-Q0323,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas l’écusson de casquette à feuille d’érable de la Première Guerre mondiale.
+VF-WP4-FR-0542,FR-R3-Q0323,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0542,FR-R3-Q0323,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0543,FR-R3-Q0324,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0548,FR-R3-Q0324,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la feuille d’érable comme symbole militaire canadien.
+VF-WP4-FR-0513,FR-R3-Q0324,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la feuille d’érable comme symbole militaire canadien.
+VF-WP4-FR-0535,FR-R3-Q0324,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la feuille d’érable comme symbole militaire canadien.
+VF-WP4-FR-0543,FR-R3-Q0324,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0513,FR-R3-Q0325,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le droit de vote à l’époque de la Confédération.
+VF-WP4-FR-0546,FR-R3-Q0325,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0518,FR-R3-Q0325,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le droit de vote à l’époque de la Confédération.
+VF-WP4-FR-0535,FR-R3-Q0325,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le droit de vote à l’époque de la Confédération.
+VF-WP4-FR-0546,FR-R3-Q0325,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0518,FR-R3-Q0326,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la fréquence des restrictions du droit de vote fondées sur la propriété.
+VF-WP4-FR-0513,FR-R3-Q0326,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la fréquence des restrictions du droit de vote fondées sur la propriété.
+VF-WP4-FR-0547,FR-R3-Q0326,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0535,FR-R3-Q0326,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la fréquence des restrictions du droit de vote fondées sur la propriété.
+VF-WP4-FR-0547,FR-R3-Q0326,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0513,FR-R3-Q0327,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le mouvement des suffragettes.
+VF-WP4-FR-0535,FR-R3-Q0327,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas le mouvement des suffragettes.
+VF-WP4-FR-0522,FR-R3-Q0327,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le mouvement des suffragettes.
+VF-WP4-FR-0548,FR-R3-Q0327,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0548,FR-R3-Q0327,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0549,FR-R3-Q0328,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0510,FR-R3-Q0328,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la Dre Emily Stowe et le mouvement des suffragettes.
+VF-WP4-FR-0525,FR-R3-Q0328,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la Dre Emily Stowe et le mouvement des suffragettes.
+VF-WP4-FR-0538,FR-R3-Q0328,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la Dre Emily Stowe et le mouvement des suffragettes.
+VF-WP4-FR-0549,FR-R3-Q0328,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0532,FR-R3-Q0329,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas la carrière médicale d’Emily Stowe.
+VF-WP4-FR-0550,FR-R3-Q0329,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0519,FR-R3-Q0329,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la carrière médicale d’Emily Stowe.
+VF-WP4-FR-0530,FR-R3-Q0329,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la carrière médicale d’Emily Stowe.
+VF-WP4-FR-0550,FR-R3-Q0329,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0526,FR-R3-Q0330,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières dans la mesure de 1917.
+VF-WP4-FR-0529,FR-R3-Q0330,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières dans la mesure de 1917.
+VF-WP4-FR-0553,FR-R3-Q0330,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0507,FR-R3-Q0330,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières dans la mesure de 1917.
+VF-WP4-FR-0553,FR-R3-Q0330,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0522,FR-R3-Q0331,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le groupe suivant visé par la mesure de 1917.
+VF-WP4-FR-0534,FR-R3-Q0331,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas le groupe suivant visé par la mesure de 1917.
+VF-WP4-FR-0531,FR-R3-Q0331,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le groupe suivant visé par la mesure de 1917.
+VF-WP4-FR-0554,FR-R3-Q0331,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0554,FR-R3-Q0331,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0556,FR-R3-Q0332,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). Shared caption/body records express the same proposition.
+VF-WP4-FR-0545,FR-R3-Q0332,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Correct option is supported by the tested source fact(s). Shared caption/body records express the same proposition.
+VF-WP4-FR-0529,FR-R3-Q0332,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas la place d’Agnes Macphail dans l’histoire politique canadienne.
+VF-WP4-FR-0507,FR-R3-Q0332,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas la place d’Agnes Macphail dans l’histoire politique canadienne.
+VF-WP4-FR-0516,FR-R3-Q0332,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas la place d’Agnes Macphail dans l’histoire politique canadienne.
+VF-WP4-FR-0556,FR-R3-Q0332,fr,TESTED,SRC-FR-2021-01,21,21,,Repeated/reconstructed caption and main-text fact IDs linked to one question; no duplicate learner item.
+VF-WP4-FR-0545,FR-R3-Q0332,fr,TESTED,SRC-FR-2021-01,21,21,,Repeated/reconstructed caption and main-text fact IDs linked to one question; no duplicate learner item.
+VF-WP4-FR-0531,FR-R3-Q0333,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas le droit de vote des femmes au Québec.
+VF-WP4-FR-0557,FR-R3-Q0333,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0522,FR-R3-Q0333,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas le droit de vote des femmes au Québec.
+VF-WP4-FR-0534,FR-R3-Q0333,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas le droit de vote des femmes au Québec.
+VF-WP4-FR-0557,FR-R3-Q0333,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0523,FR-R3-Q0334,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières surnommées « oiseaux bleus ».
+VF-WP4-FR-0531,FR-R3-Q0334,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières surnommées « oiseaux bleus ».
+VF-WP4-FR-0558,FR-R3-Q0334,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0555,FR-R3-Q0334,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières surnommées « oiseaux bleus ».
+VF-WP4-FR-0558,FR-R3-Q0334,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.
+VF-WP4-FR-0519,FR-R3-Q0335,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,A,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières qui servent outre-mer.
+VF-WP4-FR-0532,FR-R3-Q0335,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,B,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières qui servent outre-mer.
+VF-WP4-FR-0530,FR-R3-Q0335,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,C,Cette option présente un autre fait appuyé par la source et ne décrit pas les infirmières qui servent outre-mer.
+VF-WP4-FR-0559,FR-R3-Q0335,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,21,21,D,Correct option is supported by the tested source fact(s). 
+VF-WP4-FR-0559,FR-R3-Q0335,fr,TESTED,SRC-FR-2021-01,21,21,,Primary tested fact.

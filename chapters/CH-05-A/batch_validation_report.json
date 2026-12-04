@@ -1,0 +1,87 @@
+{
+  "batch_id": "CH-05-A",
+  "status": "COMPLETED_DRAFT",
+  "scope": [
+    "LU-030",
+    "LU-031",
+    "LU-032"
+  ],
+  "automated_checks": {
+    "source_archive_sha256": true,
+    "source_pdf_hashes": true,
+    "lesson_records_37_each": true,
+    "eligible_fact_ids_35_each": true,
+    "all_eligible_facts_have_one_tested_question": true,
+    "manual_review_only_excluded": true,
+    "question_ids_unique": true,
+    "exact_format_25_mcq_10_tf_each": true,
+    "new_tf_answers_balanced_5_5": true,
+    "mcq_four_distinct_options": true,
+    "correct_key_maps_to_correct_answer": true,
+    "false_tf_items_have_correction": true,
+    "list_and_caption_facts_mcq_only": true,
+    "distractors_from_eligible_same_language_facts": true,
+    "four_option_evidence_entries_per_mcq": true,
+    "bilingual_direct_question_pairs_34": true,
+    "bilingual_unpaired_items_2": true,
+    "bilingual_fact_alignments_36": true,
+    "learner_export_whitelist": true,
+    "answer_keys_separate": true,
+    "question_fact_links_resolve": true,
+    "coverage_register_reconciles": true,
+    "source_page_images_present": true,
+    "source_page_provenance": true,
+    "cumulative_answer_positions_22_28_percent": true,
+    "cumulative_tf_balance_within_one": true,
+    "cumulative_max_correct_letter_run_le_3": true,
+    "cumulative_fact_coverage_885": true,
+    "prior_chapter_folders_preserved": true
+  },
+  "counts": {
+    "en": {
+      "verified_records": 37,
+      "eligible_fact_ids": 35,
+      "manual_review_only_excluded": 2,
+      "newly_represented_fact_ids": 35,
+      "questions_added": 35,
+      "mcq": 25,
+      "true_false": 10,
+      "true_false_answer_balance": {
+        "TRUE": 5,
+        "FALSE": 5
+      }
+    },
+    "fr": {
+      "verified_records": 37,
+      "eligible_fact_ids": 35,
+      "manual_review_only_excluded": 2,
+      "newly_represented_fact_ids": 35,
+      "questions_added": 35,
+      "mcq": 25,
+      "true_false": 10,
+      "true_false_answer_balance": {
+        "TRUE": 5,
+        "FALSE": 5
+      }
+    }
+  },
+  "direct_bilingual_question_alignments": 34,
+  "non_parallel_question_items": {
+    "en": 1,
+    "fr": 1
+  },
+  "known_source_conditions": [
+    "Printed page 24 in both language PDFs was visually inspected at 250 dpi.",
+    "English GATT and French living-standard-maintenance records differ in eligibility across editions; corresponding questions remain unpaired.",
+    "The French Toronto business-district caption extract was a fragment; learner text uses a complete caption-attributed sentence faithful to the visually checked caption."
+  ],
+  "deferred": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor collision/plausibility review",
+    "human editorial review",
+    "global final format allocation",
+    "study prompts",
+    "practice exams"
+  ]
+}

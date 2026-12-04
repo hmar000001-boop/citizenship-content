@@ -1,0 +1,92 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-R2-EN-LU-021-0006,en,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-EN-2021-01,17,17,"PDF page 17, text block 12; Full same-page PDF text block(s): 12","Lord Durham, an English reformer sent to report 
+on the rebellions, recommended that Upper and 
+Lower Canada be merged and given responsible 
+government. This meant that the ministers of",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-EN-LU-021-0009,en,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-EN-2021-01,18,18,"PDF page 18, text block 4; Full same-page PDF text block(s): 4","the Crown must have the support of a majority 
+of the elected representatives in order to govern. 
+Controversially, Lord Durham also said that 
+the quickest way for the Canadiens to achieve 
+progress was to assimilate into English-speaking 
+Protestant culture. This recommendation 
+demonstrated a complete lack of understanding 
+of French Canadians, who sought to uphold the 
+distinct identity of French Canada.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-EN-0409,en,CH-04,LU-022,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-EN-2021-01,18,18,"left sidebar caption: Sir Louis-Hippolyte La Fontaine; Full same-page PDF text block(s): 0,6,13","Sir Louis-Hippolyte La 
+Fontaine, a champion 
+of French language 
+rights, became the first 
+head of a responsible 
+government (similar 
+to a prime minister) in 
+Canada in 1849
+Responsible government
+18",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-021-0001,fr,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,17,17,"PDF page 17, text block 12; Full same-page PDF text block(s): 12","Durant les années 1830, les réformateurs du 
+Haut-Canada et du Bas-Canada estiment que les 
+progrès vers la démocratie véritable sont trop 
+lents. Certains sont d’avis que le Canada devrait 
+adopter les valeurs républicaines des Américains 
+ou même essayer de se joindre aux États-Unis. 
+Lorsque des rébellions armées se produisent 
+en 1837 et 1838 aux environs de Montréal et à 
+Toronto, les rebelles n’obtiennent pas l’appui",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-021-0008,fr,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,17,17,"PDF page 17, text block 14; Full same-page PDF text block(s): 14","Lord Durham, un réformateur anglais dépêché 
+pour faire rapport sur les rébellions, recommande 
+de fusionner le Haut-Canada et le Bas-Canada et 
+de les doter d’un gouvernement responsable. 
+Cela signifie que les ministres de la Couronne",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-021-0010,fr,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,18,18,"PDF page 18, text block 3; Full same-page PDF text block(s): 3","doivent obtenir le soutien de la majorité des 
+représentants élus pour gouverner. Suscitant la 
+controverse, lord Durham ajoute que le moyen 
+le plus rapide pour les Canadiens français de 
+réaliser des progrès est de s’assimiler à la culture 
+protestante anglophone. Cette recommandation 
+illustre une incompréhension totale à l’égard des 
+Canadiens français, qui cherchent à protéger 
+l’identité distincte du Canada français.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-021-0011,fr,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,18,18,"PDF page 18, text block 3; Full same-page PDF text block(s): 3","doivent obtenir le soutien de la majorité des 
+représentants élus pour gouverner. Suscitant la 
+controverse, lord Durham ajoute que le moyen 
+le plus rapide pour les Canadiens français de 
+réaliser des progrès est de s’assimiler à la culture 
+protestante anglophone. Cette recommandation 
+illustre une incompréhension totale à l’égard des 
+Canadiens français, qui cherchent à protéger 
+l’identité distincte du Canada français.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-021-0012,fr,CH-04,LU-021,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,18,18,"PDF page 18, text block 4; Full same-page PDF text block(s): 4,9","Certains réformateurs, dont sir Étienne-Paschal 
+Taché et sir George-Étienne Cartier, deviendront 
+plus tard des Pères de la Confédération, de 
+même qu’un ancien membre des troupes 
+gouvernementales volontaires du Haut-Canada, 
+sir John A. Macdonald.
+la Confédération",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-FR-0403,fr,CH-04,LU-022,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,18,18,section : Le Gouvernement responsable; Full same-page PDF text block(s): 6,"En 1840, le Haut-Canada et le Bas-Canada 
+sont réunis pour former la Province du Canada. 
+Des réformateurs comme sir Louis-Hippolyte 
+La Fontaine et Robert Baldwin, de même que 
+Joseph Howe en Nouvelle-Écosse, collaborent 
+avec 
+les 
+gouverneurs 
+britanniques 
+à 
+l’établissement d’un gouvernement responsable.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-FR-0404,fr,CH-04,LU-022,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,18,18,"section : Le Gouvernement responsable; Full same-page PDF text block(s): 7,12","La première colonie de l’Amérique du Nord 
+britannique à se doter d’un gouvernement 
+pleinement responsable est la Nouvelle-Écosse, 
+en 1847-1848. En 1848-1849, le gouverneur du 
+Canada-Uni, lord Elgin, avec les encouragements 
+de Londres, établit un gouvernement 
+responsable.
+18",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-WP4-FR-0409,fr,CH-04,LU-022,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,EXCLUDED_MANUAL_REVIEW_ONLY,SRC-FR-2021-01,18,18,"légende latérale gauche : sir Louis-Hippolyte La Fontaine; Full same-page PDF text block(s): 2,12","Sir Louis-Hippolyte 
+La Fontaine, un 
+défenseur des droits 
+des francophones, 
+devient le premier chef 
+d’un gouvernement 
+responsable (semblable 
+à un premier ministre) au 
+Canada en 1849
+18",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Multiple clauses remain in this source statement; manual question segmentation is required.

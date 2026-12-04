@@ -1,0 +1,180 @@
+{
+  "batch_id": "CH-04-B",
+  "status": "COMPLETED_DRAFT_REQUIRES_NEXT_REVIEW",
+  "scope": {
+    "chapter_id": "CH-04",
+    "lesson_units": [
+      "LU-021",
+      "LU-022",
+      "LU-023",
+      "LU-024",
+      "LU-025"
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "counts": {
+    "en": {
+      "verified_fact_records": 90,
+      "eligible_fact_ids": 87,
+      "previously_represented_fact_ids": 12,
+      "newly_represented_fact_ids": 75,
+      "new_questions": 72,
+      "MCQ": 50,
+      "TRUE_FALSE": 22,
+      "T/F true": 11,
+      "T/F false": 11,
+      "manual_review_only": 3,
+      "list_only_eligible": 0,
+      "caption_facts_mcq_only": 10,
+      "shared_fact_id_groups": 2
+    },
+    "fr": {
+      "verified_fact_records": 93,
+      "eligible_fact_ids": 85,
+      "previously_represented_fact_ids": 12,
+      "newly_represented_fact_ids": 73,
+      "new_questions": 70,
+      "MCQ": 48,
+      "TRUE_FALSE": 22,
+      "T/F true": 11,
+      "T/F false": 11,
+      "manual_review_only": 8,
+      "list_only_eligible": 1,
+      "caption_facts_mcq_only": 9,
+      "shared_fact_id_groups": 2
+    }
+  },
+  "new_question_type_counts": {
+    "en": {
+      "MCQ": 50,
+      "TRUE_FALSE": 22
+    },
+    "fr": {
+      "MCQ": 48,
+      "TRUE_FALSE": 22
+    }
+  },
+  "cumulative_metrics": {
+    "en": {
+      "total_questions": 274,
+      "mcq": 195,
+      "true_false": 79,
+      "mcq_percent": 71.17,
+      "true_false_percent": 28.83,
+      "true_false_answers": {
+        "TRUE": 39,
+        "FALSE": 40
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 52,
+        "B": 50,
+        "C": 47,
+        "D": 46
+      },
+      "correct_option_percentages": {
+        "A": 26.67,
+        "B": 25.64,
+        "C": 24.1,
+        "D": 23.59
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 263,
+      "mcq": 186,
+      "true_false": 77,
+      "mcq_percent": 70.72,
+      "true_false_percent": 29.28,
+      "true_false_answers": {
+        "TRUE": 39,
+        "FALSE": 38
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 48,
+        "B": 46,
+        "C": 46,
+        "D": 46
+      },
+      "correct_option_percentages": {
+        "A": 25.81,
+        "B": 24.73,
+        "C": 24.73,
+        "D": 24.73
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "bilingual_alignment": {
+    "aligned_question_pairs": 66,
+    "unpaired_en_questions": [
+      "EN-R3-Q0203",
+      "EN-R3-Q0209",
+      "EN-R3-Q0210",
+      "EN-R3-Q0213",
+      "EN-R3-Q0214",
+      "EN-R3-Q0265"
+    ],
+    "unpaired_fr_questions": [
+      "FR-R3-Q0198",
+      "FR-R3-Q0199",
+      "FR-R3-Q0228",
+      "FR-R3-Q0254"
+    ],
+    "unpaired_status": "NOT_DIRECTLY_PARALLEL; no equivalent counterpart in the current eligible fact mapping was asserted"
+  },
+  "checks": {
+    "source_archive_hash_matches": true,
+    "source_pdf_hashes_match": true,
+    "previous_question_ids_retained": true,
+    "new_question_ids_unique": true,
+    "cumulative_question_ids_unique": true,
+    "all_new_eligible_fact_ids_covered": true,
+    "manual_review_only_excluded": true,
+    "caption_and_list_restrictions_respected": true,
+    "question_provenance_complete": true,
+    "mcqs_four_distinct_options_one_key": true,
+    "option_level_distractor_evidence_complete": true,
+    "distractor_support_same_language_non_manual": true,
+    "true_false_balance_batch_within_one": true,
+    "false_tf_single_element_and_correction": true,
+    "cumulative_tf_balance_within_one": true,
+    "cumulative_mcq_answer_letters_within_22_28": true,
+    "cumulative_max_answer_letter_run_at_most_three": true,
+    "bilingual_question_alignment_ids_resolve": true,
+    "unpaired_bilingual_questions_explicitly_marked_not_parallel": true,
+    "learner_exports_whitelist_no_answer_metadata": true,
+    "zero_source_attribution_hits_in_learner_text": true,
+    "zero_layout_reference_hits_in_learner_text": true,
+    "visual_source_pages_present": true,
+    "question_fact_links_resolve": true,
+    "all_new_question_sources_resolve": true,
+    "all_new_question_alignments_unique": true
+  },
+  "check_count": 26,
+  "checks_passed": 26,
+  "known_source_notes": [
+    "Physical PDF pages 18 and 19 are duplicate scans of the same printed spread; physical page 18 was used as visual evidence for printed pages 18–19, while page 19 is retained and flagged as a duplicate scan.",
+    "Multiple split/reconstructed fact IDs representing the same proposition were linked to one question: Dominion creation/caption records (three fact IDs per language) and the Macdonald first-Prime-Minister text/caption pair (two fact IDs per language).",
+    "The English Macdonald first-Prime-Minister text/caption pair was kept MCQ because it includes caption evidence; an alternative true/false slot was assigned to the Cartier-to-Quebec Confederation fact.",
+    "French LU-022 fact VF-WP4-FR-0410 remains list-only and is represented by an MCQ only."
+  ],
+  "deferred": {
+    "independent_critic": "DEFERRED_BY_USER_REQUEST",
+    "blind_solve": "DEFERRED_BY_USER_REQUEST",
+    "human_editorial_review": "NOT_PERFORMED",
+    "semantic_collision_and_distractor_plausibility": "DEFERRED_TO_NEXT_REVIEW_PHASE",
+    "study_prompts": "PENDING",
+    "practice_exams": "PENDING",
+    "global_format_reallocation": "PENDING"
+  },
+  "review_disclosure": {
+    "automated": "Structural, source hash, page provenance, ID uniqueness, coverage, field whitelist, option evidence, answer balance and archive checks were executed programmatically.",
+    "model_assisted": "Source interpretation, independently phrased bilingual item drafting and distractor selection were model-assisted.",
+    "human": "No human editorial review is claimed."
+  }
+}

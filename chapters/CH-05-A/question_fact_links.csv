@@ -1,0 +1,221 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-WP4-EN-0628,EN-R3-Q0410,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0629,EN-R3-Q0411,en,TESTED,SRC-EN-2021-01,24,24,A,Correct option evidence.
+VF-WP4-EN-0628,EN-R3-Q0411,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the effect of GATT-era trade treaties.
+VF-WP4-EN-0642,EN-R3-Q0411,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the effect of GATT-era trade treaties.
+VF-WP4-EN-0641,EN-R3-Q0411,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the effect of GATT-era trade treaties.
+VF-WP4-EN-0630,EN-R3-Q0412,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0631,EN-R3-Q0413,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0632,EN-R3-Q0414,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0636,EN-R3-Q0415,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about Canada’s economy among industrialized nations.
+VF-WP4-EN-0637,EN-R3-Q0415,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Canada’s economy among industrialized nations.
+VF-WP4-EN-0634,EN-R3-Q0415,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Canada’s economy among industrialized nations.
+VF-WP4-EN-0633,EN-R3-Q0415,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-EN-0639,EN-R3-Q0416,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about Canada’s standard of living at the guide’s time of writing.
+VF-WP4-EN-0634,EN-R3-Q0416,en,TESTED,SRC-EN-2021-01,24,24,B,Correct option evidence.
+VF-WP4-EN-0640,EN-R3-Q0416,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Canada’s standard of living at the guide’s time of writing.
+VF-WP4-EN-0638,EN-R3-Q0416,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about Canada’s standard of living at the guide’s time of writing.
+VF-WP4-EN-0634,EN-R3-Q0417,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about prosperity and social assistance programs.
+VF-WP4-EN-0638,EN-R3-Q0417,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about prosperity and social assistance programs.
+VF-WP4-EN-0636,EN-R3-Q0417,en,TESTED,SRC-EN-2021-01,24,24,C,Correct option evidence.
+VF-WP4-EN-0637,EN-R3-Q0417,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about prosperity and social assistance programs.
+VF-WP4-EN-0636,EN-R3-Q0418,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the Canada Health Act and basic coverage.
+VF-WP4-EN-0639,EN-R3-Q0418,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the Canada Health Act and basic coverage.
+VF-WP4-EN-0638,EN-R3-Q0418,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the Canada Health Act and basic coverage.
+VF-WP4-EN-0637,EN-R3-Q0418,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-EN-0638,EN-R3-Q0419,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0639,EN-R3-Q0420,en,TESTED,SRC-EN-2021-01,24,24,A,Correct option evidence.
+VF-WP4-EN-0636,EN-R3-Q0420,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the origins of Old Age Security.
+VF-WP4-EN-0637,EN-R3-Q0420,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the origins of Old Age Security.
+VF-WP4-EN-0634,EN-R3-Q0420,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the origins of Old Age Security.
+VF-WP4-EN-0641,EN-R3-Q0421,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the Canada and Quebec Pension Plans.
+VF-WP4-EN-0640,EN-R3-Q0421,en,TESTED,SRC-EN-2021-01,24,24,B,Correct option evidence.
+VF-WP4-EN-0639,EN-R3-Q0421,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the Canada and Quebec Pension Plans.
+VF-WP4-EN-0638,EN-R3-Q0421,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the Canada and Quebec Pension Plans.
+VF-WP4-EN-0640,EN-R3-Q0422,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about responsibility for publicly funded education.
+VF-WP4-EN-0639,EN-R3-Q0422,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about responsibility for publicly funded education.
+VF-WP4-EN-0641,EN-R3-Q0422,en,TESTED,SRC-EN-2021-01,24,24,C,Correct option evidence.
+VF-WP4-EN-0642,EN-R3-Q0422,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about responsibility for publicly funded education.
+VF-WP4-EN-0638,EN-R3-Q0423,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about Toronto’s business district in the photograph caption.
+VF-WP4-EN-0640,EN-R3-Q0423,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Toronto’s business district in the photograph caption.
+VF-WP4-EN-0639,EN-R3-Q0423,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Toronto’s business district in the photograph caption.
+VF-WP4-EN-0642,EN-R3-Q0423,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-EN-0652,EN-R3-Q0424,en,TESTED,SRC-EN-2021-01,24,24,A,Correct option evidence.
+VF-WP4-EN-0661,EN-R3-Q0424,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about French-Canadian society and culture after the war.
+VF-WP4-EN-0659,EN-R3-Q0424,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about French-Canadian society and culture after the war.
+VF-WP4-EN-0660,EN-R3-Q0424,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about French-Canadian society and culture after the war.
+VF-WP4-EN-0653,EN-R3-Q0425,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0663,EN-R3-Q0426,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the political goal sought by many Quebecers.
+VF-WP4-EN-0654,EN-R3-Q0426,en,TESTED,SRC-EN-2021-01,24,24,B,Correct option evidence.
+VF-WP4-EN-0664,EN-R3-Q0426,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the political goal sought by many Quebecers.
+VF-WP4-EN-0662,EN-R3-Q0426,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the political goal sought by many Quebecers.
+VF-WP4-EN-0655,EN-R3-Q0427,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0656,EN-R3-Q0428,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0664,EN-R3-Q0429,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the federal-language services guaranteed by the Act.
+VF-WP4-EN-0663,EN-R3-Q0429,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the federal-language services guaranteed by the Act.
+VF-WP4-EN-0657,EN-R3-Q0429,en,TESTED,SRC-EN-2021-01,24,24,C,Correct option evidence.
+VF-WP4-EN-0662,EN-R3-Q0429,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the federal-language services guaranteed by the Act.
+VF-WP4-EN-0658,EN-R3-Q0430,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0652,EN-R3-Q0431,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the nature of La Francophonie.
+VF-WP4-EN-0654,EN-R3-Q0431,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the nature of La Francophonie.
+VF-WP4-EN-0653,EN-R3-Q0431,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the nature of La Francophonie.
+VF-WP4-EN-0659,EN-R3-Q0431,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-EN-0660,EN-R3-Q0432,en,TESTED,SRC-EN-2021-01,24,24,A,Correct option evidence.
+VF-WP4-EN-0658,EN-R3-Q0432,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the strength of Quebec’s sovereignty movement.
+VF-WP4-EN-0661,EN-R3-Q0432,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the strength of Quebec’s sovereignty movement.
+VF-WP4-EN-0659,EN-R3-Q0432,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the strength of Quebec’s sovereignty movement.
+VF-WP4-EN-0653,EN-R3-Q0433,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the 1980 Quebec sovereignty referendum.
+VF-WP4-EN-0661,EN-R3-Q0433,en,TESTED,SRC-EN-2021-01,24,24,B,Correct option evidence.
+VF-WP4-EN-0654,EN-R3-Q0433,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the 1980 Quebec sovereignty referendum.
+VF-WP4-EN-0652,EN-R3-Q0433,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the 1980 Quebec sovereignty referendum.
+VF-WP4-EN-0664,EN-R3-Q0434,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the 1982 constitutional amendment and Quebec’s agreement.
+VF-WP4-EN-0663,EN-R3-Q0434,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about the 1982 constitutional amendment and Quebec’s agreement.
+VF-WP4-EN-0662,EN-R3-Q0434,en,TESTED,SRC-EN-2021-01,24,24,C,Correct option evidence.
+VF-WP4-EN-0661,EN-R3-Q0434,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the 1982 constitutional amendment and Quebec’s agreement.
+VF-WP4-EN-0663,EN-R3-Q0435,en,TESTED,SRC-EN-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-EN-0654,EN-R3-Q0436,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about Quebec’s autonomy within Canada.
+VF-WP4-EN-0653,EN-R3-Q0436,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Quebec’s autonomy within Canada.
+VF-WP4-EN-0655,EN-R3-Q0436,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Quebec’s autonomy within Canada.
+VF-WP4-EN-0664,EN-R3-Q0436,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-EN-0643,EN-R3-Q0437,en,TESTED,SRC-EN-2021-01,24,24,A,Correct option evidence.
+VF-WP4-EN-0644,EN-R3-Q0437,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Canada’s gradual development of autonomy.
+VF-WP4-EN-0650,EN-R3-Q0437,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Canada’s gradual development of autonomy.
+VF-WP4-EN-0651,EN-R3-Q0437,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about Canada’s gradual development of autonomy.
+VF-WP4-EN-0649,EN-R3-Q0438,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the beginning of the Cold War in Eastern Europe.
+VF-WP4-EN-0644,EN-R3-Q0438,en,TESTED,SRC-EN-2021-01,24,24,B,Correct option evidence.
+VF-WP4-EN-0648,EN-R3-Q0438,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the beginning of the Cold War in Eastern Europe.
+VF-WP4-EN-0650,EN-R3-Q0438,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the beginning of the Cold War in Eastern Europe.
+VF-WP4-EN-0651,EN-R3-Q0439,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about Canada’s participation in NORAD.
+VF-WP4-EN-0643,EN-R3-Q0439,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Canada’s participation in NORAD.
+VF-WP4-EN-0646,EN-R3-Q0439,en,TESTED,SRC-EN-2021-01,24,24,C,Correct option evidence.
+VF-WP4-EN-0650,EN-R3-Q0439,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about Canada’s participation in NORAD.
+VF-WP4-EN-0646,EN-R3-Q0440,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about Canada’s membership in international organizations.
+VF-WP4-EN-0649,EN-R3-Q0440,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Canada’s membership in international organizations.
+VF-WP4-EN-0648,EN-R3-Q0440,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Canada’s membership in international organizations.
+VF-WP4-EN-0647,EN-R3-Q0440,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-EN-0648,EN-R3-Q0441,en,TESTED,SRC-EN-2021-01,24,24,A,Correct option evidence.
+VF-WP4-EN-0649,EN-R3-Q0441,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about Canada’s role in the UN operation during the Korean War.
+VF-WP4-EN-0646,EN-R3-Q0441,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about Canada’s role in the UN operation during the Korean War.
+VF-WP4-EN-0647,EN-R3-Q0441,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about Canada’s role in the UN operation during the Korean War.
+VF-WP4-EN-0650,EN-R3-Q0442,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about the casualty figures associated with the Korean War operation.
+VF-WP4-EN-0649,EN-R3-Q0442,en,TESTED,SRC-EN-2021-01,24,24,B,Correct option evidence.
+VF-WP4-EN-0643,EN-R3-Q0442,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about the casualty figures associated with the Korean War operation.
+VF-WP4-EN-0651,EN-R3-Q0442,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about the casualty figures associated with the Korean War operation.
+VF-WP4-EN-0649,EN-R3-Q0443,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about examples of Canadian UN peacekeeping missions.
+VF-WP4-EN-0651,EN-R3-Q0443,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about examples of Canadian UN peacekeeping missions.
+VF-WP4-EN-0650,EN-R3-Q0443,en,TESTED,SRC-EN-2021-01,24,24,C,Correct option evidence.
+VF-WP4-EN-0643,EN-R3-Q0443,en,DISTRACTOR,SRC-EN-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about examples of Canadian UN peacekeeping missions.
+VF-WP4-EN-0647,EN-R3-Q0444,en,DISTRACTOR,SRC-EN-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about other international security operations involving Canada.
+VF-WP4-EN-0648,EN-R3-Q0444,en,DISTRACTOR,SRC-EN-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about other international security operations involving Canada.
+VF-WP4-EN-0649,EN-R3-Q0444,en,DISTRACTOR,SRC-EN-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about other international security operations involving Canada.
+VF-WP4-EN-0651,EN-R3-Q0444,en,TESTED,SRC-EN-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0630,FR-R3-Q0394,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0632,FR-R3-Q0395,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0633,FR-R3-Q0396,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0634,FR-R3-Q0397,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0635,FR-R3-Q0398,fr,TESTED,SRC-FR-2021-01,24,24,A,Correct option evidence.
+VF-WP4-FR-0630,FR-R3-Q0398,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about l’économie du Canada parmi les nations industrialisées.
+VF-WP4-FR-0633,FR-R3-Q0398,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about l’économie du Canada parmi les nations industrialisées.
+VF-WP4-FR-0632,FR-R3-Q0398,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about l’économie du Canada parmi les nations industrialisées.
+VF-WP4-FR-0637,FR-R3-Q0399,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about le niveau de vie au Canada au moment de la rédaction du guide.
+VF-WP4-FR-0639,FR-R3-Q0399,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about le niveau de vie au Canada au moment de la rédaction du guide.
+VF-WP4-FR-0638,FR-R3-Q0399,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le niveau de vie au Canada au moment de la rédaction du guide.
+VF-WP4-FR-0636,FR-R3-Q0399,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0633,FR-R3-Q0400,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about les facteurs associés au maintien du niveau de vie.
+VF-WP4-FR-0637,FR-R3-Q0400,fr,TESTED,SRC-FR-2021-01,24,24,B,Correct option evidence.
+VF-WP4-FR-0632,FR-R3-Q0400,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about les facteurs associés au maintien du niveau de vie.
+VF-WP4-FR-0630,FR-R3-Q0400,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about les facteurs associés au maintien du niveau de vie.
+VF-WP4-FR-0640,FR-R3-Q0401,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about la prospérité et les programmes d’aide sociale.
+VF-WP4-FR-0642,FR-R3-Q0401,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la prospérité et les programmes d’aide sociale.
+VF-WP4-FR-0638,FR-R3-Q0401,fr,TESTED,SRC-FR-2021-01,24,24,C,Correct option evidence.
+VF-WP4-FR-0641,FR-R3-Q0401,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about la prospérité et les programmes d’aide sociale.
+VF-WP4-FR-0632,FR-R3-Q0402,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about la Loi canadienne sur la santé et la protection de base.
+VF-WP4-FR-0634,FR-R3-Q0402,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la Loi canadienne sur la santé et la protection de base.
+VF-WP4-FR-0633,FR-R3-Q0402,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about la Loi canadienne sur la santé et la protection de base.
+VF-WP4-FR-0639,FR-R3-Q0402,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0640,FR-R3-Q0403,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0641,FR-R3-Q0404,fr,TESTED,SRC-FR-2021-01,24,24,A,Correct option evidence.
+VF-WP4-FR-0639,FR-R3-Q0404,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about les origines du Programme de la sécurité de la vieillesse.
+VF-WP4-FR-0637,FR-R3-Q0404,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about les origines du Programme de la sécurité de la vieillesse.
+VF-WP4-FR-0638,FR-R3-Q0404,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about les origines du Programme de la sécurité de la vieillesse.
+VF-WP4-FR-0634,FR-R3-Q0405,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about le Régime de pensions du Canada et le Régime de rentes du Québec.
+VF-WP4-FR-0642,FR-R3-Q0405,fr,TESTED,SRC-FR-2021-01,24,24,B,Correct option evidence.
+VF-WP4-FR-0633,FR-R3-Q0405,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le Régime de pensions du Canada et le Régime de rentes du Québec.
+VF-WP4-FR-0635,FR-R3-Q0405,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about le Régime de pensions du Canada et le Régime de rentes du Québec.
+VF-WP4-FR-0637,FR-R3-Q0406,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about la responsabilité de l’éducation subventionnée par l’État.
+VF-WP4-FR-0638,FR-R3-Q0406,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la responsabilité de l’éducation subventionnée par l’État.
+VF-WP4-FR-0643,FR-R3-Q0406,fr,TESTED,SRC-FR-2021-01,24,24,C,Correct option evidence.
+VF-WP4-FR-0636,FR-R3-Q0406,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about la responsabilité de l’éducation subventionnée par l’État.
+VF-WP4-FR-0632,FR-R3-Q0407,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about le quartier des affaires de Toronto dans la légende de la photographie.
+VF-WP4-FR-0633,FR-R3-Q0407,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about le quartier des affaires de Toronto dans la légende de la photographie.
+VF-WP4-FR-0630,FR-R3-Q0407,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le quartier des affaires de Toronto dans la légende de la photographie.
+VF-WP4-FR-0644,FR-R3-Q0407,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0654,FR-R3-Q0408,fr,TESTED,SRC-FR-2021-01,24,24,A,Correct option evidence.
+VF-WP4-FR-0659,FR-R3-Q0408,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la société et la culture canadiennes-françaises après la guerre.
+VF-WP4-FR-0660,FR-R3-Q0408,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about la société et la culture canadiennes-françaises après la guerre.
+VF-WP4-FR-0661,FR-R3-Q0408,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about la société et la culture canadiennes-françaises après la guerre.
+VF-WP4-FR-0655,FR-R3-Q0409,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0664,FR-R3-Q0410,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about l’objectif politique recherché par beaucoup de Québécois.
+VF-WP4-FR-0656,FR-R3-Q0410,fr,TESTED,SRC-FR-2021-01,24,24,B,Correct option evidence.
+VF-WP4-FR-0662,FR-R3-Q0410,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about l’objectif politique recherché par beaucoup de Québécois.
+VF-WP4-FR-0663,FR-R3-Q0410,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about l’objectif politique recherché par beaucoup de Québécois.
+VF-WP4-FR-0657,FR-R3-Q0411,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0658,FR-R3-Q0412,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0661,FR-R3-Q0413,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about les services linguistiques fédéraux garantis par la Loi.
+VF-WP4-FR-0658,FR-R3-Q0413,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about les services linguistiques fédéraux garantis par la Loi.
+VF-WP4-FR-0659,FR-R3-Q0413,fr,TESTED,SRC-FR-2021-01,24,24,C,Correct option evidence.
+VF-WP4-FR-0660,FR-R3-Q0413,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about les services linguistiques fédéraux garantis par la Loi.
+VF-WP4-FR-0660,FR-R3-Q0414,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0654,FR-R3-Q0415,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about la nature de la Francophonie.
+VF-WP4-FR-0665,FR-R3-Q0415,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la nature de la Francophonie.
+VF-WP4-FR-0666,FR-R3-Q0415,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about la nature de la Francophonie.
+VF-WP4-FR-0661,FR-R3-Q0415,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0662,FR-R3-Q0416,fr,TESTED,SRC-FR-2021-01,24,24,A,Correct option evidence.
+VF-WP4-FR-0665,FR-R3-Q0416,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la force du mouvement souverainiste québécois.
+VF-WP4-FR-0666,FR-R3-Q0416,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about la force du mouvement souverainiste québécois.
+VF-WP4-FR-0664,FR-R3-Q0416,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about la force du mouvement souverainiste québécois.
+VF-WP4-FR-0665,FR-R3-Q0417,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about le référendum québécois sur la souveraineté de 1980.
+VF-WP4-FR-0663,FR-R3-Q0417,fr,TESTED,SRC-FR-2021-01,24,24,B,Correct option evidence.
+VF-WP4-FR-0662,FR-R3-Q0417,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le référendum québécois sur la souveraineté de 1980.
+VF-WP4-FR-0664,FR-R3-Q0417,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about le référendum québécois sur la souveraineté de 1980.
+VF-WP4-FR-0659,FR-R3-Q0418,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about la modification constitutionnelle de 1982 et l’accord du Québec.
+VF-WP4-FR-0661,FR-R3-Q0418,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la modification constitutionnelle de 1982 et l’accord du Québec.
+VF-WP4-FR-0664,FR-R3-Q0418,fr,TESTED,SRC-FR-2021-01,24,24,C,Correct option evidence.
+VF-WP4-FR-0660,FR-R3-Q0418,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about la modification constitutionnelle de 1982 et l’accord du Québec.
+VF-WP4-FR-0665,FR-R3-Q0419,fr,TESTED,SRC-FR-2021-01,24,24,,Tested fact; the T/F statement is evaluated against the verified same-language source claim.
+VF-WP4-FR-0665,FR-R3-Q0420,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about l’autonomie du Québec au sein du Canada.
+VF-WP4-FR-0654,FR-R3-Q0420,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about l’autonomie du Québec au sein du Canada.
+VF-WP4-FR-0655,FR-R3-Q0420,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about l’autonomie du Québec au sein du Canada.
+VF-WP4-FR-0666,FR-R3-Q0420,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0645,FR-R3-Q0421,fr,TESTED,SRC-FR-2021-01,24,24,A,Correct option evidence.
+VF-WP4-FR-0648,FR-R3-Q0421,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about l’évolution graduelle de l’autonomie du Canada.
+VF-WP4-FR-0649,FR-R3-Q0421,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about l’évolution graduelle de l’autonomie du Canada.
+VF-WP4-FR-0646,FR-R3-Q0421,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about l’évolution graduelle de l’autonomie du Canada.
+VF-WP4-FR-0651,FR-R3-Q0422,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about le début de la guerre froide en Europe de l’Est.
+VF-WP4-FR-0646,FR-R3-Q0422,fr,TESTED,SRC-FR-2021-01,24,24,B,Correct option evidence.
+VF-WP4-FR-0652,FR-R3-Q0422,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le début de la guerre froide en Europe de l’Est.
+VF-WP4-FR-0650,FR-R3-Q0422,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about le début de la guerre froide en Europe de l’Est.
+VF-WP4-FR-0652,FR-R3-Q0423,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about la participation du Canada au NORAD.
+VF-WP4-FR-0653,FR-R3-Q0423,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about la participation du Canada au NORAD.
+VF-WP4-FR-0648,FR-R3-Q0423,fr,TESTED,SRC-FR-2021-01,24,24,C,Correct option evidence.
+VF-WP4-FR-0645,FR-R3-Q0423,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about la participation du Canada au NORAD.
+VF-WP4-FR-0651,FR-R3-Q0424,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about l’adhésion du Canada à des organisations internationales.
+VF-WP4-FR-0650,FR-R3-Q0424,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about l’adhésion du Canada à des organisations internationales.
+VF-WP4-FR-0652,FR-R3-Q0424,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about l’adhésion du Canada à des organisations internationales.
+VF-WP4-FR-0649,FR-R3-Q0424,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.
+VF-WP4-FR-0650,FR-R3-Q0425,fr,TESTED,SRC-FR-2021-01,24,24,A,Correct option evidence.
+VF-WP4-FR-0651,FR-R3-Q0425,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about le rôle du Canada dans l’opération de l’ONU durant la guerre de Corée.
+VF-WP4-FR-0652,FR-R3-Q0425,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le rôle du Canada dans l’opération de l’ONU durant la guerre de Corée.
+VF-WP4-FR-0649,FR-R3-Q0425,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about le rôle du Canada dans l’opération de l’ONU durant la guerre de Corée.
+VF-WP4-FR-0646,FR-R3-Q0426,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about le bilan des pertes associé à l’opération durant la guerre de Corée.
+VF-WP4-FR-0651,FR-R3-Q0426,fr,TESTED,SRC-FR-2021-01,24,24,B,Correct option evidence.
+VF-WP4-FR-0648,FR-R3-Q0426,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about le bilan des pertes associé à l’opération durant la guerre de Corée.
+VF-WP4-FR-0645,FR-R3-Q0426,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about le bilan des pertes associé à l’opération durant la guerre de Corée.
+VF-WP4-FR-0653,FR-R3-Q0427,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about des exemples de missions canadiennes de maintien de la paix de l’ONU.
+VF-WP4-FR-0646,FR-R3-Q0427,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about des exemples de missions canadiennes de maintien de la paix de l’ONU.
+VF-WP4-FR-0652,FR-R3-Q0427,fr,TESTED,SRC-FR-2021-01,24,24,C,Correct option evidence.
+VF-WP4-FR-0645,FR-R3-Q0427,fr,DISTRACTOR,SRC-FR-2021-01,24,24,D,Distractor is a supported guide statement but does not answer the specific question about des exemples de missions canadiennes de maintien de la paix de l’ONU.
+VF-WP4-FR-0646,FR-R3-Q0428,fr,DISTRACTOR,SRC-FR-2021-01,24,24,A,Distractor is a supported guide statement but does not answer the specific question about d’autres opérations internationales de sécurité auxquelles le Canada a participé.
+VF-WP4-FR-0645,FR-R3-Q0428,fr,DISTRACTOR,SRC-FR-2021-01,24,24,B,Distractor is a supported guide statement but does not answer the specific question about d’autres opérations internationales de sécurité auxquelles le Canada a participé.
+VF-WP4-FR-0648,FR-R3-Q0428,fr,DISTRACTOR,SRC-FR-2021-01,24,24,C,Distractor is a supported guide statement but does not answer the specific question about d’autres opérations internationales de sécurité auxquelles le Canada a participé.
+VF-WP4-FR-0653,FR-R3-Q0428,fr,TESTED,SRC-FR-2021-01,24,24,D,Correct option evidence.

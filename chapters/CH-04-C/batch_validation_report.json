@@ -1,0 +1,172 @@
+{
+  "batch_id": "CH-04-C",
+  "status": "COMPLETED_DRAFT",
+  "scope": [
+    "LU-026",
+    "LU-027"
+  ],
+  "automated_checks": {
+    "source_archive_sha256": true,
+    "source_pdf_hashes": true,
+    "lesson_inventory_78_per_language": true,
+    "eligible_76_per_language": true,
+    "all_73_new_fact_ids_covered": true,
+    "manual_review_facts_excluded": true,
+    "question_ids_unique_and_counts": true,
+    "mcq_four_distinct_options": true,
+    "tf_balance_11_each": true,
+    "caption_list_mcq_only": true,
+    "manual_only_not_used_as_tested_or_distractor": true,
+    "option_evidence_four_per_mcq": true,
+    "tested_fact_links_resolve": true,
+    "learner_export_whitelist": true,
+    "pilot_en_q0058_corrected": true,
+    "pilot_en_q0060_corrected": true,
+    "bilingual_alignment_71_pairs": true,
+    "cumulative_mcq_position_22_to_28_percent": true,
+    "cumulative_tf_balance_within_one": true,
+    "cumulative_max_answer_run_three": true
+  },
+  "counts": {
+    "en": {
+      "verified_records": 78,
+      "eligible_fact_ids": 76,
+      "previously_represented": 3,
+      "newly_represented_fact_ids": 73,
+      "questions_added": 72,
+      "mcq": 50,
+      "true_false": 22,
+      "true_false_answer_balance": {
+        "TRUE": 11,
+        "FALSE": 11
+      },
+      "manual_review_only_excluded": 2
+    },
+    "fr": {
+      "verified_records": 78,
+      "eligible_fact_ids": 76,
+      "previously_represented": 3,
+      "newly_represented_fact_ids": 73,
+      "questions_added": 72,
+      "mcq": 50,
+      "true_false": 22,
+      "true_false_answer_balance": {
+        "TRUE": 11,
+        "FALSE": 11
+      },
+      "manual_review_only_excluded": 2
+    }
+  },
+  "direct_bilingual_question_alignments": 71,
+  "unpaired_questions": {
+    "en": 1,
+    "fr": 1
+  },
+  "deferred": [
+    "independent critic",
+    "blind-solve",
+    "human editorial review",
+    "semantic distractor plausibility/collision review",
+    "global format allocation"
+  ],
+  "known_corrections": [
+    {
+      "question_id": "EN-R3-Q0058",
+      "old_fact_id": "VF-WP4-EN-0552",
+      "correct_fact_id": "VF-WP4-EN-0551"
+    },
+    {
+      "question_id": "EN-R3-Q0060",
+      "old_fact_id": "VF-WP4-EN-0555",
+      "correct_fact_id": "VF-WP4-EN-0554"
+    }
+  ],
+  "notes": [
+    "Agnes Macphail caption and body fact IDs are represented by one MCQ per language.",
+    "One English South African War volunteer-count fact and one French train-crew caption fact do not have eligible one-to-one counterparts in the other edition.",
+    "The 2021 guide-era Laurier banknote statement remains explicitly scoped to the source guide date.",
+    "Physical PDF pages 20 and 21 are duplicate scans of the pp.20–21 spread; pp.22–23 visual boundary inspected."
+  ],
+  "checks": [
+    {
+      "check": "source_archive_sha256",
+      "status": "PASS"
+    },
+    {
+      "check": "source_pdf_hashes",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson_inventory_78_per_language",
+      "status": "PASS"
+    },
+    {
+      "check": "eligible_76_per_language",
+      "status": "PASS"
+    },
+    {
+      "check": "all_73_new_fact_ids_covered",
+      "status": "PASS"
+    },
+    {
+      "check": "manual_review_facts_excluded",
+      "status": "PASS"
+    },
+    {
+      "check": "question_ids_unique_and_counts",
+      "status": "PASS"
+    },
+    {
+      "check": "mcq_four_distinct_options",
+      "status": "PASS"
+    },
+    {
+      "check": "tf_balance_11_each",
+      "status": "PASS"
+    },
+    {
+      "check": "caption_list_mcq_only",
+      "status": "PASS"
+    },
+    {
+      "check": "manual_only_not_used_as_tested_or_distractor",
+      "status": "PASS"
+    },
+    {
+      "check": "option_evidence_four_per_mcq",
+      "status": "PASS"
+    },
+    {
+      "check": "tested_fact_links_resolve",
+      "status": "PASS"
+    },
+    {
+      "check": "learner_export_whitelist",
+      "status": "PASS"
+    },
+    {
+      "check": "pilot_en_q0058_corrected",
+      "status": "PASS"
+    },
+    {
+      "check": "pilot_en_q0060_corrected",
+      "status": "PASS"
+    },
+    {
+      "check": "bilingual_alignment_71_pairs",
+      "status": "PASS"
+    },
+    {
+      "check": "cumulative_mcq_position_22_to_28_percent",
+      "status": "PASS"
+    },
+    {
+      "check": "cumulative_tf_balance_within_one",
+      "status": "PASS"
+    },
+    {
+      "check": "cumulative_max_answer_run_three",
+      "status": "PASS"
+    }
+  ]
+}
