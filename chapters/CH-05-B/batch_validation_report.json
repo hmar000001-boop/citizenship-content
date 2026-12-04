@@ -1,0 +1,91 @@
+{
+  "batch_id": "CH-05-B",
+  "status": "COMPLETED_DRAFT",
+  "scope": [
+    "LU-033",
+    "LU-034",
+    "LU-035"
+  ],
+  "automated_checks": {
+    "source_archive_sha256": true,
+    "source_pdf_hashes": true,
+    "lesson_record_counts_81_each": true,
+    "eligible_fact_counts_80_en_74_fr": true,
+    "manual_review_only_excluded": true,
+    "each_eligible_fact_has_exactly_one_tested_question": true,
+    "question_ids_unique": true,
+    "expected_question_format_counts": true,
+    "new_tf_answer_keys_balanced": true,
+    "mcq_four_distinct_options": true,
+    "correct_answer_matches_correct_option": true,
+    "false_tf_items_have_specific_corrections": true,
+    "list_and_caption_facts_mcq_only": true,
+    "tf_items_use_unrestricted_facts_only": true,
+    "distractors_from_same_language_eligible_facts": true,
+    "four_option_evidence_entries_per_mcq": true,
+    "bilingual_fact_alignment_81_concepts": true,
+    "bilingual_question_alignment_74_pairs_and_6_unpaired": true,
+    "learner_export_whitelist": true,
+    "answer_keys_separate": true,
+    "source_page_provenance_25_to_27": true,
+    "source_page_images_present": true,
+    "caption_claim_overrides_are_complete_and_attributed": true,
+    "question_fact_links_resolve": true,
+    "coverage_register_reconciles": true,
+    "cumulative_question_totals_524_502": true,
+    "cumulative_fact_coverage_1039": true,
+    "cumulative_mcq_positions_22_to_28_percent": true,
+    "cumulative_tf_balance_within_one": true,
+    "cumulative_max_answer_key_run_le_3": true,
+    "prior_chapter_folders_preserved": true
+  },
+  "counts": {
+    "en": {
+      "verified_records": 81,
+      "eligible_fact_ids": 80,
+      "manual_review_only_excluded": 1,
+      "newly_represented_fact_ids": 80,
+      "questions_added": 80,
+      "mcq": 56,
+      "true_false": 24,
+      "true_false_answer_balance": {
+        "TRUE": 12,
+        "FALSE": 12
+      }
+    },
+    "fr": {
+      "verified_records": 81,
+      "eligible_fact_ids": 74,
+      "manual_review_only_excluded": 7,
+      "newly_represented_fact_ids": 74,
+      "questions_added": 74,
+      "mcq": 52,
+      "true_false": 22,
+      "true_false_answer_balance": {
+        "TRUE": 11,
+        "FALSE": 11
+      }
+    }
+  },
+  "bilingual_fact_alignments": 81,
+  "direct_bilingual_question_alignments": 74,
+  "unpaired_question_items": {
+    "en": 6,
+    "fr": 0
+  },
+  "known_source_conditions": [
+    "Pages 25–27 in both source PDFs were visually inspected at 250 dpi.",
+    "Six English-eligible facts have French manual-review-only counterparts; no French learner question was forced.",
+    "Caption fragments in the bilingual source facts were normalized into complete, attributed sentences from the visible captions.",
+    "List-restricted and caption-only facts were used only in MCQ questions."
+  ],
+  "deferred": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor plausibility/collision review",
+    "human editorial review",
+    "global final format allocation",
+    "study prompts",
+    "practice exams"
+  ]
+}

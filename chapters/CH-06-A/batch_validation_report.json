@@ -1,0 +1,95 @@
+{
+  "batch_id": "CH-06-A",
+  "status": "COMPLETED_DRAFT",
+  "scope": [
+    "LU-036",
+    "LU-037",
+    "LU-038"
+  ],
+  "automated_checks": {
+    "source_archive_sha256": true,
+    "source_pdf_hashes": true,
+    "verified_lesson_fact_counts_en_32_fr_29": true,
+    "eligible_fact_counts_en_27_fr_21": true,
+    "manual_review_only_excluded": true,
+    "question_ids_unique": true,
+    "exact_question_format_counts": true,
+    "tf_answer_keys_balanced": true,
+    "mcq_four_distinct_options": true,
+    "correct_option_matches_correct_answer": true,
+    "false_tf_items_have_specific_corrections": true,
+    "list_and_caption_facts_mcq_only": true,
+    "distractors_from_eligible_same_language_facts": true,
+    "four_option_evidence_entries_per_mcq": true,
+    "bilingual_fact_alignment_32_rows": true,
+    "bilingual_question_alignment_20_pairs_8_unpaired": true,
+    "learner_export_whitelist": true,
+    "answer_keys_separate": true,
+    "source_page_provenance_28_29": true,
+    "source_page_images_present": true,
+    "duplicate_physical_page_scans_recorded": true,
+    "question_fact_links_resolve": true,
+    "coverage_register_reconciles": true,
+    "cumulative_question_totals_551_523": true,
+    "cumulative_fact_coverage_1087": true,
+    "cumulative_mcq_positions_22_28_percent": true,
+    "cumulative_tf_balance_exact": true,
+    "cumulative_max_correct_letter_run_le_3": true,
+    "prior_chapter_folders_preserved": true
+  },
+  "counts": {
+    "en": {
+      "verified_records": 32,
+      "eligible_fact_ids": 27,
+      "manual_review_only_excluded": 5,
+      "newly_represented_fact_ids": 27,
+      "questions_added": 27,
+      "mcq": 19,
+      "true_false": 8,
+      "true_false_answer_balance": {
+        "TRUE": 4,
+        "FALSE": 4
+      }
+    },
+    "fr": {
+      "verified_records": 29,
+      "eligible_fact_ids": 21,
+      "manual_review_only_excluded": 8,
+      "newly_represented_fact_ids": 21,
+      "questions_added": 21,
+      "mcq": 15,
+      "true_false": 6,
+      "true_false_answer_balance": {
+        "TRUE": 3,
+        "FALSE": 3
+      }
+    }
+  },
+  "bilingual_fact_alignment_rows": 32,
+  "direct_bilingual_question_alignments": 20,
+  "unpaired_question_items": {
+    "en": 7,
+    "fr": 1
+  },
+  "known_source_conditions": [
+    "Physical PDF pages 28 and 29 in both language editions render byte-identically as duplicate scans of the same printed spread.",
+    "Seven English items and one French item remain unpaired because a counterpart is manual-review-only or absent from the verified inventory.",
+    "The French source isolates first reading; the English first-reading fact is part of a compound manual-review-only record.",
+    "Question content is attributed to the 2021 study guide; no independent external legal/historical adjudication is claimed."
+  ],
+  "deferred": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor plausibility/collision review",
+    "human editorial review",
+    "global final format allocation",
+    "study prompts",
+    "practice exams"
+  ],
+  "independent_record_level_audit": {
+    "report": "independent_validation_report.json",
+    "checks_passed": 46,
+    "checks_total": 46,
+    "status": "PASS"
+  }
+}

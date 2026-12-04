@@ -1,0 +1,82 @@
+{
+  "batch_id": "CH-06-A",
+  "scope": [
+    "LU-036",
+    "LU-037",
+    "LU-038"
+  ],
+  "status": "PASS",
+  "independent_content_checks_passed": 46,
+  "independent_content_checks_total": 46,
+  "checks": {
+    "en_bank_count_unique_ids": true,
+    "en_new_questions_count": true,
+    "en_answer_keys_match": true,
+    "en_new_answer_keys_match": true,
+    "en_learner_whitelist": true,
+    "en_format_counts": true,
+    "en_mcq_four_distinct": true,
+    "en_tf_answer_balance": true,
+    "en_false_tf_corrections": true,
+    "en_french_explanations_localized": true,
+    "en_provenance_complete": true,
+    "en_unique_tested_fact_per_question": true,
+    "en_distractor_and_eligibility_evidence": true,
+    "fr_bank_count_unique_ids": true,
+    "fr_new_questions_count": true,
+    "fr_answer_keys_match": true,
+    "fr_new_answer_keys_match": true,
+    "fr_learner_whitelist": true,
+    "fr_format_counts": true,
+    "fr_mcq_four_distinct": true,
+    "fr_tf_answer_balance": true,
+    "fr_false_tf_corrections": true,
+    "fr_french_explanations_localized": true,
+    "fr_provenance_complete": true,
+    "fr_unique_tested_fact_per_question": true,
+    "fr_distractor_and_eligibility_evidence": true,
+    "en_coverage_inventory_counts": true,
+    "en_eligible_facts_all_generated": true,
+    "en_manual_only_not_generated": true,
+    "fr_coverage_inventory_counts": true,
+    "fr_eligible_facts_all_generated": true,
+    "fr_manual_only_not_generated": true,
+    "question_fact_option_links_complete": true,
+    "all_new_questions_have_tested_fact_link": true,
+    "bilingual_questions_20_paired_8_unpaired": true,
+    "bilingual_fact_alignment_32_rows": true,
+    "generated_facts_removed_from_excluded_register": true,
+    "en_answer_positions_22_to_28_percent": true,
+    "en_true_false_balanced": true,
+    "en_max_answer_letter_run_le3": true,
+    "fr_answer_positions_22_to_28_percent": true,
+    "fr_true_false_balanced": true,
+    "fr_max_answer_letter_run_le3": true,
+    "generation_status_next_batch_correct": true,
+    "generation_status_cumulative_totals": true,
+    "cumulative_validation_totals": true
+  },
+  "cumulative_question_totals": {
+    "en": 551,
+    "fr": 523,
+    "total": 1074
+  },
+  "cumulative_eligible_fact_coverage": {
+    "represented": 1087,
+    "eligible": 1641,
+    "percent": 66.24
+  },
+  "source_pdf_sha256": {
+    "SRC-EN-2021-01": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "SRC-FR-2021-01": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "source_visual_inspection": "Printed pages 28–29 in both source editions rendered at 250 dpi. Physical pages 28 and 29 are byte-identical duplicate scans of the same spread within each edition; per-fact provenance remains as recorded in the source facts.",
+  "important_draft_limitations": [
+    "No independent critic review",
+    "No blind-solve",
+    "No semantic distractor plausibility or collision review",
+    "No human editorial review",
+    "Final global format allocation remains pending"
+  ],
+  "note": "This record-level audit validates structure, source eligibility, evidence references, cross-file links, localized explanation text, cumulative counts, and answer-key/learner-export separation. It is not a semantic critic or blind-solve."
+}

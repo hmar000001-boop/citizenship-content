@@ -1,0 +1,880 @@
+﻿fact_id,language,time_sensitivity,temporal_scope,generated_question_id,time_anchor_in_stem,note
+VF-R2-EN-LU-010-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0118,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-010-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0090,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-010-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0114,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-010-0009,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0101,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-010-0006,en,STABLE,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0091,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-010-0008,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0102,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-009-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0112,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-009-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0089,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-009-0006,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0116,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-009-0008,en,DATED_STATISTIC,As stated in the 2021 guide; not refreshed to current conditions.,EN-R3-Q0117,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-009-0012,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0113,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-009-0011,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0100,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-011-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0115,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-011-0003,en,DATED_STATISTIC,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0103,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-011-0004,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0092,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-011-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0119,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-011-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0104,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-011-0009,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0093,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-011-0011,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0105,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-012-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0111,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-012-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0120,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-012-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0106,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-013-0002,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0094,True,2021-era baseline retained; current facts not updated.
+VF-R2.1-EN-LU-013-SPLIT-001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0110,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-013-0004,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0107,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-013-0005,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0108,True,2021-era baseline retained; current facts not updated.
+VF-R2-EN-LU-013-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0095,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-013-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0109,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-013-0008,en,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0121,True,2021-era baseline retained; current facts not updated.
+VF-R2.1-EN-LU-013-SPLIT-003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0096,True,No present-day quantity/ranking/current office claim identified.
+VF-R2.1-EN-LU-013-SPLIT-004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0097,True,No present-day quantity/ranking/current office claim identified.
+VF-R2.1-EN-LU-013-SPLIT-005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0098,True,No present-day quantity/ranking/current office claim identified.
+VF-R2.1-EN-LU-013-SPLIT-006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0099,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-010-0001,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0088,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-010-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0089,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-010-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0090,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-010-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0101,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-010-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0102,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-009-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0087,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-009-0005,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0109,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-009-0006,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,,False,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-009-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0108,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-009-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0110,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-009-0011,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0100,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-011-0003,fr,DATED_STATISTIC,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0103,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-011-0004,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0091,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-011-0005,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0104,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-011-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0111,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-011-0010,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0092,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-011-0011,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0093,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-011-0012,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0105,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-012-0001,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0112,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-012-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0113,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-012-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,,False,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-013-0002,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0094,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-013-0003,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0114,True,2021-era baseline retained; current facts not updated.
+VF-R2.1-FR-LU-013-SPLIT-001,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,FR-R3-Q0115,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-013-0005,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0116,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-013-0006,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0106,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-013-0007,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0117,True,2021-era baseline retained; current facts not updated.
+VF-R2-FR-LU-013-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0095,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-013-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0096,True,No present-day quantity/ranking/current office claim identified.
+VF-R2-FR-LU-013-0011,fr,DATED_STATISTIC,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0107,True,2021-era baseline retained; current facts not updated.
+VF-R2.1-FR-LU-013-SPLIT-003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,FR-R3-Q0097,True,No present-day quantity/ranking/current office claim identified.
+VF-R2.1-FR-LU-013-SPLIT-004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,FR-R3-Q0098,True,No present-day quantity/ranking/current office claim identified.
+VF-R2.1-FR-LU-013-SPLIT-005,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,FR-R3-Q0099,True,No present-day quantity/ranking/current office claim identified.
+VF-R2.1-FR-LU-013-SPLIT-006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,,False,No present-day quantity/ranking/current office claim identified.
+VF-R2-EN-LU-014-0002,en,,,,,
+VF-R2-EN-LU-014-0004,en,,,,,
+VF-R2-EN-LU-014-0005,en,,,,,
+VF-R2-EN-LU-014-0007,en,,,,,
+VF-R2-EN-LU-014-0012,en,,,,,
+VF-R2-EN-LU-015-0001,en,,,,,
+VF-R2-EN-LU-015-0002,en,,,,,
+VF-R2-EN-LU-015-0003,en,,,,,
+VF-R2-EN-LU-015-0004,en,,,,,
+VF-R2-EN-LU-015-0006,en,,,,,
+VF-R2-EN-LU-015-0007,en,,,,,
+VF-R2-EN-LU-016-0001,en,,,,,
+VF-R2-EN-LU-016-0003,en,,,,,
+VF-R2-EN-LU-016-0004,en,,,,,
+VF-R2-EN-LU-016-0005,en,,,,,
+VF-R2-EN-LU-016-0007,en,,,,,
+VF-R2.1-EN-LU-016-SPLIT-001,en,,,,,
+VF-R2.1-EN-LU-016-SPLIT-002,en,,,,,
+VF-R2.1-EN-LU-016-SPLIT-003,en,,,,,
+VF-R2.1-EN-LU-016-SPLIT-004,en,,,,,
+VF-R2.1-EN-LU-016-SPLIT-005,en,,,,,
+VF-R2-EN-LU-014-0001,en,,,,,
+VF-R2-EN-LU-014-0003,en,,,,,
+VF-R2-EN-LU-014-0006,en,,,,,
+VF-R2-EN-LU-014-0008,en,,,,,
+VF-R2-EN-LU-014-0009,en,,,,,
+VF-R2-EN-LU-014-0010,en,,,,,
+VF-R2-EN-LU-014-0011,en,,,,,
+VF-R2-EN-LU-015-0005,en,,,,,
+VF-R2-EN-LU-016-0006,en,,,,,
+VF-R2-FR-LU-014-0002,fr,,,,,
+VF-R2-FR-LU-014-0004,fr,,,,,
+VF-R2-FR-LU-014-0005,fr,,,,,
+VF-R2-FR-LU-014-0007,fr,,,,,
+VF-R2-FR-LU-014-0012,fr,,,,,
+VF-R2-FR-LU-015-0002,fr,,,,,
+VF-R2-FR-LU-015-0003,fr,,,,,
+VF-R2-FR-LU-015-0004,fr,,,,,
+VF-R2-FR-LU-015-0006,fr,,,,,
+VF-R2-FR-LU-015-0007,fr,,,,,
+VF-R2-FR-LU-016-0001,fr,,,,,
+VF-R2-FR-LU-016-0003,fr,,,,,
+VF-R2-FR-LU-016-0004,fr,,,,,
+VF-R2-FR-LU-016-0005,fr,,,,,
+VF-R2-FR-LU-016-0011,fr,,,,,
+VF-R2-FR-LU-016-0012,fr,,,,,
+VF-R2.1-FR-LU-016-SPLIT-001,fr,,,,,
+VF-R2.1-FR-LU-016-SPLIT-002,fr,,,,,
+VF-R2.1-FR-LU-016-SPLIT-003,fr,,,,,
+VF-R2-FR-LU-014-0003,fr,,,,,
+VF-R2-FR-LU-014-0006,fr,,,,,
+VF-R2-FR-LU-014-0008,fr,,,,,
+VF-R2-FR-LU-014-0011,fr,,,,,
+VF-R2-FR-LU-015-0005,fr,,,,,
+VF-R2-FR-LU-015-0008,fr,,,,,
+VF-R2-FR-LU-016-0006,fr,,,,,
+VF-R2-FR-LU-016-0009,fr,,,,,
+VF-R2-EN-LU-017-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0152,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0153,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0154,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0155,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0156,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0157,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0158,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0008,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0159,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0010,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0160,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0011,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0161,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0012,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0162,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0013,en,STABLE,As stated in the 2021 guide; not refreshed to current conditions.,EN-R3-Q0163,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0014,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0164,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0015,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0165,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-017-0016,en,STABLE,As stated in the 2021 guide; not refreshed to current conditions.,EN-R3-Q0166,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-018-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0167,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-018-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0168,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-018-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0169,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-018-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0170,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0001,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0145,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0146,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0147,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0148,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0149,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0150,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0151,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0010,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0152,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0011,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0153,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0012,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0154,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0013,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0155,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0014,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0156,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0016,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0157,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0017,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0158,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0018,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0159,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-017-0019,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0160,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-018-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0161,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-018-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0162,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-018-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0163,No,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-FR-LU-018-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0164,Yes,Historical claim is attributed to the 2021 guide; no implicit update.
+VF-R2-EN-LU-021-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0203,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0204,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0205,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0206,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0207,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0208,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0008,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0209,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0010,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0210,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-EN-LU-021-0011,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0211,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0402,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0212,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0403,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0213,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0404,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0214,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0405,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0215,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0406,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0216,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0407,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0217,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0408,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0218,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0410,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0219,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0411,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0220,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0412,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0221,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0413,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0222,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0414,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0223,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0415,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0224,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0416,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0225,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0417,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0226,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0418,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0227,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0422,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0227,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0423,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0227,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0419,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0228,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0420,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0229,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0421,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0230,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0424,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0231,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0425,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0232,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0426,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0233,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0427,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0234,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0428,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0235,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0429,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0236,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0430,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0237,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0431,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0238,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0432,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0239,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0433,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0240,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0434,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0241,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0439,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0242,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0444,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0243,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0445,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0244,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0446,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0245,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0447,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0246,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0454,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0246,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0448,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0247,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0449,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0248,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0450,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0249,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0451,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0250,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0452,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0251,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0453,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0252,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0455,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0253,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0456,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0254,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0457,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0255,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0458,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0256,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0460,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0257,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0463,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0258,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0464,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0259,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0465,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0260,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0466,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0261,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0467,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0262,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0468,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0263,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0469,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0264,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0471,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0265,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0472,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0266,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0473,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0267,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0474,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0268,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0475,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0269,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0476,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0270,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0477,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0271,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0478,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0272,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0479,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0273,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0480,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0274,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0194,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0195,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0196,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0005,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0197,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0198,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0199,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0200,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-R2-FR-LU-021-0013,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0201,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0402,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0202,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0405,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0203,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0406,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0204,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0407,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0205,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0408,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0206,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0410,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0207,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0411,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0208,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0412,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0209,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0413,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0210,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0414,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0211,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0415,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0212,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0416,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0213,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0417,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0214,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0418,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0215,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0422,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0215,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0423,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0215,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0419,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0216,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0420,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0217,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0421,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0218,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0424,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0219,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0425,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0220,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0426,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0221,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0427,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0222,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0428,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0223,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0429,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0224,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0430,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0225,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0431,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0226,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0432,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0227,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0433,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0228,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0434,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0229,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0435,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0230,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0440,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0231,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0445,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0232,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0446,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0233,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0447,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0234,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0448,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0235,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0455,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0235,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0449,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0236,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0450,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0237,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0451,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0238,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0452,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0239,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0453,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0240,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0454,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0241,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0456,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0242,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0457,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0243,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0458,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0244,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0459,fr,STABLE,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0245,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0461,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0246,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0464,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0247,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0465,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0248,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0466,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0249,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0467,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0250,Yes,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0468,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0251,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0469,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0252,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0470,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0253,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0471,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0254,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0473,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0255,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0474,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0256,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0475,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0257,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0476,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0258,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0477,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0259,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0478,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0260,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0479,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0261,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0480,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0262,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-FR-0481,fr,STABLE,2021 guide statement / historical learning layer,FR-R3-Q0263,No,Historical claim remains attributed to the 2021 guide; no implicit updating.
+VF-WP4-EN-0481,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0275,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0482,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0276,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0483,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0277,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0484,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0278,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0485,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0279,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0486,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0280,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0487,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0281,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0488,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0282,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0489,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0283,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0490,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0284,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0491,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0285,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0493,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0286,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0494,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0287,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0495,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0288,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0496,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0289,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0497,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0290,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0498,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0291,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0499,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0292,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0500,en,GUIDE_DATE_DEPENDENT,2021 guide statement / historical learning layer,EN-R3-Q0293,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0501,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0294,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0502,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0295,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0503,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0296,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0504,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0297,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0505,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0298,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0506,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0299,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0507,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0300,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0508,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0301,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0509,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0302,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0510,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0303,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0511,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0304,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0512,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0305,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0513,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0306,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0514,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0307,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0515,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0308,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0516,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0309,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0517,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0310,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0518,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0311,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0519,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0312,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0520,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0313,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0521,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0314,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0522,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0315,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0523,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0316,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0524,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0317,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0525,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0318,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0526,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0319,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0527,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0320,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0528,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0321,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0529,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0322,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0530,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0323,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0531,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0324,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0532,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0325,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0533,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0326,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0534,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0327,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0535,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0328,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0536,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0329,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0537,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0330,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0538,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0331,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0539,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0332,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0540,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0333,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0541,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0334,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0542,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0335,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0545,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0336,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0546,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0337,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0547,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0338,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0548,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0339,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0549,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0340,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0552,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0341,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0553,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0342,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0555,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0343,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0544,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0343,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0556,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0344,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0557,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0345,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0558,en,STABLE,2021 guide statement / historical learning layer,EN-R3-Q0346,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0482,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0264,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0483,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0265,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0484,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0266,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0485,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0267,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0486,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0268,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0487,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0269,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0488,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0270,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0489,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0271,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0490,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0272,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0491,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0273,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0492,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0274,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0493,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0275,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0494,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0276,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0495,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0277,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0496,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0278,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0497,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0279,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0498,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0280,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0499,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0281,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0500,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0282,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0501,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0283,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0502,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0284,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0503,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0285,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0504,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0286,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0505,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0287,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0506,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0288,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0507,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0289,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0509,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0290,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0510,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0291,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0511,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0292,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0512,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0293,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0513,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0294,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0514,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0295,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0515,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0296,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0516,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0297,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0517,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0298,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0518,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0299,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0519,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0300,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0520,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0301,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0521,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0302,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0522,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0303,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0523,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0304,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0524,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0305,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0525,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0306,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0526,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0307,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0527,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0308,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0528,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0309,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0529,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0310,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0530,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0311,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0531,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0312,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0532,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0313,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0533,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0314,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0534,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0315,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0535,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0316,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0536,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0317,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0537,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0318,No,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0538,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0319,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0539,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0320,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0540,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0321,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0541,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0322,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0542,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0323,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0543,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0324,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0546,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0325,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0547,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0326,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0548,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0327,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0549,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0328,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0550,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0329,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0553,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0330,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0554,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0331,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0556,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0332,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0545,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0332,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0557,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0333,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0558,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0334,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-FR-0559,fr,STABLE,Énoncé du guide de 2021 / couche historique d’apprentissage,FR-R3-Q0335,Yes,Historical claim retained in the temporal scope of the cited 2021 guide.
+VF-WP4-EN-0559,en,STABLE,Guide description of an annual commemoration.,EN-R3-Q0347,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0560,en,STABLE,Contemporary framing in the 2021 guide; retain its stated scope.,EN-R3-Q0348,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0561,en,STABLE,Guide description of an annual commemorative practice.,EN-R3-Q0349,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0562,en,STABLE,Guide description of an annual commemorative practice; preserve the precise time formulation.,EN-R3-Q0350,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0563,en,STABLE,Aggregate figure as stated by the 2021 guide; scope is the preceding Remembrance Day passage.,EN-R3-Q0351,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0564,en,STABLE,Aggregate figure as stated by the 2021 guide; scope is the preceding Remembrance Day passage.,EN-R3-Q0352,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0565,en,STABLE,Biographical and publication-era attribution as stated in the guide.,EN-R3-Q0353,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0566,en,STABLE,The guide’s description of commemorative reception.,EN-R3-Q0354,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0571,en,STABLE,Historical description of the post-First-World-War transition; wording is retained as the guide presents it.,EN-R3-Q0355,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0572,en,GUIDE_DATE_SCOPED,Present-tense wording in the 2021 guide; not a claim about Canada’s status in 2026.,EN-R3-Q0356,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0573,en,STABLE,Examples only; preserve the guide’s grouping without adding or updating countries.,EN-R3-Q0357,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0574,en,STABLE,Period characterization as stated in the guide.,EN-R3-Q0358,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0575,en,STABLE,Preserve the guide’s stated causal framing and alternative name.,EN-R3-Q0359,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0576,en,STABLE,Statistic with its explicit year; do not detach the percentage from 1933.,EN-R3-Q0360,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0577,en,STABLE,Qualitative scale remains “many”; no additional count inferred.,EN-R3-Q0361,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0578,en,STABLE,Retain the source’s geographic comparison and both stated causes.,EN-R3-Q0362,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0579,en,STABLE,"Describes growing demand, not necessarily enactment of every listed measure.",EN-R3-Q0363,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0580,en,STABLE,Retain the guide’s concise description of the institution’s role.,EN-R3-Q0364,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0581,en,STABLE,Explicit year as stated by the guide.,EN-R3-Q0365,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0582,en,STABLE,The source does not specify a numerical magnitude or a more precise start/end date in this sentence.,EN-R3-Q0366,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0583,en,STABLE,Preserve “many” and the 1939 reference; do not substitute a later policy description.,EN-R3-Q0367,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0584,en,STABLE,Caption biography; retain the historical place name used by the English edition.,EN-R3-Q0368,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0585,en,STABLE,Preserve the three listed Olympic years; the guide does not allocate a medal count by year in this caption.,EN-R3-Q0369,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0586,en,STABLE,Caption biography; preserve the institution name as printed.,EN-R3-Q0370,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0587,en,STABLE,Preserve the rank and service period stated by the caption.,EN-R3-Q0371,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0588,en,STABLE,Preserve the caption’s wording “expert”; do not infer a formal specialty credential.,EN-R3-Q0372,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0589,en,STABLE,Second World War; source-era account.,EN-R3-Q0373,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0590,en,STABLE,1943–44.,EN-R3-Q0374,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0591,en,STABLE,"June 6, 1944.",EN-R3-Q0375,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0592,en,STABLE,"June 6, 1944; D-Day.",EN-R3-Q0376,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0593,en,STABLE,The guide’s account of D-Day.,EN-R3-Q0377,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0594,en,STABLE,"D-Day, June 6, 1944.",EN-R3-Q0378,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0595,en,STABLE,1944–45.,EN-R3-Q0379,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0596,en,STABLE,"May 8, 1945.",EN-R3-Q0380,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0597,en,STABLE,"European war, 1939–1945 as framed by the guide.",EN-R3-Q0381,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0598,en,STABLE,"Second World War; D-Day, June 6, 1944.",EN-R3-Q0376,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0599,en,STABLE,1939.,EN-R3-Q0382,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0600,en,STABLE,At the beginning of the Second World War as described by the guide.,EN-R3-Q0383,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0601,en,STABLE,1939; beginning of the Second World War.,EN-R3-Q0384,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0602,en,STABLE,"Second World War, as framed by the guide.",EN-R3-Q0385,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0603,en,STABLE,Second World War.,EN-R3-Q0386,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0604,en,STABLE,Second World War.,EN-R3-Q0387,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0605,en,STABLE,The guide’s Second World War context.,EN-R3-Q0388,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0606,en,STABLE,Second World War passage; guide’s historical context.,EN-R3-Q0389,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0607,en,STABLE,Second World War.,EN-R3-Q0390,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0608,en,STABLE,1941.,EN-R3-Q0391,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0609,en,STABLE,1942.,EN-R3-Q0392,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0610,en,STABLE,Second World War.,EN-R3-Q0393,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0611,en,STABLE,Second World War.,EN-R3-Q0394,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0612,en,STABLE,Second World War.,EN-R3-Q0395,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0613,en,STABLE,Second World War.,EN-R3-Q0396,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0615,en,STABLE,Second World War.,EN-R3-Q0397,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0616,en,STABLE,At the end of the Second World War.,EN-R3-Q0398,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0617,en,STABLE,"Pacific war, Second World War.",EN-R3-Q0399,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0618,en,STABLE,"Pacific war, Second World War.",EN-R3-Q0400,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0619,en,STABLE,"Pacific war, Second World War.",EN-R3-Q0401,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0620,en,STABLE,Second World War; Pacific war.,EN-R3-Q0402,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0621,en,STABLE,"August 14, 1945.",EN-R3-Q0403,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0622,en,STABLE,"Pacific war; ending August 14, 1945.",EN-R3-Q0404,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0623,en,STABLE,Second World War.,EN-R3-Q0405,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0624,en,STABLE,Second World War.,EN-R3-Q0406,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0625,en,STABLE,Second World War.,EN-R3-Q0407,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0626,en,STABLE,1988.,EN-R3-Q0408,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0627,en,STABLE,The 1988 apology/redress passage.,EN-R3-Q0409,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0560,fr,STABLE,Description d’une commémoration annuelle dans le guide.,FR-R3-Q0336,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0562,fr,STABLE,Description d’une pratique commémorative selon le guide.,FR-R3-Q0337,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0563,fr,STABLE,Description d’une pratique commémorative; préserver la formulation temporelle exacte.,FR-R3-Q0338,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0564,fr,STABLE,Chiffre global tel que donné dans l’édition 2021; portée liée au passage précédent.,FR-R3-Q0339,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0565,fr,STABLE,Chiffre global tel que donné dans l’édition 2021; portée liée au passage précédent.,FR-R3-Q0340,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0566,fr,STABLE,Attribution biographique et chronologique telle qu’indiquée dans le guide.,FR-R3-Q0341,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0567,fr,STABLE,Description de la réception commémorative selon le guide.,FR-R3-Q0342,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0568,fr,STABLE,Élément explicite dans l’édition française; aucune mention équivalente de Jean Pariseau n’est ajoutée à partir de l’édition anglaise.,FR-R3-Q0343,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0574,fr,GUIDE_DATE_SCOPED,Formulation au présent dans le guide de 2021; ne pas la présenter comme une vérification du statut en 2026.,FR-R3-Q0344,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0575,fr,STABLE,Exemples seulement; conserver le regroupement du guide sans ajouter ni actualiser de pays.,FR-R3-Q0345,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0576,fr,STABLE,Caractérisation de la période selon le guide.,FR-R3-Q0346,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0577,fr,STABLE,Conserver le lien causal formulé par le guide et la date précisée.,FR-R3-Q0347,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0578,fr,STABLE,Statistique avec l’année explicitement indiquée; conserver la forme numérique française.,FR-R3-Q0348,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0579,fr,STABLE,Conserver l’échelle qualitative « de nombreuses »; aucun nombre supplémentaire n’est inféré.,FR-R3-Q0349,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0580,fr,STABLE,Conserver la comparaison géographique et les deux causes données.,FR-R3-Q0350,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0582,fr,STABLE,Conserver la brève description du rôle de l’institution telle qu’elle apparaît dans le guide.,FR-R3-Q0351,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0583,fr,STABLE,Année explicite telle qu’indiquée dans le guide.,FR-R3-Q0352,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0584,fr,STABLE,La phrase ne précise ni ampleur numérique ni dates de début et de fin plus précises.,FR-R3-Q0353,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0585,fr,STABLE,Conserver « beaucoup » et la référence à 1939; ne pas substituer une description de politique ultérieure.,FR-R3-Q0354,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0586,fr,STABLE,Biographie de légende; conserver le nom de lieu historique et la parenthèse tels qu’imprimés en français.,FR-R3-Q0355,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0587,fr,STABLE,Conserver les trois années; la légende ne répartit pas le nombre de médailles par année.,FR-R3-Q0356,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0588,fr,STABLE,Biographie de légende; conserver le nom de l’établissement tel qu’imprimé.,FR-R3-Q0357,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0589,fr,STABLE,Conserver le rang et la période de service indiqués dans la légende.,FR-R3-Q0358,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0590,fr,STABLE,Conserver la formulation française « médecin spécialiste »; ne pas harmoniser avec le choix lexical anglais « expert ».,FR-R3-Q0359,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0591,fr,STABLE,Seconde Guerre mondiale; récit du guide.,FR-R3-Q0360,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0592,fr,STABLE,1943-1944.,FR-R3-Q0361,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0593,fr,STABLE,6 juin 1944.,FR-R3-Q0362,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0594,fr,STABLE,6 juin 1944; jour J.,FR-R3-Q0363,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0595,fr,STABLE,Récit du guide sur le jour J.,FR-R3-Q0364,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0596,fr,STABLE,"Jour J, 6 juin 1944.",FR-R3-Q0365,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0597,fr,STABLE,1944-1945.,FR-R3-Q0366,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0598,fr,STABLE,8 mai 1945.,FR-R3-Q0367,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0599,fr,STABLE,Guerre en Europe; période décrite par le guide.,FR-R3-Q0368,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0600,fr,STABLE,Seconde Guerre mondiale; 6 juin 1944 (jour J).,FR-R3-Q0363,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0601,fr,STABLE,1939.,FR-R3-Q0369,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0602,fr,STABLE,"Début de la Seconde Guerre mondiale, selon le guide.",FR-R3-Q0370,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0603,fr,STABLE,1939; début de la Seconde Guerre mondiale.,FR-R3-Q0371,False,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0604,fr,STABLE,"Seconde Guerre mondiale, selon le guide.",FR-R3-Q0372,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0605,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0373,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0606,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0374,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0607,fr,STABLE,Contexte de la Seconde Guerre mondiale présenté par le guide.,FR-R3-Q0375,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0608,fr,STABLE,Contexte historique de la Seconde Guerre mondiale.,FR-R3-Q0376,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0609,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0377,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0610,fr,STABLE,1941.,FR-R3-Q0378,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0611,fr,STABLE,1942.,FR-R3-Q0379,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0612,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0380,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0614,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0381,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0615,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0382,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0617,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0383,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0618,fr,STABLE,À la fin de la Seconde Guerre mondiale.,FR-R3-Q0384,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0619,fr,STABLE,"Guerre du Pacifique, Seconde Guerre mondiale.",FR-R3-Q0385,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0620,fr,STABLE,"Guerre du Pacifique, Seconde Guerre mondiale.",FR-R3-Q0386,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0621,fr,STABLE,"Guerre du Pacifique, Seconde Guerre mondiale.",FR-R3-Q0387,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0622,fr,STABLE,Seconde Guerre mondiale; guerre du Pacifique.,FR-R3-Q0388,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0623,fr,STABLE,14 août 1945.,FR-R3-Q0389,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0624,fr,STABLE,Guerre du Pacifique; fin le 14 août 1945.,FR-R3-Q0390,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0626,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0391,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0627,fr,STABLE,Seconde Guerre mondiale.,FR-R3-Q0392,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-FR-0629,fr,STABLE,Passage sur les excuses et les réparations de 1988.,FR-R3-Q0393,True,Guide-era proposition; do not silently update beyond the 2021 source.
+VF-WP4-EN-0628,en,STABLE,Postwar period; source-era account.,EN-R3-Q0410,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0629,en,STABLE,Depression era; postwar account.,EN-R3-Q0411,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0630,en,STABLE,1947.,EN-R3-Q0412,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0631,en,STABLE,1951.,EN-R3-Q0413,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0632,en,STABLE,1945–1970.,EN-R3-Q0414,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0633,en,STABLE,1945–1970.,EN-R3-Q0415,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0634,en,GUIDE_DATE_SCOPED,At the guide’s publication-era present.,EN-R3-Q0416,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0636,en,STABLE,Postwar development; source-era account.,EN-R3-Q0417,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0637,en,GUIDE_DATE_SCOPED,At the guide’s publication-era present.,EN-R3-Q0418,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0638,en,STABLE,1940.,EN-R3-Q0419,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0639,en,STABLE,As early as 1927.,EN-R3-Q0420,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0640,en,STABLE,1965.,EN-R3-Q0421,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0641,en,STABLE,At the guide’s publication-era present.,EN-R3-Q0422,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0642,en,STABLE,Caption as printed in the 2021 guide.,EN-R3-Q0423,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0652,en,STABLE,Postwar years.,EN-R3-Q0424,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0653,en,STABLE,1960s.,EN-R3-Q0425,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0654,en,STABLE,Quiet Revolution-era context.,EN-R3-Q0426,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0655,en,STABLE,1963.,EN-R3-Q0427,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0656,en,STABLE,1969.,EN-R3-Q0428,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0657,en,STABLE,1969 Act; scope stated as across Canada.,EN-R3-Q0429,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0658,en,STABLE,1970.,EN-R3-Q0430,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0659,en,STABLE,As described in the 2021 guide.,EN-R3-Q0431,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0660,en,STABLE,Before the 1980 referendum in the guide’s narrative.,EN-R3-Q0432,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0661,en,STABLE,1980.,EN-R3-Q0433,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0662,en,STABLE,1982.,EN-R3-Q0434,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0663,en,STABLE,1995.,EN-R3-Q0435,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0664,en,GUIDE_DATE_SCOPED,At the guide’s publication-era present.,EN-R3-Q0436,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0643,en,STABLE,Postwar/modern development; source-era account.,EN-R3-Q0437,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0644,en,STABLE,Cold War; source-era historical account.,EN-R3-Q0438,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0646,en,STABLE,Cold War period; no specific year stated in this passage.,EN-R3-Q0439,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0647,en,STABLE,Modern international engagement; no year stated in this sentence.,EN-R3-Q0440,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0648,en,STABLE,"Korean War, 1950–53.",EN-R3-Q0441,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0649,en,STABLE,"Korean War, 1950–53.",EN-R3-Q0442,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0650,en,STABLE,No specific years stated in this passage.,EN-R3-Q0443,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0651,en,STABLE,No specific years stated in this passage.,EN-R3-Q0444,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0630,fr,STABLE,Après-guerre; récit du guide.,FR-R3-Q0394,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0632,fr,STABLE,1947.,FR-R3-Q0395,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0633,fr,STABLE,1951.,FR-R3-Q0396,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0634,fr,STABLE,1945–1970.,FR-R3-Q0397,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0635,fr,STABLE,1945–1970.,FR-R3-Q0398,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0636,fr,GUIDE_DATE_SCOPED,Présent du guide de 2021.,FR-R3-Q0399,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0637,fr,STABLE,Présent du guide de 2021.,FR-R3-Q0400,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0638,fr,STABLE,Développement d’après-guerre; récit du guide.,FR-R3-Q0401,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0639,fr,GUIDE_DATE_SCOPED,Présent du guide de 2021.,FR-R3-Q0402,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0640,fr,STABLE,1940.,FR-R3-Q0403,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0641,fr,STABLE,1927.,FR-R3-Q0404,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0642,fr,STABLE,1965.,FR-R3-Q0405,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0643,fr,STABLE,Présent du guide de 2021.,FR-R3-Q0406,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0644,fr,STABLE,Légende telle qu’imprimée dans le guide de 2021.,FR-R3-Q0407,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0654,fr,STABLE,Années qui suivent la guerre.,FR-R3-Q0408,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0655,fr,STABLE,Années 1960.,FR-R3-Q0409,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0656,fr,STABLE,Contexte de la Révolution tranquille.,FR-R3-Q0410,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0657,fr,STABLE,1963.,FR-R3-Q0411,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0658,fr,STABLE,1969.,FR-R3-Q0412,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0659,fr,STABLE,Loi de 1969; portée énoncée comme étant partout au Canada.,FR-R3-Q0413,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0660,fr,STABLE,1970.,FR-R3-Q0414,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0661,fr,STABLE,Description du guide de 2021.,FR-R3-Q0415,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0662,fr,STABLE,Avant le référendum de 1980 dans le récit du guide.,FR-R3-Q0416,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0663,fr,STABLE,1980.,FR-R3-Q0417,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0664,fr,STABLE,1982.,FR-R3-Q0418,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0665,fr,STABLE,1995.,FR-R3-Q0419,True,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0666,fr,GUIDE_DATE_SCOPED,Présent du guide de 2021.,FR-R3-Q0420,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0645,fr,STABLE,Développement moderne; récit du guide.,FR-R3-Q0421,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0646,fr,STABLE,Guerre froide; récit historique du guide.,FR-R3-Q0422,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0648,fr,STABLE,Guerre froide; aucune année précisée dans ce passage.,FR-R3-Q0423,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0649,fr,STABLE,Engagement international moderne; aucune année donnée dans cette phrase.,FR-R3-Q0424,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0650,fr,STABLE,"Guerre de Corée, 1950-1953.",FR-R3-Q0425,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0651,fr,STABLE,"Guerre de Corée, 1950-1953.",FR-R3-Q0426,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0652,fr,STABLE,Aucune année précisée dans ce passage.,FR-R3-Q0427,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-FR-0653,fr,STABLE,Aucune année précisée dans ce passage.,FR-R3-Q0428,False,Guide-era proposition; preserve its 2021 source attribution and do not silently update.
+VF-WP4-EN-0665,en,GUIDE_DATE_SCOPED,More than 50 years before the guide’s 2021 publication.,EN-R3-Q0445,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0666,en,STABLE,The period of social change described on page 25.,EN-R3-Q0446,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0667,en,STABLE,The period of social change described on page 25.,EN-R3-Q0447,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0668,en,STABLE,Historical period before the Japanese-Canadian voting-rights change in 1948.,EN-R3-Q0448,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0669,en,STABLE,1948.,EN-R3-Q0449,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0670,en,STABLE,1960.,EN-R3-Q0450,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0671,en,GUIDE_DATE_SCOPED,“Today” as used in the 2021 guide.,EN-R3-Q0451,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0672,en,GUIDE_DATE_SCOPED,Historical account in the 2021 guide.,EN-R3-Q0452,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0673,en,STABLE,1956.,EN-R3-Q0453,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0674,en,STABLE,1975.,EN-R3-Q0454,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0675,en,STABLE,Following the 1975 Vietnam War context described by the guide.,EN-R3-Q0455,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0676,en,STABLE,Nineteenth and twentieth centuries; source-era retrospective.,EN-R3-Q0456,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0677,en,STABLE,By the 1960s.,EN-R3-Q0457,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0678,en,STABLE,The 1960s context in the guide’s account.,EN-R3-Q0458,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0679,en,GUIDE_DATE_SCOPED,“Today” as used in the 2021 guide.,EN-R3-Q0459,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0682,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0460,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0683,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0461,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0684,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0462,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0685,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0463,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0686,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0464,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0687,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0465,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0688,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0466,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0689,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0467,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0690,en,STABLE,1920.,EN-R3-Q0468,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0691,en,STABLE,After the group’s founding; the guide gives no further date in this sentence.,EN-R3-Q0469,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0692,en,GUIDE_DATE_SCOPED,Artist and work description in the 2021 guide.,EN-R3-Q0470,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0693,en,STABLE,1950s.,EN-R3-Q0471,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0694,en,GUIDE_DATE_SCOPED,Artist description in the 2021 guide.,EN-R3-Q0472,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0695,en,GUIDE_DATE_SCOPED,Artist description in the 2021 guide.,EN-R3-Q0473,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0696,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0474,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0697,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0475,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0698,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0476,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0699,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0477,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0701,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0478,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0702,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0479,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0703,en,STABLE,1891.,EN-R3-Q0480,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0704,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0481,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0705,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0482,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0706,en,STABLE,1996 Olympic Summer Games.,EN-R3-Q0483,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0707,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0484,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0708,en,STABLE,1979–1988.,EN-R3-Q0485,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0709,en,STABLE,The paragraph is introduced with 1980; age at the time of the loss is 18.,EN-R3-Q0486,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0710,en,STABLE,1980.,EN-R3-Q0487,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0711,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0488,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0712,en,STABLE,After the 1980 Marathon of Hope began.,EN-R3-Q0489,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0713,en,GUIDE_DATE_SCOPED,"Yearly, as described in the 2021 guide.",EN-R3-Q0490,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0714,en,STABLE,1985.,EN-R3-Q0491,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0715,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0492,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0716,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0493,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0718,en,GUIDE_DATE_SCOPED,Since 1989; guide publication 2021.,EN-R3-Q0494,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0719,en,STABLE,"Since 1989, within the sentence’s space-exploration context.",EN-R3-Q0495,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0720,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0496,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0725,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0497,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0726,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0498,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0727,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0499,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0728,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0500,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0729,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0501,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0730,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0502,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0731,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0503,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0732,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0504,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0733,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0505,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0734,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0506,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0735,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0507,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0736,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0508,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0737,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0509,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0738,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0510,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0739,en,GUIDE_DATE_SCOPED,"Later than the invention, as framed in the 2021 guide.",EN-R3-Q0511,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0740,en,GUIDE_DATE_SCOPED,"After the patent sale, as framed in the 2021 guide.",EN-R3-Q0512,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0741,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0513,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0742,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0514,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0743,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0515,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0744,en,GUIDE_DATE_SCOPED,As worded in the 2021 guide.,EN-R3-Q0516,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0745,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0517,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0746,en,GUIDE_DATE_SCOPED,“Used today” refers to the guide’s 2021 publication context.,EN-R3-Q0518,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0747,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0519,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0748,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0520,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0749,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0521,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0750,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0522,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0751,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0523,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0752,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0524,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0667,fr,GUIDE_DATE_SCOPED,Plus de cinquante ans avant la publication du guide en 2021.,FR-R3-Q0429,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0668,fr,STABLE,Période d’évolution sociale décrite à la page 25.,FR-R3-Q0430,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0669,fr,STABLE,Période d’évolution sociale décrite à la page 25.,FR-R3-Q0431,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0670,fr,STABLE,Période historique antérieure au changement de 1948.,FR-R3-Q0432,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0671,fr,STABLE,1948.,FR-R3-Q0433,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0672,fr,STABLE,1960.,FR-R3-Q0434,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0673,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » selon le guide de 2021.,FR-R3-Q0435,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0674,fr,GUIDE_DATE_SCOPED,Récit historique du guide de 2021.,FR-R3-Q0436,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0675,fr,STABLE,1956.,FR-R3-Q0437,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0676,fr,STABLE,1975.,FR-R3-Q0438,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0677,fr,STABLE,À la suite du contexte de 1975 décrit par le guide.,FR-R3-Q0439,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0678,fr,STABLE,Dix-neuvième et vingtième siècles; rétrospective du guide.,FR-R3-Q0440,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0679,fr,STABLE,Dès les années 1960.,FR-R3-Q0441,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0680,fr,STABLE,Contexte des années 1960 dans le récit du guide.,FR-R3-Q0442,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0681,fr,GUIDE_DATE_SCOPED,« De nos jours » selon le guide de 2021.,FR-R3-Q0443,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0684,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0444,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0686,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0445,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0687,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0446,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0688,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0447,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0689,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0448,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0690,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0449,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0691,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0450,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0692,fr,STABLE,1920.,FR-R3-Q0451,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0693,fr,STABLE,Après la fondation du groupe; aucune autre date n’est donnée ici.,FR-R3-Q0452,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0694,fr,GUIDE_DATE_SCOPED,Description artistique du guide de 2021.,FR-R3-Q0453,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0695,fr,STABLE,Années 1950.,FR-R3-Q0454,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0696,fr,GUIDE_DATE_SCOPED,Description artistique du guide de 2021.,FR-R3-Q0455,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0697,fr,GUIDE_DATE_SCOPED,Description artistique du guide de 2021.,FR-R3-Q0456,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0699,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0457,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0700,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0458,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0701,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0459,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0703,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0460,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0705,fr,STABLE,1891.,FR-R3-Q0461,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0706,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0462,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0707,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0463,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0708,fr,STABLE,Jeux olympiques d’été de 1996.,FR-R3-Q0464,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0709,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0465,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0710,fr,STABLE,1979–1988.,FR-R3-Q0466,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0711,fr,STABLE,Le paragraphe commence par 1980; l’âge indiqué est 18 ans.,FR-R3-Q0467,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0712,fr,STABLE,1980.,FR-R3-Q0468,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0713,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0469,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0714,fr,STABLE,Après le début de la course de 1980.,FR-R3-Q0470,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0715,fr,GUIDE_DATE_SCOPED,"Chaque année, selon le guide de 2021.",FR-R3-Q0471,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0718,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0472,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0720,fr,GUIDE_DATE_SCOPED,Depuis 1989; guide publié en 2021.,FR-R3-Q0473,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0721,fr,STABLE,Dans le contexte de l’exploration spatiale depuis 1989.,FR-R3-Q0474,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0722,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0475,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0727,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0476,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0728,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0477,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0729,fr,STABLE,1972.,FR-R3-Q0478,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0730,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » selon le guide de 2021.,FR-R3-Q0479,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0731,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » selon le guide de 2021.,FR-R3-Q0480,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0732,fr,STABLE,Jeux olympiques d’hiver de 2002.,FR-R3-Q0481,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0733,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0482,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0734,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0483,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0735,fr,STABLE,1909.,FR-R3-Q0484,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0736,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0485,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0737,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0486,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0738,fr,GUIDE_DATE_SCOPED,Description telle qu’elle figure dans le guide de 2021.,FR-R3-Q0487,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0739,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0488,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0740,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0489,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0741,fr,GUIDE_DATE_SCOPED,"Après l’invention, selon le guide de 2021.",FR-R3-Q0490,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0742,fr,GUIDE_DATE_SCOPED,"Après la vente du brevet, selon le guide de 2021.",FR-R3-Q0491,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0743,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0492,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0744,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0493,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0745,fr,GUIDE_DATE_SCOPED,Description telle qu’elle figure dans le guide de 2021.,FR-R3-Q0494,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0746,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0495,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0747,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0496,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0748,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » renvoie au contexte de publication du guide en 2021.,FR-R3-Q0497,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0749,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0498,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0750,fr,GUIDE_DATE_SCOPED,Description telle qu’elle figure dans le guide de 2021.,FR-R3-Q0499,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0751,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0500,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0753,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0501,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0754,fr,GUIDE_DATE_SCOPED,Le chiffre figure dans le guide de 2021.,FR-R3-Q0502,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-R2-EN-LU-036-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0525,True,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0526,True,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0527,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0528,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0529,True,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0008,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0530,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0009,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0531,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0011,en,STABLE,Caption wording in the 2021 guide.,EN-R3-Q0532,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-036-0012,en,STABLE,Caption wording in the 2021 guide.,EN-R3-Q0533,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0534,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0535,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0536,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0537,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0538,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0539,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0540,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0008,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0541,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0009,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0542,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0010,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0543,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0011,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0544,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-037-0013,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0545,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-038-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0546,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-038-0003,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0547,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-038-0004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0548,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-038-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0549,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-038-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0550,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-038-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0551,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0503,True,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0504,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0005,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0505,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0506,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0507,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0508,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-036-0011,fr,STABLE,Caption wording in the 2021 guide.,FR-R3-Q0509,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0510,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0511,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0005,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0512,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0513,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0514,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0515,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-037-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0516,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0517,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0518,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0004,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0519,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0005,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0520,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0521,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0522,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-FR-LU-038-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0523,False,Preserve the guide-era scope; do not silently update claims from the 2021 source.
+VF-R2-EN-LU-039-0006,en,GUIDE_DATE_SCOPED,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0552,TRUE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-039-0004,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0553,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-039-0007,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0554,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-039-0010,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0555,TRUE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-039-0009,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0556,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-040-0001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0557,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-040-0008,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0558,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-040-0009,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0559,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-040-0005,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0560,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-040-0002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0561,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-EN-LU-040-0006,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,EN-R3-Q0562,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2.1-EN-LU-040-SPLIT-001,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0563,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2.1-EN-LU-040-SPLIT-002,en,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,EN-R3-Q0564,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-039-0005,fr,GUIDE_DATE_SCOPED,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0524,TRUE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-039-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0525,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-039-0006,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0526,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-039-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0527,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0001,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0528,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0003,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0529,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0008,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0530,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0009,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0531,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0010,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0532,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0005,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0533,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0534,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2-FR-LU-040-0007,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.,FR-R3-Q0535,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2.1-FR-LU-040-SPLIT-001,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,FR-R3-Q0536,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.
+VF-R2.1-FR-LU-040-SPLIT-002,fr,STABLE,As presented in the accepted 2021 guide; retain the guide-era context.,FR-R3-Q0537,FALSE,Preserve the 2021 guide-era scope; do not silently update source-era claims.

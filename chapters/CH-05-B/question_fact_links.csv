@@ -1,0 +1,479 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-WP4-EN-0665,EN-R3-Q0445,en,TESTED,SRC-EN-2021-01,25,25,A,Correct option evidence.
+VF-WP4-EN-0669,EN-R3-Q0445,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0668,EN-R3-Q0445,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0667,EN-R3-Q0445,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0666,EN-R3-Q0446,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0667,EN-R3-Q0447,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0668,EN-R3-Q0448,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0669,EN-R3-Q0449,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0670,EN-R3-Q0450,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0671,EN-R3-Q0451,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0679,EN-R3-Q0452,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0672,EN-R3-Q0452,en,TESTED,SRC-EN-2021-01,25,25,B,Correct option evidence.
+VF-WP4-EN-0665,EN-R3-Q0452,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0666,EN-R3-Q0452,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0673,EN-R3-Q0453,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0674,EN-R3-Q0454,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0675,EN-R3-Q0455,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0676,EN-R3-Q0456,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0677,EN-R3-Q0457,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0669,EN-R3-Q0458,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0667,EN-R3-Q0458,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0678,EN-R3-Q0458,en,TESTED,SRC-EN-2021-01,25,25,C,Correct option evidence.
+VF-WP4-EN-0668,EN-R3-Q0458,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0678,EN-R3-Q0459,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0676,EN-R3-Q0459,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0677,EN-R3-Q0459,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0679,EN-R3-Q0459,en,TESTED,SRC-EN-2021-01,25,25,D,Correct option evidence.
+VF-WP4-EN-0682,EN-R3-Q0460,en,TESTED,SRC-EN-2021-01,25,25,A,Correct option evidence.
+VF-WP4-EN-0716,EN-R3-Q0460,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0719,EN-R3-Q0460,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0718,EN-R3-Q0460,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0683,EN-R3-Q0461,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0690,EN-R3-Q0462,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0684,EN-R3-Q0462,en,TESTED,SRC-EN-2021-01,25,25,B,Correct option evidence.
+VF-WP4-EN-0692,EN-R3-Q0462,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0691,EN-R3-Q0462,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0690,EN-R3-Q0463,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0688,EN-R3-Q0463,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0685,EN-R3-Q0463,en,TESTED,SRC-EN-2021-01,25,25,C,Correct option evidence.
+VF-WP4-EN-0689,EN-R3-Q0463,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0715,EN-R3-Q0464,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0714,EN-R3-Q0464,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0716,EN-R3-Q0464,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0686,EN-R3-Q0464,en,TESTED,SRC-EN-2021-01,25,25,D,Correct option evidence.
+VF-WP4-EN-0687,EN-R3-Q0465,en,TESTED,SRC-EN-2021-01,25,25,A,Correct option evidence.
+VF-WP4-EN-0682,EN-R3-Q0465,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0684,EN-R3-Q0465,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0683,EN-R3-Q0465,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0728,EN-R3-Q0466,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0688,EN-R3-Q0466,en,TESTED,SRC-EN-2021-01,25,25,B,Correct option evidence.
+VF-WP4-EN-0727,EN-R3-Q0466,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0726,EN-R3-Q0466,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0696,EN-R3-Q0467,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0697,EN-R3-Q0467,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0689,EN-R3-Q0467,en,TESTED,SRC-EN-2021-01,25,25,C,Correct option evidence.
+VF-WP4-EN-0698,EN-R3-Q0467,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0690,EN-R3-Q0468,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0691,EN-R3-Q0469,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0692,EN-R3-Q0470,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0718,EN-R3-Q0471,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0720,EN-R3-Q0471,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0719,EN-R3-Q0471,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0693,EN-R3-Q0471,en,TESTED,SRC-EN-2021-01,25,25,D,Correct option evidence.
+VF-WP4-EN-0694,EN-R3-Q0472,en,TESTED,SRC-EN-2021-01,25,25,A,Correct option evidence.
+VF-WP4-EN-0706,EN-R3-Q0472,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0704,EN-R3-Q0472,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0705,EN-R3-Q0472,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0728,EN-R3-Q0473,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0695,EN-R3-Q0473,en,TESTED,SRC-EN-2021-01,25,25,B,Correct option evidence.
+VF-WP4-EN-0727,EN-R3-Q0473,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0729,EN-R3-Q0473,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0684,EN-R3-Q0474,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0686,EN-R3-Q0474,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0696,EN-R3-Q0474,en,TESTED,SRC-EN-2021-01,25,25,C,Correct option evidence.
+VF-WP4-EN-0685,EN-R3-Q0474,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0710,EN-R3-Q0475,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0711,EN-R3-Q0475,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0709,EN-R3-Q0475,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0697,EN-R3-Q0475,en,TESTED,SRC-EN-2021-01,25,25,D,Correct option evidence.
+VF-WP4-EN-0698,EN-R3-Q0476,en,TESTED,SRC-EN-2021-01,25,25,A,Correct option evidence.
+VF-WP4-EN-0697,EN-R3-Q0476,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0699,EN-R3-Q0476,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0701,EN-R3-Q0476,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0699,EN-R3-Q0477,en,TESTED,SRC-EN-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0715,EN-R3-Q0478,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0701,EN-R3-Q0478,en,TESTED,SRC-EN-2021-01,25,25,B,Correct option evidence.
+VF-WP4-EN-0718,EN-R3-Q0478,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0716,EN-R3-Q0478,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0683,EN-R3-Q0479,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0685,EN-R3-Q0479,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0702,EN-R3-Q0479,en,TESTED,SRC-EN-2021-01,26,26,C,Correct option evidence.
+VF-WP4-EN-0684,EN-R3-Q0479,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0703,EN-R3-Q0480,en,TESTED,SRC-EN-2021-01,26,26,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0728,EN-R3-Q0481,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0730,EN-R3-Q0481,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0729,EN-R3-Q0481,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0704,EN-R3-Q0481,en,TESTED,SRC-EN-2021-01,26,26,D,Correct option evidence.
+VF-WP4-EN-0705,EN-R3-Q0482,en,TESTED,SRC-EN-2021-01,26,26,A,Correct option evidence.
+VF-WP4-EN-0707,EN-R3-Q0482,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0706,EN-R3-Q0482,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0708,EN-R3-Q0482,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0693,EN-R3-Q0483,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0706,EN-R3-Q0483,en,TESTED,SRC-EN-2021-01,26,26,B,Correct option evidence.
+VF-WP4-EN-0694,EN-R3-Q0483,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0692,EN-R3-Q0483,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0694,EN-R3-Q0484,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0695,EN-R3-Q0484,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0707,EN-R3-Q0484,en,TESTED,SRC-EN-2021-01,26,26,C,Correct option evidence.
+VF-WP4-EN-0696,EN-R3-Q0484,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0699,EN-R3-Q0485,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0701,EN-R3-Q0485,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0698,EN-R3-Q0485,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0708,EN-R3-Q0485,en,TESTED,SRC-EN-2021-01,26,26,D,Correct option evidence.
+VF-WP4-EN-0709,EN-R3-Q0486,en,TESTED,SRC-EN-2021-01,26,26,A,Correct option evidence.
+VF-WP4-EN-0704,EN-R3-Q0486,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0705,EN-R3-Q0486,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0706,EN-R3-Q0486,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0706,EN-R3-Q0487,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0710,EN-R3-Q0487,en,TESTED,SRC-EN-2021-01,26,26,B,Correct option evidence.
+VF-WP4-EN-0705,EN-R3-Q0487,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0707,EN-R3-Q0487,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0730,EN-R3-Q0488,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0729,EN-R3-Q0488,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0711,EN-R3-Q0488,en,TESTED,SRC-EN-2021-01,26,26,C,Correct option evidence.
+VF-WP4-EN-0728,EN-R3-Q0488,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0712,EN-R3-Q0489,en,TESTED,SRC-EN-2021-01,26,26,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0731,EN-R3-Q0490,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0730,EN-R3-Q0490,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0732,EN-R3-Q0490,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0713,EN-R3-Q0490,en,TESTED,SRC-EN-2021-01,26,26,D,Correct option evidence.
+VF-WP4-EN-0714,EN-R3-Q0491,en,TESTED,SRC-EN-2021-01,26,26,A,Correct option evidence.
+VF-WP4-EN-0706,EN-R3-Q0491,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0708,EN-R3-Q0491,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0707,EN-R3-Q0491,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0715,EN-R3-Q0492,en,TESTED,SRC-EN-2021-01,26,26,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0725,EN-R3-Q0493,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0716,EN-R3-Q0493,en,TESTED,SRC-EN-2021-01,26,26,B,Correct option evidence.
+VF-WP4-EN-0719,EN-R3-Q0493,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0720,EN-R3-Q0493,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0711,EN-R3-Q0494,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0712,EN-R3-Q0494,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0718,EN-R3-Q0494,en,TESTED,SRC-EN-2021-01,26,26,C,Correct option evidence.
+VF-WP4-EN-0710,EN-R3-Q0494,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0691,EN-R3-Q0495,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0689,EN-R3-Q0495,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0690,EN-R3-Q0495,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0719,EN-R3-Q0495,en,TESTED,SRC-EN-2021-01,26,26,D,Correct option evidence.
+VF-WP4-EN-0720,EN-R3-Q0496,en,TESTED,SRC-EN-2021-01,26,26,A,Correct option evidence.
+VF-WP4-EN-0708,EN-R3-Q0496,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0710,EN-R3-Q0496,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0709,EN-R3-Q0496,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0683,EN-R3-Q0497,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0725,EN-R3-Q0497,en,TESTED,SRC-EN-2021-01,26,26,B,Correct option evidence.
+VF-WP4-EN-0682,EN-R3-Q0497,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0684,EN-R3-Q0497,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0725,EN-R3-Q0498,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0719,EN-R3-Q0498,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0726,EN-R3-Q0498,en,TESTED,SRC-EN-2021-01,26,26,C,Correct option evidence.
+VF-WP4-EN-0720,EN-R3-Q0498,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0726,EN-R3-Q0499,en,DISTRACTOR,SRC-EN-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0728,EN-R3-Q0499,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0725,EN-R3-Q0499,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0727,EN-R3-Q0499,en,TESTED,SRC-EN-2021-01,26,26,D,Correct option evidence.
+VF-WP4-EN-0728,EN-R3-Q0500,en,TESTED,SRC-EN-2021-01,26,26,A,Correct option evidence.
+VF-WP4-EN-0707,EN-R3-Q0500,en,DISTRACTOR,SRC-EN-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0709,EN-R3-Q0500,en,DISTRACTOR,SRC-EN-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0708,EN-R3-Q0500,en,DISTRACTOR,SRC-EN-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0688,EN-R3-Q0501,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0729,EN-R3-Q0501,en,TESTED,SRC-EN-2021-01,26,26,B,Correct option evidence.
+VF-WP4-EN-0690,EN-R3-Q0501,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0689,EN-R3-Q0501,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0687,EN-R3-Q0502,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0689,EN-R3-Q0502,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0730,EN-R3-Q0502,en,TESTED,SRC-EN-2021-01,26,26,C,Correct option evidence.
+VF-WP4-EN-0688,EN-R3-Q0502,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0696,EN-R3-Q0503,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0697,EN-R3-Q0503,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0695,EN-R3-Q0503,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0731,EN-R3-Q0503,en,TESTED,SRC-EN-2021-01,26,26,D,Correct option evidence.
+VF-WP4-EN-0732,EN-R3-Q0504,en,TESTED,SRC-EN-2021-01,26,26,A,Correct option evidence.
+VF-WP4-EN-0689,EN-R3-Q0504,en,DISTRACTOR,SRC-EN-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0687,EN-R3-Q0504,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0688,EN-R3-Q0504,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0682,EN-R3-Q0505,en,DISTRACTOR,SRC-EN-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0733,EN-R3-Q0505,en,TESTED,SRC-EN-2021-01,26,26,B,Correct option evidence.
+VF-WP4-EN-0684,EN-R3-Q0505,en,DISTRACTOR,SRC-EN-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0683,EN-R3-Q0505,en,DISTRACTOR,SRC-EN-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0750,EN-R3-Q0506,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0752,EN-R3-Q0506,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0734,EN-R3-Q0506,en,TESTED,SRC-EN-2021-01,27,27,C,Correct option evidence.
+VF-WP4-EN-0751,EN-R3-Q0506,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0735,EN-R3-Q0507,en,TESTED,SRC-EN-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0744,EN-R3-Q0508,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0742,EN-R3-Q0508,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0743,EN-R3-Q0508,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0736,EN-R3-Q0508,en,TESTED,SRC-EN-2021-01,27,27,D,Correct option evidence.
+VF-WP4-EN-0737,EN-R3-Q0509,en,TESTED,SRC-EN-2021-01,27,27,A,Correct option evidence.
+VF-WP4-EN-0750,EN-R3-Q0509,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0749,EN-R3-Q0509,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0748,EN-R3-Q0509,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0750,EN-R3-Q0510,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0738,EN-R3-Q0510,en,TESTED,SRC-EN-2021-01,27,27,B,Correct option evidence.
+VF-WP4-EN-0748,EN-R3-Q0510,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0749,EN-R3-Q0510,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0739,EN-R3-Q0511,en,TESTED,SRC-EN-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0741,EN-R3-Q0512,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0743,EN-R3-Q0512,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0740,EN-R3-Q0512,en,TESTED,SRC-EN-2021-01,27,27,C,Correct option evidence.
+VF-WP4-EN-0742,EN-R3-Q0512,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0747,EN-R3-Q0513,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0745,EN-R3-Q0513,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0746,EN-R3-Q0513,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0741,EN-R3-Q0513,en,TESTED,SRC-EN-2021-01,27,27,D,Correct option evidence.
+VF-WP4-EN-0742,EN-R3-Q0514,en,TESTED,SRC-EN-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0743,EN-R3-Q0515,en,TESTED,SRC-EN-2021-01,27,27,A,Correct option evidence.
+VF-WP4-EN-0734,EN-R3-Q0515,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0752,EN-R3-Q0515,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0751,EN-R3-Q0515,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0744,EN-R3-Q0516,en,TESTED,SRC-EN-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0745,EN-R3-Q0517,en,TESTED,SRC-EN-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-EN-0737,EN-R3-Q0518,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0746,EN-R3-Q0518,en,TESTED,SRC-EN-2021-01,27,27,B,Correct option evidence.
+VF-WP4-EN-0736,EN-R3-Q0518,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0735,EN-R3-Q0518,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0749,EN-R3-Q0519,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0748,EN-R3-Q0519,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0747,EN-R3-Q0519,en,TESTED,SRC-EN-2021-01,27,27,C,Correct option evidence.
+VF-WP4-EN-0750,EN-R3-Q0519,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0747,EN-R3-Q0520,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0746,EN-R3-Q0520,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0745,EN-R3-Q0520,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0748,EN-R3-Q0520,en,TESTED,SRC-EN-2021-01,27,27,D,Correct option evidence.
+VF-WP4-EN-0749,EN-R3-Q0521,en,TESTED,SRC-EN-2021-01,27,27,A,Correct option evidence.
+VF-WP4-EN-0738,EN-R3-Q0521,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0736,EN-R3-Q0521,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0737,EN-R3-Q0521,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0737,EN-R3-Q0522,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0750,EN-R3-Q0522,en,TESTED,SRC-EN-2021-01,27,27,B,Correct option evidence.
+VF-WP4-EN-0738,EN-R3-Q0522,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0739,EN-R3-Q0522,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0743,EN-R3-Q0523,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0744,EN-R3-Q0523,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0751,EN-R3-Q0523,en,TESTED,SRC-EN-2021-01,27,27,C,Correct option evidence.
+VF-WP4-EN-0745,EN-R3-Q0523,en,DISTRACTOR,SRC-EN-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0742,EN-R3-Q0524,en,DISTRACTOR,SRC-EN-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0741,EN-R3-Q0524,en,DISTRACTOR,SRC-EN-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0743,EN-R3-Q0524,en,DISTRACTOR,SRC-EN-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-EN-0752,EN-R3-Q0524,en,TESTED,SRC-EN-2021-01,27,27,D,Correct option evidence.
+VF-WP4-FR-0667,FR-R3-Q0429,fr,TESTED,SRC-FR-2021-01,25,25,A,Correct option evidence.
+VF-WP4-FR-0670,FR-R3-Q0429,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0671,FR-R3-Q0429,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0669,FR-R3-Q0429,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0668,FR-R3-Q0430,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0669,FR-R3-Q0431,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0670,FR-R3-Q0432,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0671,FR-R3-Q0433,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0672,FR-R3-Q0434,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0673,FR-R3-Q0435,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0681,FR-R3-Q0436,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0674,FR-R3-Q0436,fr,TESTED,SRC-FR-2021-01,25,25,B,Correct option evidence.
+VF-WP4-FR-0679,FR-R3-Q0436,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0680,FR-R3-Q0436,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0675,FR-R3-Q0437,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0676,FR-R3-Q0438,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0677,FR-R3-Q0439,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0678,FR-R3-Q0440,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0679,FR-R3-Q0441,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0676,FR-R3-Q0442,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0675,FR-R3-Q0442,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0680,FR-R3-Q0442,fr,TESTED,SRC-FR-2021-01,25,25,C,Correct option evidence.
+VF-WP4-FR-0677,FR-R3-Q0442,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0669,FR-R3-Q0443,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0668,FR-R3-Q0443,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0667,FR-R3-Q0443,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0681,FR-R3-Q0443,fr,TESTED,SRC-FR-2021-01,25,25,D,Correct option evidence.
+VF-WP4-FR-0684,FR-R3-Q0444,fr,TESTED,SRC-FR-2021-01,25,25,A,Correct option evidence.
+VF-WP4-FR-0706,FR-R3-Q0444,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0707,FR-R3-Q0444,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0708,FR-R3-Q0444,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0445,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0686,FR-R3-Q0445,fr,TESTED,SRC-FR-2021-01,25,25,B,Correct option evidence.
+VF-WP4-FR-0696,FR-R3-Q0445,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0697,FR-R3-Q0445,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0733,FR-R3-Q0446,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0735,FR-R3-Q0446,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0687,FR-R3-Q0446,fr,TESTED,SRC-FR-2021-01,25,25,C,Correct option evidence.
+VF-WP4-FR-0734,FR-R3-Q0446,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0731,FR-R3-Q0447,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0732,FR-R3-Q0447,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0730,FR-R3-Q0447,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0688,FR-R3-Q0447,fr,TESTED,SRC-FR-2021-01,25,25,D,Correct option evidence.
+VF-WP4-FR-0689,FR-R3-Q0448,fr,TESTED,SRC-FR-2021-01,25,25,A,Correct option evidence.
+VF-WP4-FR-0730,FR-R3-Q0448,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0729,FR-R3-Q0448,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0728,FR-R3-Q0448,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0710,FR-R3-Q0449,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0690,FR-R3-Q0449,fr,TESTED,SRC-FR-2021-01,25,25,B,Correct option evidence.
+VF-WP4-FR-0708,FR-R3-Q0449,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0709,FR-R3-Q0449,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0450,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0696,FR-R3-Q0450,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0691,FR-R3-Q0450,fr,TESTED,SRC-FR-2021-01,25,25,C,Correct option evidence.
+VF-WP4-FR-0697,FR-R3-Q0450,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0692,FR-R3-Q0451,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0693,FR-R3-Q0452,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0694,FR-R3-Q0453,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0713,FR-R3-Q0454,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0712,FR-R3-Q0454,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0711,FR-R3-Q0454,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0695,FR-R3-Q0454,fr,TESTED,SRC-FR-2021-01,25,25,D,Correct option evidence.
+VF-WP4-FR-0696,FR-R3-Q0455,fr,TESTED,SRC-FR-2021-01,25,25,A,Correct option evidence.
+VF-WP4-FR-0714,FR-R3-Q0455,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0712,FR-R3-Q0455,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0713,FR-R3-Q0455,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0728,FR-R3-Q0456,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0697,FR-R3-Q0456,fr,TESTED,SRC-FR-2021-01,25,25,B,Correct option evidence.
+VF-WP4-FR-0727,FR-R3-Q0456,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0722,FR-R3-Q0456,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0707,FR-R3-Q0457,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0706,FR-R3-Q0457,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0457,fr,TESTED,SRC-FR-2021-01,25,25,C,Correct option evidence.
+VF-WP4-FR-0708,FR-R3-Q0457,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0727,FR-R3-Q0458,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0722,FR-R3-Q0458,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0721,FR-R3-Q0458,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0700,FR-R3-Q0458,fr,TESTED,SRC-FR-2021-01,25,25,D,Correct option evidence.
+VF-WP4-FR-0701,FR-R3-Q0459,fr,TESTED,SRC-FR-2021-01,25,25,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0703,FR-R3-Q0460,fr,TESTED,SRC-FR-2021-01,25,25,A,Correct option evidence.
+VF-WP4-FR-0689,FR-R3-Q0460,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0688,FR-R3-Q0460,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0687,FR-R3-Q0460,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0705,FR-R3-Q0461,fr,TESTED,SRC-FR-2021-01,26,26,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0697,FR-R3-Q0462,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0706,FR-R3-Q0462,fr,TESTED,SRC-FR-2021-01,26,26,B,Correct option evidence.
+VF-WP4-FR-0696,FR-R3-Q0462,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0462,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0691,FR-R3-Q0463,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0690,FR-R3-Q0463,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0707,FR-R3-Q0463,fr,TESTED,SRC-FR-2021-01,26,26,C,Correct option evidence.
+VF-WP4-FR-0689,FR-R3-Q0463,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0733,FR-R3-Q0464,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0732,FR-R3-Q0464,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0734,FR-R3-Q0464,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0708,FR-R3-Q0464,fr,TESTED,SRC-FR-2021-01,26,26,D,Correct option evidence.
+VF-WP4-FR-0709,FR-R3-Q0465,fr,TESTED,SRC-FR-2021-01,26,26,A,Correct option evidence.
+VF-WP4-FR-0706,FR-R3-Q0465,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0707,FR-R3-Q0465,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0705,FR-R3-Q0465,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0712,FR-R3-Q0466,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0710,FR-R3-Q0466,fr,TESTED,SRC-FR-2021-01,26,26,B,Correct option evidence.
+VF-WP4-FR-0711,FR-R3-Q0466,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0709,FR-R3-Q0466,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0722,FR-R3-Q0467,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0727,FR-R3-Q0467,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0711,FR-R3-Q0467,fr,TESTED,SRC-FR-2021-01,26,26,C,Correct option evidence.
+VF-WP4-FR-0728,FR-R3-Q0467,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0731,FR-R3-Q0468,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0730,FR-R3-Q0468,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0732,FR-R3-Q0468,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0712,FR-R3-Q0468,fr,TESTED,SRC-FR-2021-01,26,26,D,Correct option evidence.
+VF-WP4-FR-0713,FR-R3-Q0469,fr,TESTED,SRC-FR-2021-01,26,26,A,Correct option evidence.
+VF-WP4-FR-0697,FR-R3-Q0469,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0469,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0696,FR-R3-Q0469,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0714,FR-R3-Q0470,fr,TESTED,SRC-FR-2021-01,26,26,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0694,FR-R3-Q0471,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0715,FR-R3-Q0471,fr,TESTED,SRC-FR-2021-01,26,26,B,Correct option evidence.
+VF-WP4-FR-0693,FR-R3-Q0471,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0692,FR-R3-Q0471,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0703,FR-R3-Q0472,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0705,FR-R3-Q0472,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0718,FR-R3-Q0472,fr,TESTED,SRC-FR-2021-01,26,26,C,Correct option evidence.
+VF-WP4-FR-0706,FR-R3-Q0472,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0686,FR-R3-Q0473,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0687,FR-R3-Q0473,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0684,FR-R3-Q0473,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0720,FR-R3-Q0473,fr,TESTED,SRC-FR-2021-01,26,26,D,Correct option evidence.
+VF-WP4-FR-0721,FR-R3-Q0474,fr,TESTED,SRC-FR-2021-01,26,26,A,Correct option evidence.
+VF-WP4-FR-0727,FR-R3-Q0474,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0729,FR-R3-Q0474,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0728,FR-R3-Q0474,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0709,FR-R3-Q0475,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0722,FR-R3-Q0475,fr,TESTED,SRC-FR-2021-01,26,26,B,Correct option evidence.
+VF-WP4-FR-0710,FR-R3-Q0475,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0708,FR-R3-Q0475,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0689,FR-R3-Q0476,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0690,FR-R3-Q0476,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0727,FR-R3-Q0476,fr,TESTED,SRC-FR-2021-01,26,26,C,Correct option evidence.
+VF-WP4-FR-0691,FR-R3-Q0476,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0721,FR-R3-Q0477,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0722,FR-R3-Q0477,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0727,FR-R3-Q0477,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0728,FR-R3-Q0477,fr,TESTED,SRC-FR-2021-01,26,26,D,Correct option evidence.
+VF-WP4-FR-0729,FR-R3-Q0478,fr,TESTED,SRC-FR-2021-01,26,26,A,Correct option evidence.
+VF-WP4-FR-0688,FR-R3-Q0478,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0686,FR-R3-Q0478,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0687,FR-R3-Q0478,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0732,FR-R3-Q0479,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0730,FR-R3-Q0479,fr,TESTED,SRC-FR-2021-01,26,26,B,Correct option evidence.
+VF-WP4-FR-0733,FR-R3-Q0479,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0734,FR-R3-Q0479,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0697,FR-R3-Q0480,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0480,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0731,FR-R3-Q0480,fr,TESTED,SRC-FR-2021-01,26,26,C,Correct option evidence.
+VF-WP4-FR-0700,FR-R3-Q0480,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0699,FR-R3-Q0481,fr,DISTRACTOR,SRC-FR-2021-01,25,25,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0700,FR-R3-Q0481,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0701,FR-R3-Q0481,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0732,FR-R3-Q0481,fr,TESTED,SRC-FR-2021-01,26,26,D,Correct option evidence.
+VF-WP4-FR-0733,FR-R3-Q0482,fr,TESTED,SRC-FR-2021-01,26,26,A,Correct option evidence.
+VF-WP4-FR-0696,FR-R3-Q0482,fr,DISTRACTOR,SRC-FR-2021-01,25,25,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0695,FR-R3-Q0482,fr,DISTRACTOR,SRC-FR-2021-01,25,25,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0694,FR-R3-Q0482,fr,DISTRACTOR,SRC-FR-2021-01,25,25,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0728,FR-R3-Q0483,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0734,FR-R3-Q0483,fr,TESTED,SRC-FR-2021-01,26,26,B,Correct option evidence.
+VF-WP4-FR-0722,FR-R3-Q0483,fr,DISTRACTOR,SRC-FR-2021-01,26,26,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0727,FR-R3-Q0483,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0720,FR-R3-Q0484,fr,DISTRACTOR,SRC-FR-2021-01,26,26,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0718,FR-R3-Q0484,fr,DISTRACTOR,SRC-FR-2021-01,26,26,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0735,FR-R3-Q0484,fr,TESTED,SRC-FR-2021-01,26,26,C,Correct option evidence.
+VF-WP4-FR-0715,FR-R3-Q0484,fr,DISTRACTOR,SRC-FR-2021-01,26,26,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0750,FR-R3-Q0485,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0749,FR-R3-Q0485,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0748,FR-R3-Q0485,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0736,FR-R3-Q0485,fr,TESTED,SRC-FR-2021-01,27,27,D,Correct option evidence.
+VF-WP4-FR-0737,FR-R3-Q0486,fr,TESTED,SRC-FR-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0738,FR-R3-Q0487,fr,TESTED,SRC-FR-2021-01,27,27,A,Correct option evidence.
+VF-WP4-FR-0745,FR-R3-Q0487,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0744,FR-R3-Q0487,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0746,FR-R3-Q0487,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0745,FR-R3-Q0488,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0739,FR-R3-Q0488,fr,TESTED,SRC-FR-2021-01,27,27,B,Correct option evidence.
+VF-WP4-FR-0747,FR-R3-Q0488,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0746,FR-R3-Q0488,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0753,FR-R3-Q0489,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0736,FR-R3-Q0489,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0740,FR-R3-Q0489,fr,TESTED,SRC-FR-2021-01,27,27,C,Correct option evidence.
+VF-WP4-FR-0754,FR-R3-Q0489,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0741,FR-R3-Q0490,fr,TESTED,SRC-FR-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0741,FR-R3-Q0491,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0740,FR-R3-Q0491,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0743,FR-R3-Q0491,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0742,FR-R3-Q0491,fr,TESTED,SRC-FR-2021-01,27,27,D,Correct option evidence.
+VF-WP4-FR-0743,FR-R3-Q0492,fr,TESTED,SRC-FR-2021-01,27,27,A,Correct option evidence.
+VF-WP4-FR-0738,FR-R3-Q0492,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0736,FR-R3-Q0492,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0737,FR-R3-Q0492,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0744,FR-R3-Q0493,fr,TESTED,SRC-FR-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0747,FR-R3-Q0494,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0745,FR-R3-Q0494,fr,TESTED,SRC-FR-2021-01,27,27,B,Correct option evidence.
+VF-WP4-FR-0744,FR-R3-Q0494,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0746,FR-R3-Q0494,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0746,FR-R3-Q0495,fr,TESTED,SRC-FR-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0747,FR-R3-Q0496,fr,TESTED,SRC-FR-2021-01,27,27,,Tested fact; T/F statement is evaluated against this verified same-language source claim.
+VF-WP4-FR-0754,FR-R3-Q0497,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0753,FR-R3-Q0497,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0748,FR-R3-Q0497,fr,TESTED,SRC-FR-2021-01,27,27,C,Correct option evidence.
+VF-WP4-FR-0751,FR-R3-Q0497,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0737,FR-R3-Q0498,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0738,FR-R3-Q0498,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0739,FR-R3-Q0498,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0749,FR-R3-Q0498,fr,TESTED,SRC-FR-2021-01,27,27,D,Correct option evidence.
+VF-WP4-FR-0750,FR-R3-Q0499,fr,TESTED,SRC-FR-2021-01,27,27,A,Correct option evidence.
+VF-WP4-FR-0754,FR-R3-Q0499,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0751,FR-R3-Q0499,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0753,FR-R3-Q0499,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0753,FR-R3-Q0500,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0751,FR-R3-Q0500,fr,TESTED,SRC-FR-2021-01,27,27,B,Correct option evidence.
+VF-WP4-FR-0736,FR-R3-Q0500,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0754,FR-R3-Q0500,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0738,FR-R3-Q0501,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0737,FR-R3-Q0501,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0753,FR-R3-Q0501,fr,TESTED,SRC-FR-2021-01,27,27,C,Correct option evidence.
+VF-WP4-FR-0739,FR-R3-Q0501,fr,DISTRACTOR,SRC-FR-2021-01,27,27,D,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0736,FR-R3-Q0502,fr,DISTRACTOR,SRC-FR-2021-01,27,27,A,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0753,FR-R3-Q0502,fr,DISTRACTOR,SRC-FR-2021-01,27,27,B,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0737,FR-R3-Q0502,fr,DISTRACTOR,SRC-FR-2021-01,27,27,C,Supported same-language fact used as a non-responsive distractor.
+VF-WP4-FR-0754,FR-R3-Q0502,fr,TESTED,SRC-FR-2021-01,27,27,D,Correct option evidence.

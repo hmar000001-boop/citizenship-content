@@ -1,0 +1,155 @@
+﻿fact_id,language,time_sensitivity,temporal_scope,generated_question_id,time_anchor_in_stem,note
+VF-WP4-EN-0665,en,GUIDE_DATE_SCOPED,More than 50 years before the guide’s 2021 publication.,EN-R3-Q0445,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0666,en,STABLE,The period of social change described on page 25.,EN-R3-Q0446,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0667,en,STABLE,The period of social change described on page 25.,EN-R3-Q0447,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0668,en,STABLE,Historical period before the Japanese-Canadian voting-rights change in 1948.,EN-R3-Q0448,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0669,en,STABLE,1948.,EN-R3-Q0449,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0670,en,STABLE,1960.,EN-R3-Q0450,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0671,en,GUIDE_DATE_SCOPED,“Today” as used in the 2021 guide.,EN-R3-Q0451,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0672,en,GUIDE_DATE_SCOPED,Historical account in the 2021 guide.,EN-R3-Q0452,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0673,en,STABLE,1956.,EN-R3-Q0453,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0674,en,STABLE,1975.,EN-R3-Q0454,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0675,en,STABLE,Following the 1975 Vietnam War context described by the guide.,EN-R3-Q0455,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0676,en,STABLE,Nineteenth and twentieth centuries; source-era retrospective.,EN-R3-Q0456,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0677,en,STABLE,By the 1960s.,EN-R3-Q0457,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0678,en,STABLE,The 1960s context in the guide’s account.,EN-R3-Q0458,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0679,en,GUIDE_DATE_SCOPED,“Today” as used in the 2021 guide.,EN-R3-Q0459,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0682,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0460,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0683,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0461,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0684,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0462,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0685,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0463,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0686,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0464,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0687,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0465,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0688,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0466,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0689,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0467,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0690,en,STABLE,1920.,EN-R3-Q0468,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0691,en,STABLE,After the group’s founding; the guide gives no further date in this sentence.,EN-R3-Q0469,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0692,en,GUIDE_DATE_SCOPED,Artist and work description in the 2021 guide.,EN-R3-Q0470,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0693,en,STABLE,1950s.,EN-R3-Q0471,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0694,en,GUIDE_DATE_SCOPED,Artist description in the 2021 guide.,EN-R3-Q0472,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0695,en,GUIDE_DATE_SCOPED,Artist description in the 2021 guide.,EN-R3-Q0473,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0696,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0474,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0697,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0475,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0698,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0476,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0699,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0477,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0701,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0478,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0702,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0479,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0703,en,STABLE,1891.,EN-R3-Q0480,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0704,en,GUIDE_DATE_SCOPED,General statement in the 2021 guide.,EN-R3-Q0481,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0705,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0482,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0706,en,STABLE,1996 Olympic Summer Games.,EN-R3-Q0483,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0707,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0484,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0708,en,STABLE,1979–1988.,EN-R3-Q0485,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0709,en,STABLE,The paragraph is introduced with 1980; age at the time of the loss is 18.,EN-R3-Q0486,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0710,en,STABLE,1980.,EN-R3-Q0487,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0711,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0488,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0712,en,STABLE,After the 1980 Marathon of Hope began.,EN-R3-Q0489,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0713,en,GUIDE_DATE_SCOPED,"Yearly, as described in the 2021 guide.",EN-R3-Q0490,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0714,en,STABLE,1985.,EN-R3-Q0491,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0715,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0492,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0716,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0493,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0718,en,GUIDE_DATE_SCOPED,Since 1989; guide publication 2021.,EN-R3-Q0494,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0719,en,STABLE,"Since 1989, within the sentence’s space-exploration context.",EN-R3-Q0495,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0720,en,GUIDE_DATE_SCOPED,Individuals named in the 2021 guide.,EN-R3-Q0496,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0725,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0497,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0726,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0498,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0727,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0499,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0728,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0500,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0729,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0501,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0730,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0502,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0731,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0503,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0732,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0504,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0733,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0505,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0734,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0506,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0735,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0507,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0736,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0508,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0737,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0509,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0738,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0510,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0739,en,GUIDE_DATE_SCOPED,"Later than the invention, as framed in the 2021 guide.",EN-R3-Q0511,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0740,en,GUIDE_DATE_SCOPED,"After the patent sale, as framed in the 2021 guide.",EN-R3-Q0512,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0741,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0513,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0742,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0514,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0743,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0515,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0744,en,GUIDE_DATE_SCOPED,As worded in the 2021 guide.,EN-R3-Q0516,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0745,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0517,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0746,en,GUIDE_DATE_SCOPED,“Used today” refers to the guide’s 2021 publication context.,EN-R3-Q0518,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0747,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0519,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0748,en,GUIDE_DATE_SCOPED,As described in the 2021 guide.,EN-R3-Q0520,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0749,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0521,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0750,en,GUIDE_DATE_SCOPED,As framed in the 2021 guide.,EN-R3-Q0522,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0751,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0523,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-EN-0752,en,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",EN-R3-Q0524,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0667,fr,GUIDE_DATE_SCOPED,Plus de cinquante ans avant la publication du guide en 2021.,FR-R3-Q0429,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0668,fr,STABLE,Période d’évolution sociale décrite à la page 25.,FR-R3-Q0430,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0669,fr,STABLE,Période d’évolution sociale décrite à la page 25.,FR-R3-Q0431,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0670,fr,STABLE,Période historique antérieure au changement de 1948.,FR-R3-Q0432,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0671,fr,STABLE,1948.,FR-R3-Q0433,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0672,fr,STABLE,1960.,FR-R3-Q0434,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0673,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » selon le guide de 2021.,FR-R3-Q0435,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0674,fr,GUIDE_DATE_SCOPED,Récit historique du guide de 2021.,FR-R3-Q0436,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0675,fr,STABLE,1956.,FR-R3-Q0437,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0676,fr,STABLE,1975.,FR-R3-Q0438,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0677,fr,STABLE,À la suite du contexte de 1975 décrit par le guide.,FR-R3-Q0439,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0678,fr,STABLE,Dix-neuvième et vingtième siècles; rétrospective du guide.,FR-R3-Q0440,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0679,fr,STABLE,Dès les années 1960.,FR-R3-Q0441,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0680,fr,STABLE,Contexte des années 1960 dans le récit du guide.,FR-R3-Q0442,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0681,fr,GUIDE_DATE_SCOPED,« De nos jours » selon le guide de 2021.,FR-R3-Q0443,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0684,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0444,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0686,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0445,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0687,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0446,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0688,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0447,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0689,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0448,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0690,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0449,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0691,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0450,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0692,fr,STABLE,1920.,FR-R3-Q0451,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0693,fr,STABLE,Après la fondation du groupe; aucune autre date n’est donnée ici.,FR-R3-Q0452,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0694,fr,GUIDE_DATE_SCOPED,Description artistique du guide de 2021.,FR-R3-Q0453,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0695,fr,STABLE,Années 1950.,FR-R3-Q0454,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0696,fr,GUIDE_DATE_SCOPED,Description artistique du guide de 2021.,FR-R3-Q0455,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0697,fr,GUIDE_DATE_SCOPED,Description artistique du guide de 2021.,FR-R3-Q0456,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0699,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0457,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0700,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0458,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0701,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0459,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0703,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0460,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0705,fr,STABLE,1891.,FR-R3-Q0461,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0706,fr,GUIDE_DATE_SCOPED,Énoncé général du guide de 2021.,FR-R3-Q0462,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0707,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0463,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0708,fr,STABLE,Jeux olympiques d’été de 1996.,FR-R3-Q0464,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0709,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0465,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0710,fr,STABLE,1979–1988.,FR-R3-Q0466,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0711,fr,STABLE,Le paragraphe commence par 1980; l’âge indiqué est 18 ans.,FR-R3-Q0467,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0712,fr,STABLE,1980.,FR-R3-Q0468,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0713,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0469,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0714,fr,STABLE,Après le début de la course de 1980.,FR-R3-Q0470,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0715,fr,GUIDE_DATE_SCOPED,"Chaque année, selon le guide de 2021.",FR-R3-Q0471,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0718,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0472,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0720,fr,GUIDE_DATE_SCOPED,Depuis 1989; guide publié en 2021.,FR-R3-Q0473,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0721,fr,STABLE,Dans le contexte de l’exploration spatiale depuis 1989.,FR-R3-Q0474,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0722,fr,GUIDE_DATE_SCOPED,Personnes citées dans le guide de 2021.,FR-R3-Q0475,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0727,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0476,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0728,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0477,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0729,fr,STABLE,1972.,FR-R3-Q0478,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0730,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » selon le guide de 2021.,FR-R3-Q0479,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0731,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » selon le guide de 2021.,FR-R3-Q0480,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0732,fr,STABLE,Jeux olympiques d’hiver de 2002.,FR-R3-Q0481,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0733,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0482,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0734,fr,GUIDE_DATE_SCOPED,Comme décrit dans le guide de 2021.,FR-R3-Q0483,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0735,fr,STABLE,1909.,FR-R3-Q0484,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0736,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0485,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0737,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0486,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0738,fr,GUIDE_DATE_SCOPED,Description telle qu’elle figure dans le guide de 2021.,FR-R3-Q0487,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0739,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0488,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0740,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0489,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0741,fr,GUIDE_DATE_SCOPED,"Après l’invention, selon le guide de 2021.",FR-R3-Q0490,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0742,fr,GUIDE_DATE_SCOPED,"Après la vente du brevet, selon le guide de 2021.",FR-R3-Q0491,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0743,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0492,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0744,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0493,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0745,fr,GUIDE_DATE_SCOPED,Description telle qu’elle figure dans le guide de 2021.,FR-R3-Q0494,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0746,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0495,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0747,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0496,False,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0748,fr,GUIDE_DATE_SCOPED,« Aujourd’hui » renvoie au contexte de publication du guide en 2021.,FR-R3-Q0497,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0749,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0498,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0750,fr,GUIDE_DATE_SCOPED,Description telle qu’elle figure dans le guide de 2021.,FR-R3-Q0499,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0751,fr,GUIDE_DATE_SCOPED,Selon la formulation du guide de 2021.,FR-R3-Q0500,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0753,fr,GUIDE_DATE_SCOPED,"As presented in the accepted 2021 edition of the same-language guide; edition date is metadata, not part of the proposition. Do not silently update time-bound claims.",FR-R3-Q0501,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
+VF-WP4-FR-0754,fr,GUIDE_DATE_SCOPED,Le chiffre figure dans le guide de 2021.,FR-R3-Q0502,True,Preserve any 2021-guide time context in later releases; do not silently update source-era claims.
