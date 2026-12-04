@@ -1,0 +1,601 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-065",
+  "chapter_id": "CH-10",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 8,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0001",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "Le guide indique que l’économie canadienne comprend trois grands secteurs industriels : les services, le secteur manufacturier et l’exploitation des ressources naturelles.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "Page imprimée 42, L’économie canadienne, phrase introductive et titres des trois puces sur les secteurs industriels.",
+        "exact_evidence_excerpt": "L’économie canadienne comprend trois grands secteurs industriels :\n• Le secteur des services\n• Le secteur manufacturier\n• Le secteur de l’exploitation des ressources naturelles",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.584
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.le_guide_divise_leconomie_canadienne_en_trois_grands_secteurs_industriels_les_se",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "Le guide divise l’économie canadienne en trois grands secteurs industriels : les services, le secteur manufacturier et l’exploitation des ressources naturelles.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 171,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0002",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "**Le secteur des services** fournit des emplois dans le transport, l’éducation, les soins de santé, la construction, les opérations bancaires, les communications, la vente au détail, le tourisme et l’administration gouvernementale.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 6; Full same-page PDF text block(s): 4,6",
+        "exact_evidence_excerpt": "L’économie canadienne\nL’économie canadienne comprend \ntrois grands secteurs industriels :\n• Le secteur des services fournit des milliers \nd’emplois dans des domaines tels que \nle transport, l’éducation, les soins de \nsanté, la construction, les opérations \nbancaires, les communications, la vente \nau détail, le tourisme et l’administration \ngouvernementale. Plus de 75 pour 100 des \ntravailleurs canadiens occupent maintenant \nun emploi dans le secteur des services.",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.le_secteur_des_services_fournit_des_emplois_dans_le_transport_leducation_les_soi",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "**Le secteur des services** fournit des emplois dans le transport, l’éducation, les soins de santé, la construction, les opérations bancaires, les communications, la vente au détail, le tourisme et l’administration gouvernementale.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Long source-defined list retained intact; any question must test the complete list or an explicitly attributed subset.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 231,
+        "rationale": "Long source-defined list retained intact; any question must test the complete list or an explicitly attributed subset."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0003",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "Le guide affirme que plus de 75 pour 100 des travailleurs canadiens occupent un emploi dans ce secteur.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 6; Full same-page PDF text block(s): 4,6",
+        "exact_evidence_excerpt": "L’économie canadienne\nL’économie canadienne comprend \ntrois grands secteurs industriels :\n• Le secteur des services fournit des milliers \nd’emplois dans des domaines tels que \nle transport, l’éducation, les soins de \nsanté, la construction, les opérations \nbancaires, les communications, la vente \nau détail, le tourisme et l’administration \ngouvernementale. Plus de 75 pour 100 des \ntravailleurs canadiens occupent maintenant \nun emploi dans le secteur des services.",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.894
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.le_guide_affirme_que_plus_de_75_pour_100_des_travailleurs_canadiens_occupent_un_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "Le guide affirme que plus de 75 pour 100 des travailleurs canadiens occupent un emploi dans ce secteur.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 103,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0004",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "**Le secteur manufacturier** produit des biens vendus au Canada et partout dans le monde.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 7; Full same-page PDF text block(s): 7",
+        "exact_evidence_excerpt": "• Le secteur manufacturier produit des biens \nqui sont vendus au Canada et partout dans \nle monde; citons, entre autres, le papier, le",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.le_secteur_manufacturier_produit_des_biens_vendus_au_canada_et_partout_dans_le_m",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "**Le secteur manufacturier** produit des biens vendus au Canada et partout dans le monde.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 89,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0005",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "Le guide cite notamment le papier, le matériel de haute technologie, la technologie aérospatiale, les automobiles, l’équipement, les aliments et les vêtements.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 8; Full same-page PDF text block(s): 8",
+        "exact_evidence_excerpt": "matériel de haute technologie, la technologie \naérospatiale, les automobiles, l’équipement, \nles aliments et les vêtements. Les États-\nUnis sont notre plus important partenaire \ncommercial à l’échelle internationale.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.781
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.le_guide_cite_notamment_le_papier_le_materiel_de_haute_technologie_la_technologi",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "Le guide cite notamment le papier, le matériel de haute technologie, la technologie aérospatiale, les automobiles, l’équipement, les aliments et les vêtements.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 159,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0006",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "**Le secteur de l’exploitation des ressources naturelles** comprend la foresterie, la pêche, l’agriculture, l’exploitation minière et l’énergie.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "• Le secteur de l’exploitation des ressources \nnaturelles comprend la foresterie, la pêche, \nl’agriculture, l’exploitation minière et \nl’énergie. Ces industries ont joué un rôle \nimportant dans l’histoire et le développement \ndu Canada. Aujourd’hui, l’économie de \nplusieurs régions du pays repose encore sur \nl’exploitation des ressources naturelles, et \nces dernières représentent un pourcentage \nélevé des exportations du Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.le_secteur_de_lexploitation_des_ressources_naturelles_comprend_la_foresterie_la_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "**Le secteur de l’exploitation des ressources naturelles** comprend la foresterie, la pêche, l’agriculture, l’exploitation minière et l’énergie.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "List relationship is the content; preserve all named list members and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 144,
+        "rationale": "List relationship is the content; preserve all named list members and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0007",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "Selon le guide, ces industries ont joué un rôle important dans l’histoire et le développement du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "• Le secteur de l’exploitation des ressources \nnaturelles comprend la foresterie, la pêche, \nl’agriculture, l’exploitation minière et \nl’énergie. Ces industries ont joué un rôle \nimportant dans l’histoire et le développement \ndu Canada. Aujourd’hui, l’économie de \nplusieurs régions du pays repose encore sur \nl’exploitation des ressources naturelles, et \nces dernières représentent un pourcentage \nélevé des exportations du Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.selon_le_guide_ces_industries_ont_joue_un_role_important_dans_lhistoire_et_le_de",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "Selon le guide, ces industries ont joué un rôle important dans l’histoire et le développement du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 104,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-065-0008",
+      "candidate_id": null,
+      "unit_id": "LU-065",
+      "chapter_id": "CH-10",
+      "language": "fr",
+      "claim_text_source_language": "Il ajoute que l’économie de plusieurs régions repose encore sur l’exploitation des ressources naturelles et que celles-ci représentent une part élevée des exportations canadiennes.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 42,
+        "physical_pdf_page": 42,
+        "source_block": "PDF page 42, text block 9; Full same-page PDF text block(s): 9",
+        "exact_evidence_excerpt": "• Le secteur de l’exploitation des ressources \nnaturelles comprend la foresterie, la pêche, \nl’agriculture, l’exploitation minière et \nl’énergie. Ces industries ont joué un rôle \nimportant dans l’histoire et le développement \ndu Canada. Aujourd’hui, l’économie de \nplusieurs régions du pays repose encore sur \nl’exploitation des ressources naturelles, et \nces dernières représentent un pourcentage \nélevé des exportations du Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.739
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-065.il_ajoute_que_leconomie_de_plusieurs_regions_repose_encore_sur_lexploitation_des",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-065.md",
+        "summary_sha256": "098f553069cf353691687c845d6fcf1925d50775548a4997954dba827b6febb1",
+        "coverage_statement": "Il ajoute que l’économie de plusieurs régions repose encore sur l’exploitation des ressources naturelles et que celles-ci représentent une part élevée des exportations canadiennes.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 180,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "42",
+    "verified_source_content_printed_pages": "42"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

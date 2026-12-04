@@ -1,0 +1,67 @@
+{
+  "checkpoint_through": "CH-10",
+  "status": "PASS",
+  "cumulative_questions": {
+    "en": 725,
+    "fr": 678,
+    "total": 1403
+  },
+  "eligible_facts_represented": 1427,
+  "eligible_facts_total": 1641,
+  "coverage_percent": 86.96,
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 725,
+      "mcq": 511,
+      "true_false": 214,
+      "mcq_percent": 70.48,
+      "true_false_percent": 29.52,
+      "true_false_answers": {
+        "TRUE": 107,
+        "FALSE": 107
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 128,
+        "B": 127,
+        "C": 127,
+        "D": 129
+      },
+      "correct_option_percentages": {
+        "A": 25.05,
+        "B": 24.85,
+        "C": 24.85,
+        "D": 25.24
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 678,
+      "mcq": 478,
+      "true_false": 200,
+      "mcq_percent": 70.5,
+      "true_false_percent": 29.5,
+      "true_false_answers": {
+        "TRUE": 100,
+        "FALSE": 100
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 122,
+        "B": 120,
+        "C": 118,
+        "D": 118
+      },
+      "correct_option_percentages": {
+        "A": 25.52,
+        "B": 25.1,
+        "C": 24.69,
+        "D": 24.69
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "zip_integrity": "PASS",
+  "manifest_integrity": "PASS",
+  "final_archive_validation_note": "Top-level manifest hashes and byte counts recomputed for all files; resulting ZIP CRC test passed and archive SHA-256 sidecar generated."
+}

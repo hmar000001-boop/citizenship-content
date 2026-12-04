@@ -1,0 +1,72 @@
+{
+  "batch_id": "CH-10",
+  "scope": [
+    "LU-064",
+    "LU-065"
+  ],
+  "input_release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "input_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "base_checkpoint": "Canadian_Citizenship_KB_Release_3_Chapter_Checkpoint_CH-09-B_2026-12-03.zip",
+  "base_checkpoint_sha256": "74ed8aad0f4df1f4e5fe8e652b88b50d9ec664b633a1ed41127a3eb928c6241a",
+  "source_pdfs": [
+    {
+      "source_pdf_id": "SRC-EN-2021-01",
+      "filename": "discover-en.pdf",
+      "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+      "printed_pages": [
+        42,
+        43
+      ],
+      "physical_pdf_pages": [
+        42,
+        43
+      ]
+    },
+    {
+      "source_pdf_id": "SRC-FR-2021-01",
+      "filename": "decouvrir-fr.pdf",
+      "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+      "printed_pages": [
+        42,
+        43
+      ],
+      "physical_pdf_pages": [
+        42,
+        43
+      ]
+    }
+  ],
+  "page_rendering": {
+    "dpi": 250,
+    "physical_pdf_pages": [
+      42,
+      43
+    ],
+    "duplicate_scan_check": "Physical pages 42 and 43 are not treated as separate lesson spreads; both inspected as the two-page trade/economy section. No duplicate-page assumption applied without byte-identical evidence.",
+    "visual_review": "English and French pages inspected; trade claims, industry lists and caption text compared against verified fact excerpts."
+  },
+  "facts": {
+    "verified_records_en": 23,
+    "verified_records_fr": 26,
+    "eligible_en": 20,
+    "eligible_fr": 25,
+    "manual_only_en": 3,
+    "manual_only_fr": 1
+  },
+  "question_generation": {
+    "new_questions_en": 20,
+    "new_questions_fr": 25,
+    "formats_en": {
+      "MCQ": 14,
+      "TRUE_FALSE": 6
+    },
+    "formats_fr": {
+      "MCQ": 18,
+      "TRUE_FALSE": 7
+    },
+    "bilingual_pairs": 18,
+    "unpaired_en": 2,
+    "unpaired_fr": 7
+  }
+}

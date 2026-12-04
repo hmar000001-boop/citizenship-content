@@ -1,0 +1,2061 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-067",
+  "chapter_id": "CH-11",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 28,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0001",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide regroupe Terre-Neuve-et-Labrador, l’Île-du-Prince-Édouard, la Nouvelle-Écosse et le Nouveau-Brunswick dans les provinces de l’Atlantique.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, PDF text block 0; PDF text block 1; PDF text block 2; PDF text block 3; PDF text block 4; PDF text block 5; PDF text block 6; PDF text block 7; Full same-page PDF text block(s): 0,1,2,3,4,5,6,7",
+        "exact_evidence_excerpt": "Terre-Neuve-et-Labrador, à l’extrême est de l’Amérique du Nord, occupe son propre fuseau horaire. \nAu-delà de sa beauté naturelle, cette province possède un patrimoine distinct, étroitement lié à la mer. \nTerre-Neuve est la plus ancienne colonie de l’Empire britannique et elle a été un atout stratégique pour \nle Canada à ses débuts. Elle est depuis longtemps reconnue pour ses lieux de pêche, ses villages côtiers \nde pêcheurs et sa culture bien à elle. De nos jours, l’exploitation pétrolière et gazière en mer contribue \nlargement à son économie. Quant au Labrador, ses ressources hydroélectriques sont immenses.\nTerre-Neuve-et-Labrador\nL’Île-du-Prince-Édouard (Î.-P.-É.), la plus petite des provinces, est reconnue pour ses plages, sa terre rouge \net son agriculture, particulièrement sa production de pommes de terre. Berceau de la Confédération, \nl’Î.-P.-É. est reliée à la terre ferme par l’un des ponts continus à travées multiples les plus longs du monde, \nle pont de la Confédération. C’est à l’Î.-P.-É. que Lucy Maud Montgomery a situé son fameux roman Anne… \nla maison aux pignons verts, qui raconte les aventures d’une petite orpheline aux cheveux roux.\nÎle-du-Prince-Édouard\nParmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique\nGrâce à leurs côtes ainsi qu’à leurs richesses naturelles, qui permettent, entre autres, la pêche, \nl’agriculture, la foresterie et l’exploitation minière, les provinces de l’Atlantique jouent un rôle important \ndans l’histoire et le développement du Canada. L’océan Atlantique entraîne des hivers plutôt frais et des \nétés frais et humides.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.424
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_guide_regroupe_terre_neuve_et_labrador_lile_du_prince_edouard_la_nouvelle_eco",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Le guide regroupe Terre-Neuve-et-Labrador, l’Île-du-Prince-Édouard, la Nouvelle-Écosse et le Nouveau-Brunswick dans les provinces de l’Atlantique.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 146,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0002",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Il explique que leurs côtes et leurs ressources naturelles — notamment la pêche, l’agriculture, la foresterie et les mines — jouent un rôle important dans l’histoire et le développement du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 7; Full same-page PDF text block(s): 6,7",
+        "exact_evidence_excerpt": "Les provinces de l’Atlantique\nGrâce à leurs côtes ainsi qu’à leurs richesses naturelles, qui permettent, entre autres, la pêche, \nl’agriculture, la foresterie et l’exploitation minière, les provinces de l’Atlantique jouent un rôle important \ndans l’histoire et le développement du Canada. L’océan Atlantique entraîne des hivers plutôt frais et des \nétés frais et humides.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.756
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.il_explique_que_leurs_cotes_et_leurs_ressources_naturelles_notamment_la_peche_la",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Il explique que leurs côtes et leurs ressources naturelles — notamment la pêche, l’agriculture, la foresterie et les mines — jouent un rôle important dans l’histoire et le développement du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 196,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0003",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "L’océan Atlantique entraîne des hivers plutôt frais et des étés frais et humides.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 7; Full same-page PDF text block(s): 6,7",
+        "exact_evidence_excerpt": "Les provinces de l’Atlantique\nGrâce à leurs côtes ainsi qu’à leurs richesses naturelles, qui permettent, entre autres, la pêche, \nl’agriculture, la foresterie et l’exploitation minière, les provinces de l’Atlantique jouent un rôle important \ndans l’histoire et le développement du Canada. L’océan Atlantique entraîne des hivers plutôt frais et des \nétés frais et humides.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.locean_atlantique_entraine_des_hivers_plutot_frais_et_des_etes_frais_et_humides",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "L’océan Atlantique entraîne des hivers plutôt frais et des étés frais et humides.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 81,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0004",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "**Terre-Neuve-et-Labrador** se trouve à l’extrême est de l’Amérique du Nord et occupe son propre fuseau horaire.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Terre-Neuve-et-Labrador, à l’extrême est de l’Amérique du Nord, occupe son propre fuseau horaire. \nAu-delà de sa beauté naturelle, cette province possède un patrimoine distinct, étroitement lié à la mer. \nTerre-Neuve est la plus ancienne colonie de l’Empire britannique et elle a été un atout stratégique pour \nle Canada à ses débuts. Elle est depuis longtemps reconnue pour ses lieux de pêche, ses villages côtiers \nde pêcheurs et sa culture bien à elle. De nos jours, l’exploitation pétrolière et gazière en mer contribue \nlargement à son économie. Quant au Labrador, ses ressources hydroélectriques sont immenses.\nTerre-Neuve-et-Labrador",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.869
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.terre_neuve_et_labrador_se_trouve_a_lextreme_est_de_lamerique_du_nord_et_occupe_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "**Terre-Neuve-et-Labrador** se trouve à l’extrême est de l’Amérique du Nord et occupe son propre fuseau horaire.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 112,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0005",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le texte associe le patrimoine distinct de la province à la mer, aux lieux de pêche, aux villages côtiers de pêcheurs et à sa culture.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Terre-Neuve-et-Labrador, à l’extrême est de l’Amérique du Nord, occupe son propre fuseau horaire. \nAu-delà de sa beauté naturelle, cette province possède un patrimoine distinct, étroitement lié à la mer. \nTerre-Neuve est la plus ancienne colonie de l’Empire britannique et elle a été un atout stratégique pour \nle Canada à ses débuts. Elle est depuis longtemps reconnue pour ses lieux de pêche, ses villages côtiers \nde pêcheurs et sa culture bien à elle. De nos jours, l’exploitation pétrolière et gazière en mer contribue \nlargement à son économie. Quant au Labrador, ses ressources hydroélectriques sont immenses.\nTerre-Neuve-et-Labrador",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.863
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_texte_associe_le_patrimoine_distinct_de_la_province_a_la_mer_aux_lieux_de_pec",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Le texte associe le patrimoine distinct de la province à la mer, aux lieux de pêche, aux villages côtiers de pêcheurs et à sa culture.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 134,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0006",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Il précise que Terre-Neuve est la plus ancienne colonie de l’Empire britannique et qu’elle a été un atout stratégique pour le Canada à ses débuts.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Terre-Neuve-et-Labrador, à l’extrême est de l’Amérique du Nord, occupe son propre fuseau horaire. \nAu-delà de sa beauté naturelle, cette province possède un patrimoine distinct, étroitement lié à la mer. \nTerre-Neuve est la plus ancienne colonie de l’Empire britannique et elle a été un atout stratégique pour \nle Canada à ses débuts. Elle est depuis longtemps reconnue pour ses lieux de pêche, ses villages côtiers \nde pêcheurs et sa culture bien à elle. De nos jours, l’exploitation pétrolière et gazière en mer contribue \nlargement à son économie. Quant au Labrador, ses ressources hydroélectriques sont immenses.\nTerre-Neuve-et-Labrador",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.857
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.il_precise_que_terre_neuve_est_la_plus_ancienne_colonie_de_lempire_britannique_e",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Il précise que Terre-Neuve est la plus ancienne colonie de l’Empire britannique et qu’elle a été un atout stratégique pour le Canada à ses débuts.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 146,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0007",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "L’exploitation pétrolière et gazière en mer contribue largement à son économie",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Terre-Neuve-et-Labrador, à l’extrême est de l’Amérique du Nord, occupe son propre fuseau horaire. \nAu-delà de sa beauté naturelle, cette province possède un patrimoine distinct, étroitement lié à la mer. \nTerre-Neuve est la plus ancienne colonie de l’Empire britannique et elle a été un atout stratégique pour \nle Canada à ses débuts. Elle est depuis longtemps reconnue pour ses lieux de pêche, ses villages côtiers \nde pêcheurs et sa culture bien à elle. De nos jours, l’exploitation pétrolière et gazière en mer contribue \nlargement à son économie. Quant au Labrador, ses ressources hydroélectriques sont immenses.\nTerre-Neuve-et-Labrador",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.lexploitation_petroliere_et_gaziere_en_mer_contribue_largement_a_son_economie",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "L’exploitation pétrolière et gazière en mer contribue largement à son économie",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 78,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0008",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "le Labrador possède d’immenses ressources hydroélectriques.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Terre-Neuve-et-Labrador, à l’extrême est de l’Amérique du Nord, occupe son propre fuseau horaire. \nAu-delà de sa beauté naturelle, cette province possède un patrimoine distinct, étroitement lié à la mer. \nTerre-Neuve est la plus ancienne colonie de l’Empire britannique et elle a été un atout stratégique pour \nle Canada à ses débuts. Elle est depuis longtemps reconnue pour ses lieux de pêche, ses villages côtiers \nde pêcheurs et sa culture bien à elle. De nos jours, l’exploitation pétrolière et gazière en mer contribue \nlargement à son économie. Quant au Labrador, ses ressources hydroélectriques sont immenses.\nTerre-Neuve-et-Labrador",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_labrador_possede_dimmenses_ressources_hydroelectriques",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "le Labrador possède d’immenses ressources hydroélectriques.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 59,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0009",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "**L’Île-du-Prince-Édouard (IPE.)** est la plus petite province.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "L’Île-du-Prince-Édouard (Î.-P.-É.), la plus petite des provinces, est reconnue pour ses plages, sa terre rouge \net son agriculture, particulièrement sa production de pommes de terre. Berceau de la Confédération, \nl’Î.-P.-É. est reliée à la terre ferme par l’un des ponts continus à travées multiples les plus longs du monde, \nle pont de la Confédération. C’est à l’Î.-P.-É. que Lucy Maud Montgomery a situé son fameux roman Anne… \nla maison aux pignons verts, qui raconte les aventures d’une petite orpheline aux cheveux roux.\nÎle-du-Prince-Édouard",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.711
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.lile_du_prince_edouard_ipe_est_la_plus_petite_province",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "**L’Île-du-Prince-Édouard (IPE.)** est la plus petite province.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 63,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0010",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide la reconnaît pour ses plages, sa terre rouge et son agriculture, particulièrement les pommes de terre.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "L’Île-du-Prince-Édouard (Î.-P.-É.), la plus petite des provinces, est reconnue pour ses plages, sa terre rouge \net son agriculture, particulièrement sa production de pommes de terre. Berceau de la Confédération, \nl’Î.-P.-É. est reliée à la terre ferme par l’un des ponts continus à travées multiples les plus longs du monde, \nle pont de la Confédération. C’est à l’Î.-P.-É. que Lucy Maud Montgomery a situé son fameux roman Anne… \nla maison aux pignons verts, qui raconte les aventures d’une petite orpheline aux cheveux roux.\nÎle-du-Prince-Édouard",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.877
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_guide_la_reconnait_pour_ses_plages_sa_terre_rouge_et_son_agriculture_particul",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Le guide la reconnaît pour ses plages, sa terre rouge et son agriculture, particulièrement les pommes de terre.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 111,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0011",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Il la décrit comme le berceau de la Confédération et indique que le pont de la Confédération la relie à la terre ferme",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "L’Île-du-Prince-Édouard (Î.-P.-É.), la plus petite des provinces, est reconnue pour ses plages, sa terre rouge \net son agriculture, particulièrement sa production de pommes de terre. Berceau de la Confédération, \nl’Î.-P.-É. est reliée à la terre ferme par l’un des ponts continus à travées multiples les plus longs du monde, \nle pont de la Confédération. C’est à l’Î.-P.-É. que Lucy Maud Montgomery a situé son fameux roman Anne… \nla maison aux pignons verts, qui raconte les aventures d’une petite orpheline aux cheveux roux.\nÎle-du-Prince-Édouard",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.68
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.il_la_decrit_comme_le_berceau_de_la_confederation_et_indique_que_le_pont_de_la_c",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Il la décrit comme le berceau de la Confédération et indique que le pont de la Confédération la relie à la terre ferme",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 118,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0012",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Lucy Maud Montgomery a situé son roman *Anne… la maison aux pignons verts* dans l’île",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "L’Île-du-Prince-Édouard (Î.-P.-É.), la plus petite des provinces, est reconnue pour ses plages, sa terre rouge \net son agriculture, particulièrement sa production de pommes de terre. Berceau de la Confédération, \nl’Î.-P.-É. est reliée à la terre ferme par l’un des ponts continus à travées multiples les plus longs du monde, \nle pont de la Confédération. C’est à l’Î.-P.-É. que Lucy Maud Montgomery a situé son fameux roman Anne… \nla maison aux pignons verts, qui raconte les aventures d’une petite orpheline aux cheveux roux.\nÎle-du-Prince-Édouard",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.lucy_maud_montgomery_a_situe_son_roman_anne_la_maison_aux_pignons_verts_dans_lil",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Lucy Maud Montgomery a situé son roman *Anne… la maison aux pignons verts* dans l’île",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 85,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0013",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "il raconte les aventures d’une petite orpheline aux cheveux roux.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "L’Île-du-Prince-Édouard (Î.-P.-É.), la plus petite des provinces, est reconnue pour ses plages, sa terre rouge \net son agriculture, particulièrement sa production de pommes de terre. Berceau de la Confédération, \nl’Î.-P.-É. est reliée à la terre ferme par l’un des ponts continus à travées multiples les plus longs du monde, \nle pont de la Confédération. C’est à l’Î.-P.-É. que Lucy Maud Montgomery a situé son fameux roman Anne… \nla maison aux pignons verts, qui raconte les aventures d’une petite orpheline aux cheveux roux.\nÎle-du-Prince-Édouard",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.il_raconte_les_aventures_dune_petite_orpheline_aux_cheveux_roux",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "il raconte les aventures d’une petite orpheline aux cheveux roux.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 65,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0014",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "**La Nouvelle-Écosse** est la province de l’Atlantique la plus peuplée.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.654
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.la_nouvelle_ecosse_est_la_province_de_latlantique_la_plus_peuplee",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "**La Nouvelle-Écosse** est la province de l’Atlantique la plus peuplée.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 71,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0015",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide la présente comme une porte d’entrée historique du Canada et associe la baie de Fundy à des marées d’une hauteur inégalée dans le monde.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.57
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_guide_la_presente_comme_une_porte_dentree_historique_du_canada_et_associe_la_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Le guide la présente comme une porte d’entrée historique du Canada et associe la baie de Fundy à des marées d’une hauteur inégalée dans le monde.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 145,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0016",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "La construction navale, la pêche et la marine marchande sont liées à son identité.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.761
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.la_construction_navale_la_peche_et_la_marine_marchande_sont_liees_a_son_identite",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "La construction navale, la pêche et la marine marchande sont liées à son identité.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 82,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0017",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Halifax, sa capitale, est décrite comme le plus grand port de la côte Est du Canada, doté d’eaux profondes et libres de glace",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.848
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.halifax_sa_capitale_est_decrite_comme_le_plus_grand_port_de_la_cote_est_du_canad",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Halifax, sa capitale, est décrite comme le plus grand port de la côte Est du Canada, doté d’eaux profondes et libres de glace",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 125,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0018",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "elle joue un rôle dans le commerce et la défense de l’Atlantique et abrite la plus importante base navale du pays.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.764
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.elle_joue_un_role_dans_le_commerce_et_la_defense_de_latlantique_et_abrite_la_plu",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "elle joue un rôle dans le commerce et la défense de l’Atlantique et abrite la plus importante base navale du pays.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 114,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0019",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "L’exploitation du charbon, la foresterie et l’agriculture ont aussi façonné la province",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.769
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.lexploitation_du_charbon_la_foresterie_et_lagriculture_ont_aussi_faconne_la_prov",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "L’exploitation du charbon, la foresterie et l’agriculture ont aussi façonné la province",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 87,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0020",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "le texte mentionne aujourd’hui l’exploration pétrolière et gazière en mer.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.786
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_texte_mentionne_aujourdhui_lexploration_petroliere_et_gaziere_en_mer",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "le texte mentionne aujourd’hui l’exploration pétrolière et gazière en mer.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 74,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0021",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les traditions celtiques et gaéliques nourrissent sa culture.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.les_traditions_celtiques_et_gaeliques_nourrissent_sa_culture",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Les traditions celtiques et gaéliques nourrissent sa culture.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 61,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0022",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "La Nouvelle-Écosse accueille plus de 700 festivals par année, dont le spectaculaire carrousel militaire de Halifax.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 46,
+        "physical_pdf_page": 46,
+        "source_block": "PDF page 46, text block 4; Full same-page PDF text block(s): 4,5,6",
+        "exact_evidence_excerpt": "Parmi les provinces de l’Atlantique, c’est la Nouvelle-Écosse qui a la plus grande population. Elle est \nconnue pour son brillant passé à titre de porte d’entrée du Canada et pour sa baie de Fundy, où les \nmarées atteignent des hauteurs inégalées dans le monde. On l’identifie également à la construction \nnavale, à la pêche et à la marine marchande. Sa capitale, Halifax, plus grand port de la côte Est du \nCanada, aux eaux profondes et libres de glace, occupe une place de premier plan dans la défense et le \ncommerce du côté de l’Atlantique; elle abrite la plus importante base navale du Canada. L’exploitation du \ncharbon, la foresterie et l’agriculture ont façonné la Nouvelle-Écosse, qui aujourd’hui profite également \nde l’exploration pétrolière et gazière en mer. Ses traditions celtiques et gaéliques nourrissent une culture \nflorissante; chaque année, la Nouvelle-Écosse est l’hôte de plus de 700 festivals, dont le spectaculaire \ncarrousel militaire de Halifax.\nNouvelle-Écosse\nLes provinces de l’Atlantique",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.914
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.la_nouvelle_ecosse_accueille_plus_de_700_festivals_par_annee_dont_le_spectaculai",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "La Nouvelle-Écosse accueille plus de 700 festivals par année, dont le spectaculaire carrousel militaire de Halifax.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 115,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0023",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "**Le Nouveau-Brunswick** est traversé par les Appalaches et a été fondé par les loyalistes de l’Empire-Uni.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Fondée par les loyalistes de l’Empire-Uni, la province du Nouveau-Brunswick est traversée par les \nAppalaches et on y trouve le deuxième réseau hydrographique en importance du littoral atlantique de \nl’Amérique du Nord, soit le réseau de la rivière Saint-Jean. Les principales industries de la province sont \nla foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme. Saint John \nest la première ville en importance et est le principal centre portuaire et manufacturier. Moncton est le \nnoyau francophone et acadien, et Fredericton est la capitale historique. Le Nouveau-Brunswick est la \nseule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français. Les \nfestivals de rue et la musique traditionnelle font revivre l’histoire et le patrimoine culturel des fondateurs \nde la province, soit les loyalistes et les francophones.\nNouveau-Brunswick",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.792
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_nouveau_brunswick_est_traverse_par_les_appalaches_et_a_ete_fonde_par_les_loya",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "**Le Nouveau-Brunswick** est traversé par les Appalaches et a été fondé par les loyalistes de l’Empire-Uni.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 107,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0024",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide y situe le deuxième réseau hydrographique en importance du littoral atlantique de l’Amérique du Nord : celui de la rivière Saint-Jean.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Fondée par les loyalistes de l’Empire-Uni, la province du Nouveau-Brunswick est traversée par les \nAppalaches et on y trouve le deuxième réseau hydrographique en importance du littoral atlantique de \nl’Amérique du Nord, soit le réseau de la rivière Saint-Jean. Les principales industries de la province sont \nla foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme. Saint John \nest la première ville en importance et est le principal centre portuaire et manufacturier. Moncton est le \nnoyau francophone et acadien, et Fredericton est la capitale historique. Le Nouveau-Brunswick est la \nseule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français. Les \nfestivals de rue et la musique traditionnelle font revivre l’histoire et le patrimoine culturel des fondateurs \nde la province, soit les loyalistes et les francophones.\nNouveau-Brunswick",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.879
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_guide_y_situe_le_deuxieme_reseau_hydrographique_en_importance_du_littoral_atl",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Le guide y situe le deuxième réseau hydrographique en importance du littoral atlantique de l’Amérique du Nord : celui de la rivière Saint-Jean.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 143,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0025",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les principales industries sont la foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Fondée par les loyalistes de l’Empire-Uni, la province du Nouveau-Brunswick est traversée par les \nAppalaches et on y trouve le deuxième réseau hydrographique en importance du littoral atlantique de \nl’Amérique du Nord, soit le réseau de la rivière Saint-Jean. Les principales industries de la province sont \nla foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme. Saint John \nest la première ville en importance et est le principal centre portuaire et manufacturier. Moncton est le \nnoyau francophone et acadien, et Fredericton est la capitale historique. Le Nouveau-Brunswick est la \nseule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français. Les \nfestivals de rue et la musique traditionnelle font revivre l’histoire et le patrimoine culturel des fondateurs \nde la province, soit les loyalistes et les francophones.\nNouveau-Brunswick",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.les_principales_industries_sont_la_foresterie_lagriculture_la_peche_les_mines_la",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Les principales industries sont la foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 129,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0026",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Saint John est la ville la plus importante et le principal centre portuaire et manufacturier",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Fondée par les loyalistes de l’Empire-Uni, la province du Nouveau-Brunswick est traversée par les \nAppalaches et on y trouve le deuxième réseau hydrographique en importance du littoral atlantique de \nl’Amérique du Nord, soit le réseau de la rivière Saint-Jean. Les principales industries de la province sont \nla foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme. Saint John \nest la première ville en importance et est le principal centre portuaire et manufacturier. Moncton est le \nnoyau francophone et acadien, et Fredericton est la capitale historique. Le Nouveau-Brunswick est la \nseule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français. Les \nfestivals de rue et la musique traditionnelle font revivre l’histoire et le patrimoine culturel des fondateurs \nde la province, soit les loyalistes et les francophones.\nNouveau-Brunswick",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.888
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.saint_john_est_la_ville_la_plus_importante_et_le_principal_centre_portuaire_et_m",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Saint John est la ville la plus importante et le principal centre portuaire et manufacturier",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 92,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0027",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le Nouveau-Brunswick est présenté comme la seule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Fondée par les loyalistes de l’Empire-Uni, la province du Nouveau-Brunswick est traversée par les \nAppalaches et on y trouve le deuxième réseau hydrographique en importance du littoral atlantique de \nl’Amérique du Nord, soit le réseau de la rivière Saint-Jean. Les principales industries de la province sont \nla foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme. Saint John \nest la première ville en importance et est le principal centre portuaire et manufacturier. Moncton est le \nnoyau francophone et acadien, et Fredericton est la capitale historique. Le Nouveau-Brunswick est la \nseule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français. Les \nfestivals de rue et la musique traditionnelle font revivre l’histoire et le patrimoine culturel des fondateurs \nde la province, soit les loyalistes et les francophones.\nNouveau-Brunswick",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.935
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.le_nouveau_brunswick_est_presente_comme_la_seule_province_officiellement_bilingu",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Le Nouveau-Brunswick est présenté comme la seule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 149,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-067-0028",
+      "candidate_id": null,
+      "unit_id": "LU-067",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les festivals de rue et la musique traditionnelle font revivre le patrimoine des loyalistes et des francophones.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Fondée par les loyalistes de l’Empire-Uni, la province du Nouveau-Brunswick est traversée par les \nAppalaches et on y trouve le deuxième réseau hydrographique en importance du littoral atlantique de \nl’Amérique du Nord, soit le réseau de la rivière Saint-Jean. Les principales industries de la province sont \nla foresterie, l’agriculture, la pêche, les mines, la transformation des aliments et le tourisme. Saint John \nest la première ville en importance et est le principal centre portuaire et manufacturier. Moncton est le \nnoyau francophone et acadien, et Fredericton est la capitale historique. Le Nouveau-Brunswick est la \nseule province officiellement bilingue, et environ le tiers de sa population vit et travaille en français. Les \nfestivals de rue et la musique traditionnelle font revivre l’histoire et le patrimoine culturel des fondateurs \nde la province, soit les loyalistes et les francophones.\nNouveau-Brunswick",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-067.les_festivals_de_rue_et_la_musique_traditionnelle_font_revivre_le_patrimoine_des",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-067.md",
+        "summary_sha256": "f9055f8917220a9c10750eb2cc5857c1e963c430bf20bbeccd48e25ea70b2340",
+        "coverage_statement": "Les festivals de rue et la musique traditionnelle font revivre le patrimoine des loyalistes et des francophones.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 112,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "46–47",
+    "verified_source_content_printed_pages": "46–47"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

@@ -1,0 +1,87 @@
+{
+  "batch_id": "CH-11-A",
+  "scope": [
+    "LU-066",
+    "LU-067",
+    "LU-068"
+  ],
+  "source_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdf_hashes": {
+    "en": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "fr": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "source_pdf_ids": {
+    "en": "SRC-EN-2021-01",
+    "fr": "SRC-FR-2021-01"
+  },
+  "verified_records": {
+    "en": 62,
+    "fr": 73,
+    "total": 135
+  },
+  "eligible_facts": {
+    "en": 57,
+    "fr": 70,
+    "total": 127
+  },
+  "manual_review_only": {
+    "en": 5,
+    "fr": 3,
+    "total": 8
+  },
+  "preexisting_pilots_retained": {
+    "en": 13,
+    "fr": 14,
+    "total": 27
+  },
+  "new_questions": {
+    "en": 44,
+    "fr": 56,
+    "total": 100
+  },
+  "formats": {
+    "en": {
+      "MCQ": 31,
+      "TRUE_FALSE": 13
+    },
+    "fr": {
+      "MCQ": 39,
+      "TRUE_FALSE": 17
+    }
+  },
+  "bilingual_direct_pairs": 31,
+  "bilingual_partial_fact_relations": 15,
+  "pilot_reconciliation": {
+    "question_id": "FR-R3-Q0017",
+    "from_fact_id": "VF-R2-FR-LU-066-0004",
+    "to_fact_id": "VF-R2.1-FR-LU-066-SPLIT-002",
+    "learner_content_unchanged": true,
+    "reason": "Pilot stem asks the Ottawa 1857 selection year, while the old source_fact_id was the adjacent Ottawa fourth-place city-ranking fact."
+  },
+  "pdf_visual_inspection": {
+    "dpi": 250,
+    "printed_pages": [
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "duplicate_physical_page_pairs": [
+      [
+        44,
+        45
+      ],
+      [
+        46,
+        47
+      ]
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "scope": "Pages 44–48 source text, lists, map/table and relevant region text visually inspected; original per-fact physical page indices preserved."
+  }
+}

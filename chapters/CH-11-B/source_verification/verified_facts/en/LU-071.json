@@ -1,0 +1,1550 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-071",
+  "chapter_id": "CH-11",
+  "language": "en",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 21,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0001",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The guide groups Yukon, the Northwest Territories and Nunavut as the Northern Territories.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.866
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_guide_groups_yukon_the_northwest_territories_and_nunavut_as_the_northern_ter",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The guide groups Yukon, the Northwest Territories and Nunavut as the Northern Territories.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 90,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0002",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "It says that together they contain one-third of Canada’s land mass but have a population of only 100,000.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.853
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.it_says_that_together_they_contain_one_third_of_canadas_land_mass_but_have_a_pop",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "It says that together they contain one-third of Canada’s land mass but have a population of only 100,000.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 105,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0003",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "It lists gold, lead, copper, diamond and zinc mining and says oil and gas deposits are being developed.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.845
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.it_lists_gold_lead_copper_diamond_and_zinc_mining_and_says_oil_and_gas_deposits_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "It lists gold, lead, copper, diamond and zinc mining and says oil and gas deposits are being developed.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 103,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0004",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The North is called the “Land of the Midnight Sun”: at the height of summer, daylight can last up to 24 hours",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.927
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_north_is_called_the_land_of_the_midnight_sun_at_the_height_of_summer_dayligh",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The North is called the “Land of the Midnight Sun”: at the height of summer, daylight can last up to 24 hours",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 109,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0005",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "in winter, the sun disappears and darkness sets in for three months.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.in_winter_the_sun_disappears_and_darkness_sets_in_for_three_months",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "in winter, the sun disappears and darkness sets in for three months.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 68,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0006",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The guide describes long, cold winters and short, cool summers.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.864
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_guide_describes_long_cold_winters_and_short_cool_summers",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The guide describes long, cold winters and short, cool summers.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 63,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0007",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "Much of the region is tundra, a rocky Arctic plain without trees because of the cold, with permanently frozen soil.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.867
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.much_of_the_region_is_tundra_a_rocky_arctic_plain_without_trees_because_of_the_c",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "Much of the region is tundra, a rocky Arctic plain without trees because of the cold, with permanently frozen soil.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 115,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0008",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "It notes that some residents continue to earn a living through hunting, fishing and trapping, and that Inuit art is sold throughout Canada and around the world.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 3; Full same-page PDF text block(s): 1,2,3,5",
+        "exact_evidence_excerpt": "Northwest Territories\nThe Northern Territories\nThe Northwest Territories, Nunavut and Yukon contain one-third of Canada’s land mass but have a \npopulation of only 100,000. There are gold, lead, copper, diamond and zinc mines. Oil and gas deposits \nare being developed. The North is often referred to as the “Land of the Midnight Sun” because at the \nheight of summer, daylight can last up to 24 hours. In winter, the sun disappears and darkness sets in for \nthree months. The Northern territories have long cold winters and short cool summers. Much of the North \nis made up of tundra, the vast rocky Arctic plain. Because of the cold Arctic climate, there are no trees \non the tundra and the soil is permanently frozen. Some continue to earn a living by hunting, fishing and \ntrapping. Inuit art is sold throughout Canada and around the world.\nYukon",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.826
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.it_notes_that_some_residents_continue_to_earn_a_living_through_hunting_fishing_a",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "It notes that some residents continue to earn a living through hunting, fishing and trapping, and that Inuit art is sold throughout Canada and around the world.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 160,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0009",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "**Yukon** is associated with the Gold Rush of the 1890s, when thousands of miners arrived",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Thousands of miners came to the Yukon during the Gold Rush of the 1890s, as celebrated in the poetry of \nRobert W. Service. Mining remains a significant part of the economy. The White Pass and Yukon Railway \nopened from Skagway in neighbouring Alaska to the territorial capital, Whitehorse, in 1900 and provides \na spectacular tourist excursion across precipitous passes and bridges. Yukon holds the record for the \ncoldest temperature ever recorded in Canada (-63°C).\nYukon",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.766
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.yukon_is_associated_with_the_gold_rush_of_the_1890s_when_thousands_of_miners_arr",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "**Yukon** is associated with the Gold Rush of the 1890s, when thousands of miners arrived",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 89,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0010",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The White Pass and Yukon Railway opened in 1900 from Skagway in neighbouring Alaska to Whitehorse, the territorial capital, and is described as a tourist excursion over steep passes and bridges.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Thousands of miners came to the Yukon during the Gold Rush of the 1890s, as celebrated in the poetry of \nRobert W. Service. Mining remains a significant part of the economy. The White Pass and Yukon Railway \nopened from Skagway in neighbouring Alaska to the territorial capital, Whitehorse, in 1900 and provides \na spectacular tourist excursion across precipitous passes and bridges. Yukon holds the record for the \ncoldest temperature ever recorded in Canada (-63°C).\nYukon",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.907
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_white_pass_and_yukon_railway_opened_in_1900_from_skagway_in_neighbouring_ala",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The White Pass and Yukon Railway opened in 1900 from Skagway in neighbouring Alaska to Whitehorse, the territorial capital, and is described as a tourist excursion over steep passes and bridges.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 194,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0011",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The guide says Yukon holds the record for Canada’s coldest recorded temperature, −63°C.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Thousands of miners came to the Yukon during the Gold Rush of the 1890s, as celebrated in the poetry of \nRobert W. Service. Mining remains a significant part of the economy. The White Pass and Yukon Railway \nopened from Skagway in neighbouring Alaska to the territorial capital, Whitehorse, in 1900 and provides \na spectacular tourist excursion across precipitous passes and bridges. Yukon holds the record for the \ncoldest temperature ever recorded in Canada (-63°C).\nYukon",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_guide_says_yukon_holds_the_record_for_canadas_coldest_recorded_temperature_6",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The guide says Yukon holds the record for Canada’s coldest recorded temperature, −63°C.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 87,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0012",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "**Northwest Territories** was formed in 1870 from Rupert’s Land and the North-Western Territory.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "The Northwest Territories (N.W.T.) were originally made up in 1870 from Rupert’s Land and the North-\nWestern Territory. The capital, Yellowknife (population 20,000), is called the “diamond capital of North \nAmerica.” More than half the population is Aboriginal (Dene, Inuit and Métis). The Mackenzie River, at \n4,200 kilometres, is the second-longest river system in North America after the Mississippi and drains an \narea of 1.8 million square kilometres.\nNorthwest Territories",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.909
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.northwest_territories_was_formed_in_1870_from_ruperts_land_and_the_north_western",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "**Northwest Territories** was formed in 1870 from Rupert’s Land and the North-Western Territory.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 96,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0013",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "the guide gives its population as 20,000 and calls it the “diamond capital of North America.” More than half the population is described as Aboriginal (Dene, Inuit and Métis).",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "The Northwest Territories (N.W.T.) were originally made up in 1870 from Rupert’s Land and the North-\nWestern Territory. The capital, Yellowknife (population 20,000), is called the “diamond capital of North \nAmerica.” More than half the population is Aboriginal (Dene, Inuit and Métis). The Mackenzie River, at \n4,200 kilometres, is the second-longest river system in North America after the Mississippi and drains an \narea of 1.8 million square kilometres.\nNorthwest Territories",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.818
+      },
+      "temporal_scope": "As stated in the 2021 guide; not refreshed to current conditions.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_guide_gives_its_population_as_20_000_and_calls_it_the_diamond_capital_of_nor",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "the guide gives its population as 20,000 and calls it the “diamond capital of North America.” More than half the population is described as Aboriginal (Dene, Inuit and Métis).",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 175,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0014",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The Mackenzie River is given as 4,200 kilometres long and the second-longest river system in North America after the Mississippi",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "The Northwest Territories (N.W.T.) were originally made up in 1870 from Rupert’s Land and the North-\nWestern Territory. The capital, Yellowknife (population 20,000), is called the “diamond capital of North \nAmerica.” More than half the population is Aboriginal (Dene, Inuit and Métis). The Mackenzie River, at \n4,200 kilometres, is the second-longest river system in North America after the Mississippi and drains an \narea of 1.8 million square kilometres.\nNorthwest Territories",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.857
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_mackenzie_river_is_given_as_4_200_kilometres_long_and_the_second_longest_riv",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The Mackenzie River is given as 4,200 kilometres long and the second-longest river system in North America after the Mississippi",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 128,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0015",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "its drainage area is 1.8 million square kilometres.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "The Northwest Territories (N.W.T.) were originally made up in 1870 from Rupert’s Land and the North-\nWestern Territory. The capital, Yellowknife (population 20,000), is called the “diamond capital of North \nAmerica.” More than half the population is Aboriginal (Dene, Inuit and Métis). The Mackenzie River, at \n4,200 kilometres, is the second-longest river system in North America after the Mississippi and drains an \narea of 1.8 million square kilometres.\nNorthwest Territories",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.851
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.its_drainage_area_is_1_8_million_square_kilometres",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "its drainage area is 1.8 million square kilometres.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 51,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0020",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "It says the mountain is named for geologist Sir William Logan, born in Montreal in 1798 to Scottish immigrant parents",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 7; Full same-page PDF text block(s): 5,7",
+        "exact_evidence_excerpt": "Yukon\nMount Logan, located in \nthe Yukon, is the highest \nmountain in Canada. It  \nis named in honour of  \nSir William Logan, a \nworld-famous geologist, \nborn in Montreal in 1798 \nto Scottish immigrant \nparents. Logan founded \nand directed the \nGeological Survey of \nCanada from 1842 to \n1869 and is considered \none of Canada’s greatest \nscientists",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.it_says_the_mountain_is_named_for_geologist_sir_william_logan_born_in_montreal_i",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "It says the mountain is named for geologist Sir William Logan, born in Montreal in 1798 to Scottish immigrant parents",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 117,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0021",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "he founded and directed the Geological Survey of Canada from 1842 to 1869 and is considered one of Canada’s greatest scientists.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 50,
+        "physical_pdf_page": 50,
+        "source_block": "PDF page 50, text block 7; Full same-page PDF text block(s): 5,7",
+        "exact_evidence_excerpt": "Yukon\nMount Logan, located in \nthe Yukon, is the highest \nmountain in Canada. It  \nis named in honour of  \nSir William Logan, a \nworld-famous geologist, \nborn in Montreal in 1798 \nto Scottish immigrant \nparents. Logan founded \nand directed the \nGeological Survey of \nCanada from 1842 to \n1869 and is considered \none of Canada’s greatest \nscientists",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.he_founded_and_directed_the_geological_survey_of_canada_from_1842_to_1869_and_is",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "he founded and directed the Geological Survey of Canada from 1842 to 1869 and is considered one of Canada’s greatest scientists.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 128,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0016",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "**Nunavut**—meaning “our land” in Inuktitut—was established in 1999 from the eastern part of the Northwest Territories, including the former District of Keewatin.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 51,
+        "physical_pdf_page": 51,
+        "source_block": "PDF page 51, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Nunavut, meaning “our land” in Inuktitut, was established in 1999 from the eastern part of the Northwest \nTerritories, including all of the former District of Keewatin. The capital is Iqaluit, formerly Frobisher Bay, \nnamed after the English explorer Martin Frobisher, who penetrated the uncharted Arctic for Queen \nElizabeth I in 1576. The 19-member Legislative Assembly chooses a premier and ministers by consensus. \nThe population is about 85% Inuit, and Inuktitut is an official language and the first language in schools.\nNunavut",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.nunavut_meaning_our_land_in_inuktitutwas_established_in_1999_from_the_eastern_pa",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "**Nunavut**—meaning “our land” in Inuktitut—was established in 1999 from the eastern part of the Northwest Territories, including the former District of Keewatin.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 162,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0017",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "Its capital is Iqaluit, formerly Frobisher Bay, named after the English explorer Martin Frobisher, who entered the then-uncharted Arctic in 1576 for Queen Elizabeth I.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 51,
+        "physical_pdf_page": 51,
+        "source_block": "PDF page 51, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Nunavut, meaning “our land” in Inuktitut, was established in 1999 from the eastern part of the Northwest \nTerritories, including all of the former District of Keewatin. The capital is Iqaluit, formerly Frobisher Bay, \nnamed after the English explorer Martin Frobisher, who penetrated the uncharted Arctic for Queen \nElizabeth I in 1576. The 19-member Legislative Assembly chooses a premier and ministers by consensus. \nThe population is about 85% Inuit, and Inuktitut is an official language and the first language in schools.\nNunavut",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.944
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.its_capital_is_iqaluit_formerly_frobisher_bay_named_after_the_english_explorer_m",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "Its capital is Iqaluit, formerly Frobisher Bay, named after the English explorer Martin Frobisher, who entered the then-uncharted Arctic in 1576 for Queen Elizabeth I.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 167,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0018",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "The guide says the 19-member Legislative Assembly chooses a premier and ministers by consensus.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 51,
+        "physical_pdf_page": 51,
+        "source_block": "PDF page 51, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Nunavut, meaning “our land” in Inuktitut, was established in 1999 from the eastern part of the Northwest \nTerritories, including all of the former District of Keewatin. The capital is Iqaluit, formerly Frobisher Bay, \nnamed after the English explorer Martin Frobisher, who penetrated the uncharted Arctic for Queen \nElizabeth I in 1576. The 19-member Legislative Assembly chooses a premier and ministers by consensus. \nThe population is about 85% Inuit, and Inuktitut is an official language and the first language in schools.\nNunavut",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.the_guide_says_the_19_member_legislative_assembly_chooses_a_premier_and_minister",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "The guide says the 19-member Legislative Assembly chooses a premier and ministers by consensus.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 95,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-EN-LU-071-0019",
+      "candidate_id": null,
+      "unit_id": "LU-071",
+      "chapter_id": "CH-11",
+      "language": "en",
+      "claim_text_source_language": "It describes the population as about 85% Inuit and says Inuktitut is an official language and the first language in schools.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-EN-2021-01",
+        "filename": "discover-en.pdf",
+        "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+        "printed_page": 51,
+        "physical_pdf_page": 51,
+        "source_block": "PDF page 51, text block 0; Full same-page PDF text block(s): 0,1",
+        "exact_evidence_excerpt": "Nunavut, meaning “our land” in Inuktitut, was established in 1999 from the eastern part of the Northwest \nTerritories, including all of the former District of Keewatin. The capital is Iqaluit, formerly Frobisher Bay, \nnamed after the English explorer Martin Frobisher, who penetrated the uncharted Arctic for Queen \nElizabeth I in 1576. The 19-member Legislative Assembly chooses a premier and ministers by consensus. \nThe population is about 85% Inuit, and Inuktitut is an official language and the first language in schools.\nNunavut",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.89
+      },
+      "temporal_scope": "As stated in the 2021 guide; not refreshed to current conditions.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-071.it_describes_the_population_as_about_85_inuit_and_says_inuktitut_is_an_official_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/en/LU-071.md",
+        "summary_sha256": "e63663608794370367b3c1ae3d61db9483b4ec282aee5eec7c364a7d2b4b4827",
+        "coverage_statement": "It describes the population as about 85% Inuit and says Inuktitut is an official language and the first language in schools.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 124,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "50–51",
+    "verified_source_content_printed_pages": "50–51"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

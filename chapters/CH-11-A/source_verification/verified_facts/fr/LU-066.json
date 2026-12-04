@@ -1,0 +1,1552 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-066",
+  "chapter_id": "CH-11",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 21,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0001",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide divise le Canada en cinq grandes régions géographiques : les provinces de l’Atlantique, le centre du Canada, les provinces des Prairies, la côte Ouest et les territoires du Nord.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "PDF page 44, PDF text block 10; PDF text block 11; PDF text block 12; PDF text block 13; PDF text block 14; Full same-page PDF text block(s): 10,11,12,13,14",
+        "exact_evidence_excerpt": "• les provinces de l’Atlantique;\n• le centre du Canada;\n• les provinces des Prairies;\n• la côte Ouest;\n• les territoires du Nord.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.446
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.le_guide_divise_le_canada_en_cinq_grandes_regions_geographiques_les_provinces_de",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Le guide divise le Canada en cinq grandes régions géographiques : les provinces de l’Atlantique, le centre du Canada, les provinces des Prairies, la côte Ouest et les territoires du Nord.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 187,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0002",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le pays compte dix provinces et trois territoires, chacun ayant sa capitale.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "PDF page 44, text block 19; Full same-page PDF text block(s): 19",
+        "exact_evidence_excerpt": "Le Canada compte dix provinces et trois \nterritoires, chacun ayant sa capitale. Vous \ndevriez connaître la capitale de votre province \nou territoire ainsi que la capitale du Canada.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.903
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.le_pays_compte_dix_provinces_et_trois_territoires_chacun_ayant_sa_capitale",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Le pays compte dix provinces et trois territoires, chacun ayant sa capitale.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 76,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0004",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Il décrit Ottawa comme la quatrième ville en importance au Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "PDF page 44, text block 16; Full same-page PDF text block(s): 16",
+        "exact_evidence_excerpt": "Située sur la rivière des Outaouais, la ville \nd’Ottawa a été choisie comme capitale du \nCanada en 1857 par la reine Victoria, l’arrière-\narrière-grand-mère de la reine Elizabeth II. Ottawa \nest aujourd’hui la quatrième ville en importance",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.836
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.il_decrit_ottawa_comme_la_quatrieme_ville_en_importance_au_canada",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Il décrit Ottawa comme la quatrième ville en importance au Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 66,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0005",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "La région de la capitale nationale, qui couvre 4 700 kilomètres carrés autour d’Ottawa, a pour rôle de préserver et de rehausser le patrimoine bâti et l’environnement naturel du secteur.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "PDF page 44, text block 17; Full same-page PDF text block(s): 15,17",
+        "exact_evidence_excerpt": "La capitale nationale\nau Canada. La région de la capitale nationale, \nqui s’étend sur 4 700 kilomètres carrés autour \nd’Ottawa, préserve et rehausse le patrimoine bâti \net l’environnement naturel du secteur.",
+        "evidence_method": "TEXT_LAYER_LINE_BREAK_NORMALIZED_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "LINE_BREAK_OR_BLOCK_FRAGMENT_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.826
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.la_region_de_la_capitale_nationale_qui_couvre_4_700_kilometres_carres_autour_dot",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "La région de la capitale nationale, qui couvre 4 700 kilomètres carrés autour d’Ottawa, a pour rôle de préserver et de rehausser le patrimoine bâti et l’environnement naturel du secteur.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 186,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_LINE_BREAK_OR_BLOCK_FRAGMENT_REPLAY",
+        "method": "INDEPENDENT_LINE_FRAGMENT_REPLAY",
+        "evidence_replay": "LINE_FRAGMENT_MATCH",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0006",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide donne à la population canadienne un total d’environ 34 millions d’habitants",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "PDF page 44, text block 21; Full same-page PDF text block(s): 21",
+        "exact_evidence_excerpt": "Le Canada compte environ 34 millions \nd’habitants. Bien que la majorité réside dans les \ngrandes villes, les Canadiens vivent également \ndans des villages, en région rurale et partout \nailleurs.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.622
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.le_guide_donne_a_la_population_canadienne_un_total_denviron_34_millions_dhabitan",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Le guide donne à la population canadienne un total d’environ 34 millions d’habitants",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 84,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0007",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "la majorité vit dans les grandes villes, mais les Canadiens habitent aussi des villages et des régions rurales.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "PDF page 44, text block 21; Full same-page PDF text block(s): 21",
+        "exact_evidence_excerpt": "Le Canada compte environ 34 millions \nd’habitants. Bien que la majorité réside dans les \ngrandes villes, les Canadiens vivent également \ndans des villages, en région rurale et partout \nailleurs.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.572
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.la_majorite_vit_dans_les_grandes_villes_mais_les_canadiens_habitent_aussi_des_vi",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "la majorité vit dans les grandes villes, mais les Canadiens habitent aussi des villages et des régions rurales.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 111,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2.1-FR-LU-066-SPLIT-001",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Ottawa est située sur la rivière des Outaouais.",
+      "original_candidate_claim_text": "Le guide situe Ottawa sur la rivière des Outaouais et affirme que la reine Victoria, arrière-arrière-grand-mère de la reine Elizabeth II, l’a choisie comme capitale du Canada en 1857.",
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "Page imprimée 44, La capitale nationale, phrase sur l’emplacement et le choix d’Ottawa.",
+        "exact_evidence_excerpt": "Située sur la rivière des Outaouais, la ville d’Ottawa a été choisie comme capitale du Canada en 1857 par la reine Victoria, l’arrière-arrière-grand-mère de la reine Elizabeth II.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "Atomic split created during Release 2.1 remediation. This child proposition is supported by the same-language 2021 PDF evidence at the recorded page; it is not an externally fact-checked assertion.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.889
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.le_guide_situe_ottawa_sur_la_riviere_des_outaouais_et_affirme_que_la_reine_victo",
+      "fact_origin": "R2.1_ATOMICITY_SPLIT",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Le guide situe Ottawa sur la rivière des Outaouais et affirme que la reine Victoria, arrière-arrière-grand-mère de la reine Elizabeth II, l’a choisie comme capitale du Canada en 1857.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "parent_fact_id": "VF-R2-FR-LU-066-0003",
+        "relationship": "ATOMIC_CHILD_OF_RETAINED_SOURCE_PARENT"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 47,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2.1-FR-LU-066-SPLIT-002",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Ottawa a été choisie comme capitale du Canada en 1857 par la reine Victoria.",
+      "original_candidate_claim_text": "Le guide situe Ottawa sur la rivière des Outaouais et affirme que la reine Victoria, arrière-arrière-grand-mère de la reine Elizabeth II, l’a choisie comme capitale du Canada en 1857.",
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 44,
+        "physical_pdf_page": 44,
+        "source_block": "Page imprimée 44, La capitale nationale, phrase sur l’emplacement et le choix d’Ottawa.",
+        "exact_evidence_excerpt": "Située sur la rivière des Outaouais, la ville d’Ottawa a été choisie comme capitale du Canada en 1857 par la reine Victoria, l’arrière-arrière-grand-mère de la reine Elizabeth II.",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "Atomic split created during Release 2.1 remediation. This child proposition is supported by the same-language 2021 PDF evidence at the recorded page; it is not an externally fact-checked assertion.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.889
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-066.le_guide_situe_ottawa_sur_la_riviere_des_outaouais_et_affirme_que_la_reine_victo",
+      "fact_origin": "R2.1_ATOMICITY_SPLIT",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Le guide situe Ottawa sur la rivière des Outaouais et affirme que la reine Victoria, arrière-arrière-grand-mère de la reine Elizabeth II, l’a choisie comme capitale du Canada en 1857.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "parent_fact_id": "VF-R2-FR-LU-066-0003",
+        "relationship": "ATOMIC_CHILD_OF_RETAINED_SOURCE_PARENT"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 76,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0008",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces de l’Atlantique | Terre-Neuve-et-Labrador | St. John’s",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces de l’Atlantique | Terre-Neuve-et-Labrador | St. John’s",
+        "exact_evidence_excerpt": "Provinces de l’Atlantique; Terre-Neuve-et-Labrador; St. John’s",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.783
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_de_latlantique_terre_neuve_et_labrador_st_johns",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces de l’Atlantique | Terre-Neuve-et-Labrador | St. John’s",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 64,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0009",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces de l’Atlantique | Île-du-Prince-Édouard | Charlottetown",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces de l’Atlantique | Île-du-Prince-Édouard | Charlottetown",
+        "exact_evidence_excerpt": "Provinces de l’Atlantique; Île-du-Prince-Édouard; Charlottetown",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.838
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_de_latlantique_ile_du_prince_edouard_charlottetown",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces de l’Atlantique | Île-du-Prince-Édouard | Charlottetown",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 65,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0010",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces de l’Atlantique | Nouvelle-Écosse | Halifax",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces de l’Atlantique | Nouvelle-Écosse | Halifax",
+        "exact_evidence_excerpt": "Provinces de l’Atlantique; Nouvelle-Écosse; Halifax",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.835
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_de_latlantique_nouvelle_ecosse_halifax",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces de l’Atlantique | Nouvelle-Écosse | Halifax",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 53,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0011",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces de l’Atlantique | Nouveau-Brunswick | Fredericton",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces de l’Atlantique | Nouveau-Brunswick | Fredericton",
+        "exact_evidence_excerpt": "Provinces de l’Atlantique; Nouveau-Brunswick; Fredericton",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.822
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_de_latlantique_nouveau_brunswick_fredericton",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces de l’Atlantique | Nouveau-Brunswick | Fredericton",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 59,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0012",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Centre du Canada | Québec | Québec",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Centre du Canada | Québec | Québec",
+        "exact_evidence_excerpt": "Centre du Canada; Québec; Québec",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.centre_du_canada_quebec_quebec",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Centre du Canada | Québec | Québec",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 34,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0013",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Centre du Canada | Ontario | Toronto",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Centre du Canada | Ontario | Toronto",
+        "exact_evidence_excerpt": "Centre du Canada; Ontario; Toronto",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.centre_du_canada_ontario_toronto",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Centre du Canada | Ontario | Toronto",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 36,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0014",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces des Prairies | Manitoba | Winnipeg",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces des Prairies | Manitoba | Winnipeg",
+        "exact_evidence_excerpt": "Provinces des Prairies; Manitoba; Winnipeg",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.788
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_des_prairies_manitoba_winnipeg",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces des Prairies | Manitoba | Winnipeg",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 44,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0015",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces des Prairies | Saskatchewan | Regina",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces des Prairies | Saskatchewan | Regina",
+        "exact_evidence_excerpt": "Provinces des Prairies; Saskatchewan; Regina",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.802
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_des_prairies_saskatchewan_regina",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces des Prairies | Saskatchewan | Regina",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 46,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0016",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Provinces des Prairies | Alberta | Edmonton",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Provinces des Prairies | Alberta | Edmonton",
+        "exact_evidence_excerpt": "Provinces des Prairies; Alberta; Edmonton",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.786
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.provinces_des_prairies_alberta_edmonton",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Provinces des Prairies | Alberta | Edmonton",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 43,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0017",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Côte Ouest | Colombie-Britannique | Victoria",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Côte Ouest | Colombie-Britannique | Victoria",
+        "exact_evidence_excerpt": "Côte Ouest; Colombie-Britannique; Victoria",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.cote_ouest_colombie_britannique_victoria",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Côte Ouest | Colombie-Britannique | Victoria",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 44,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0018",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Territoires du Nord | Nunavut | Iqaluit",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Territoires du Nord | Nunavut | Iqaluit",
+        "exact_evidence_excerpt": "Territoires du Nord; Nunavut; Iqaluit",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.799
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.territoires_du_nord_nunavut_iqaluit",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Territoires du Nord | Nunavut | Iqaluit",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 39,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0019",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Territoires du Nord | Territoires du Nord-Ouest | Yellowknife",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Territoires du Nord | Territoires du Nord-Ouest | Yellowknife",
+        "exact_evidence_excerpt": "Territoires du Nord; Territoires du Nord-Ouest; Yellowknife",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.784
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.territoires_du_nord_territoires_du_nord_ouest_yellowknife",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Territoires du Nord | Territoires du Nord-Ouest | Yellowknife",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 61,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-066-0020",
+      "candidate_id": null,
+      "unit_id": "LU-066",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Territoires du Nord | Yukon | Whitehorse",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 45,
+        "physical_pdf_page": 45,
+        "source_block": "Printed table row: Territoires du Nord | Yukon | Whitehorse",
+        "exact_evidence_excerpt": "Territoires du Nord; Yukon; Whitehorse",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.768
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-066.territoires_du_nord_yukon_whitehorse",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-066.md",
+        "summary_sha256": "4a7ed37aff56313eaca4d27d2647a1bc8579e7a0fb618cd7b0c53a35bdd846e7",
+        "coverage_statement": "Territoires du Nord | Yukon | Whitehorse",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 40,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "44–45",
+    "verified_source_content_printed_pages": "44–45"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

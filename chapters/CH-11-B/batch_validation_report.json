@@ -1,0 +1,154 @@
+{
+  "batch_id": "CH-11-B",
+  "status": "PASS",
+  "check_count": 27,
+  "checks": {
+    "scope_LU069_LU072_only": true,
+    "verified_records_EN55_FR64": true,
+    "eligible_facts_EN47_FR58": true,
+    "manual_only_EXCLUDED_EN8_FR6": true,
+    "new_questions_EN47_FR58": true,
+    "format_counts_EN33MCQ14TF_FR41MCQ17TF": true,
+    "TF_balance_EN7_7_FR9_8": true,
+    "restricted_facts_MC_Q_only": true,
+    "one_question_per_eligible_fact": true,
+    "MCQ_four_distinct_options": true,
+    "distractor_evidence_eligible_same_language": true,
+    "TF_options_null": true,
+    "cumulative_unique_question_ids": true,
+    "learner_exports_whitelisted": true,
+    "answer_key_entries_complete": true,
+    "direct_bilingual_pairs_35": true,
+    "direct_question_pairs_reconciled": true,
+    "cumulative_MC_positions_22_28": true,
+    "cumulative_TF_balanced_within_one": true,
+    "cumulative_MC_run_le_3": true,
+    "source_pdf_hashes_match_release21": true,
+    "source_provenance_exact": true,
+    "pilot_questions_unchanged_from_CH11A": true,
+    "CH11_progress_A_and_B_completed": true,
+    "no_manual_only_question_ids": true,
+    "bilingual_alignment_rows_complete": true,
+    "French_stem_article_contractions_clean": true
+  },
+  "verified_records": {
+    "en": 55,
+    "fr": 64,
+    "total": 119
+  },
+  "eligible_facts": {
+    "en": 47,
+    "fr": 58,
+    "total": 105
+  },
+  "manual_review_only": {
+    "en": 8,
+    "fr": 6,
+    "total": 14
+  },
+  "new_questions": {
+    "en": 47,
+    "fr": 58,
+    "total": 105
+  },
+  "formats": {
+    "en": {
+      "MCQ": 33,
+      "TRUE_FALSE": 14,
+      "tf_true": 7,
+      "tf_false": 7
+    },
+    "fr": {
+      "MCQ": 41,
+      "TRUE_FALSE": 17,
+      "tf_true": 9,
+      "tf_false": 8
+    }
+  },
+  "bilingual_alignment": {
+    "direct_pairs": 35,
+    "partial_fact_relations": 7,
+    "unpaired_en": 12,
+    "unpaired_fr": 23
+  },
+  "cumulative_questions": {
+    "en": 816,
+    "fr": 792,
+    "total": 1608
+  },
+  "cumulative_fact_coverage": {
+    "represented": 1632,
+    "eligible": 1641,
+    "percent": 99.45,
+    "en": {
+      "represented": 827,
+      "eligible": 831
+    },
+    "fr": {
+      "represented": 805,
+      "eligible": 810
+    }
+  },
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 816,
+      "mcq": 575,
+      "true_false": 241,
+      "mcq_percent": 70.47,
+      "true_false_percent": 29.53,
+      "true_false_answers": {
+        "TRUE": 120,
+        "FALSE": 121
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 144,
+        "B": 143,
+        "C": 142,
+        "D": 146
+      },
+      "correct_option_percentages": {
+        "A": 25.04,
+        "B": 24.87,
+        "C": 24.7,
+        "D": 25.39
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 792,
+      "mcq": 558,
+      "true_false": 234,
+      "mcq_percent": 70.45,
+      "true_false_percent": 29.55,
+      "true_false_answers": {
+        "TRUE": 117,
+        "FALSE": 117
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 142,
+        "B": 140,
+        "C": 138,
+        "D": 138
+      },
+      "correct_option_percentages": {
+        "A": 25.45,
+        "B": 25.09,
+        "C": 24.73,
+        "D": 24.73
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "deferred_reviews": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor plausibility/collision",
+    "human editorial review",
+    "final global format allocation",
+    "study prompts",
+    "practice exams"
+  ],
+  "review_status_note": "Scripted validation is not independent semantic or human editorial review."
+}

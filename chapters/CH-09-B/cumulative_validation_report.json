@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "question_counts": {
+    "en": 705,
+    "fr": 653,
+    "total": 1358
+  },
+  "eligible_facts_represented": 1382,
+  "eligible_facts_total": 1641,
+  "coverage_percent": 84.22,
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 705,
+      "mcq": 497,
+      "true_false": 208,
+      "mcq_percent": 70.5,
+      "true_false_percent": 29.5,
+      "true_false_answers": {
+        "FALSE": 104,
+        "TRUE": 104
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 124,
+        "B": 124,
+        "C": 124,
+        "D": 125
+      },
+      "correct_option_percentages": {
+        "A": 24.95,
+        "B": 24.95,
+        "C": 24.95,
+        "D": 25.15
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 653,
+      "mcq": 460,
+      "true_false": 193,
+      "mcq_percent": 70.44,
+      "true_false_percent": 29.56,
+      "true_false_answers": {
+        "FALSE": 96,
+        "TRUE": 97
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 117,
+        "B": 116,
+        "C": 114,
+        "D": 113
+      },
+      "correct_option_percentages": {
+        "A": 25.43,
+        "B": 25.22,
+        "C": 24.78,
+        "D": 24.57
+      },
+      "max_correct_letter_run": 2
+    }
+  }
+}

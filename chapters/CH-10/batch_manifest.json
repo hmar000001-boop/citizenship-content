@@ -1,0 +1,92 @@
+{
+  "batch_id": "CH-10",
+  "scope": [
+    "LU-064",
+    "LU-065"
+  ],
+  "status": "COMPLETED_DRAFT",
+  "file_count_excluding_batch_manifest": 13,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 451,
+      "sha256": "d5df868625e088746a5057e032ce1b98b72479b76d42fe18d6c9b21c329174c4"
+    },
+    {
+      "path": "batch_question_bank_en.jsonl",
+      "bytes": 72970,
+      "sha256": "850c01eb80baf889e2919221348673d670d01bfbffbac2172fc6b0aeb4dfcf00"
+    },
+    {
+      "path": "batch_question_bank_fr.jsonl",
+      "bytes": 96350,
+      "sha256": "b40848f6eff3e87b814c785cc69d32c9a035c3ea55d5dbb193a59555daf2138b"
+    },
+    {
+      "path": "batch_validation_report.json",
+      "bytes": 4188,
+      "sha256": "10e2aa0f7480eb168700b3f953088d47c7827e28b93bd3f7f2d58d6ae7594a21"
+    },
+    {
+      "path": "chapter_batch_report.md",
+      "bytes": 1642,
+      "sha256": "1b8b3f8a8b24b246d4f0e936034b2a53695196d26cb1b3f00ed059114d8398f0"
+    },
+    {
+      "path": "cumulative_validation_report.json",
+      "bytes": 1589,
+      "sha256": "b077c9f3fb85adf5e9dfc6aee8bb276c781ef0f314a85e8be3dc3b6f0eb628b9"
+    },
+    {
+      "path": "current_generation_status.json",
+      "bytes": 145,
+      "sha256": "ceca04a999aa7d094a196ed21cda9330b327c0a5522b64163028e67cb50552c8"
+    },
+    {
+      "path": "independent_validation_report.json",
+      "bytes": 1953,
+      "sha256": "c80c880eeb7df4d21b311b4d404c148b9601abfe06bca13ce8da1ee8b528bc87"
+    },
+    {
+      "path": "source_input_manifest.json",
+      "bytes": 2020,
+      "sha256": "a970d0fac1bbebc7053d9cee6d7c984cf6015e5ebb09a518962ea90b8ab34832"
+    },
+    {
+      "path": "source_verification/verified_facts/en/LU-064.json",
+      "bytes": 67946,
+      "sha256": "8a551e9416a4d6918d8ac308d96e1e4741f3be0800e4895ad94fcd5b88d30dc7"
+    },
+    {
+      "path": "source_verification/verified_facts/en/LU-065.json",
+      "bytes": 37194,
+      "sha256": "4240176718995842feaaccec4de9d8349b78c066262c54182ddbd0c8b755ccb2"
+    },
+    {
+      "path": "source_verification/verified_facts/fr/LU-064.json",
+      "bytes": 84448,
+      "sha256": "10f699e836eb7c632dc70aeb30ec470ce7a858a4b116334396c114fbe24c891b"
+    },
+    {
+      "path": "source_verification/verified_facts/fr/LU-065.json",
+      "bytes": 38948,
+      "sha256": "2f5ad5c72590661595d53aad03828383cb9a3177b14e9b607ed84d647245fc3b"
+    }
+  ],
+  "question_bank_extract": {
+    "role": "NON_AUTHORITATIVE_BATCH_SCOPED_EXTRACT",
+    "lesson_scope": [
+      "LU-064",
+      "LU-065"
+    ],
+    "derived_from": [
+      "../../cumulative_master/master_question_bank_en.jsonl",
+      "../../cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "files": {
+      "en": "batch_question_bank_en.jsonl",
+      "fr": "batch_question_bank_fr.jsonl"
+    },
+    "authority_note": "The only authoritative cumulative banks are cumulative_master/master_question_bank_en.jsonl and cumulative_master/master_question_bank_fr.jsonl."
+  }
+}

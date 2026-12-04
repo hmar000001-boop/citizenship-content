@@ -1,0 +1,74 @@
+{
+  "batch_id": "FINAL-GAP-CLOSURE-2026-12-04",
+  "scope": "CH-05 chapter-level callout; CH-03 LU-009 source-block repair and bilingual question pairing; CH-03 LU-013 caption historical-claim hold",
+  "status": "COMPLETED_FINAL_GENERATION_WITH_EDITORIAL_HOLD",
+  "files": [
+    {
+      "path": "CH-03_FR_caption_reconciliation.csv",
+      "bytes": 1172,
+      "sha256": "13e99978d501fc32cbcfed3bf85edcd0cbacca9e2f6af935385265945749ead0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 530,
+      "sha256": "c9935ef7b1bf95fd7e3b0d1312f2af76d4dc26c598dd870200f02f2f5359d60e"
+    },
+    {
+      "path": "batch_report.md",
+      "bytes": 1880,
+      "sha256": "267e13e680d1e05612450332a1c7047467022af9aadcdce15559cd4ac8b56452"
+    },
+    {
+      "path": "coverage_ledger_reconciliation.csv",
+      "bytes": 23918,
+      "sha256": "a4c65836203261f8ff9ce4174e3db9802b65d24f70a613ae04cc6ba53f4d14c7"
+    },
+    {
+      "path": "final_gap_resolution_register.csv",
+      "bytes": 2977,
+      "sha256": "9591cf9218c181fe0aaad618921ca6a3df1b1ffe27052c9f096e2595ec48c346"
+    },
+    {
+      "path": "new_answer_key_en.jsonl",
+      "bytes": 1531,
+      "sha256": "b815a3cf1782de9e7b98c5c2c1ac576b019791955e22bbe6fa5b4cde61779f9a"
+    },
+    {
+      "path": "new_answer_key_fr.jsonl",
+      "bytes": 2077,
+      "sha256": "127e16d44d643ae220b48e7cc4d56bacd9b6c59fe6c739ff39ba3ba9f617ee8b"
+    },
+    {
+      "path": "new_learner_export_en.jsonl",
+      "bytes": 1509,
+      "sha256": "1f6ce8d81de6faee4245deef9724d08c3ce84a7da1563587fa9dfeb90c7674ea"
+    },
+    {
+      "path": "new_learner_export_fr.jsonl",
+      "bytes": 1958,
+      "sha256": "6d03d5b0967a8c1097699a8b8f675e7a58c490b8e3c80a0f4d931eb6405da8a1"
+    },
+    {
+      "path": "new_questions_en.jsonl",
+      "bytes": 16146,
+      "sha256": "976c344dad0f05c992f439db21cb747d85a48043b93441d639628bfdd29df8df"
+    },
+    {
+      "path": "new_questions_fr.jsonl",
+      "bytes": 19533,
+      "sha256": "c8cd2a5e60b5e9c21d1c922cdc96da18d1e22da14d954cf27d2a338769fed779"
+    },
+    {
+      "path": "visual_inspection_delta.csv",
+      "bytes": 3211,
+      "sha256": "5d43bb08b6c3eca86cec40fca9642abcc11f89c84f4b2b0252944961edb0bf4d"
+    }
+  ],
+  "questions_added": {
+    "en": 4,
+    "fr": 5
+  },
+  "fact_records_resolved": 10,
+  "stale_existing_coverage_rows_reconciled": 89,
+  "file_count_excluding_batch_manifest": 12
+}

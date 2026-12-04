@@ -1,0 +1,161 @@
+{
+  "batch_id": "CH-10",
+  "status": "PASS",
+  "check_count": 32,
+  "checks": {
+    "scope_exact_LU064_LU065": true,
+    "source_archive_sha256_verified": true,
+    "source_pdf_hashes_match_R2_manifest": true,
+    "verified_records_EN23_FR26": true,
+    "eligible_facts_EN20_FR25": true,
+    "manual_review_only_EN3_FR1_excluded": true,
+    "new_questions_EN20_FR25": true,
+    "format_allocation_EN14MCQ6TF_FR18MCQ7TF": true,
+    "all_eligible_facts_have_one_question": true,
+    "no_manual_only_fact_question": true,
+    "all_list_and_caption_restricted_facts_MCQ_only": true,
+    "MCQ_four_distinct_options": true,
+    "correct_option_matches_correct_answer": true,
+    "MCQ_option_evidence_rows_complete": true,
+    "all_fact_based_distractor_refs_same_language_verified": true,
+    "TF_options_and_correct_option_null": true,
+    "TF_answer_balance_after_batch_EN3_3_FR3_4": true,
+    "question_ids_unique_cumulative": true,
+    "question_keys_complete": true,
+    "learner_export_whitelist": true,
+    "learner_MCQ_four_options": true,
+    "bilingual_direct_pairs_18": true,
+    "unpaired_items_EN2_FR7": true,
+    "cumulative_MC Q_positions_within_22_28": true,
+    "cumulative_TF_balance_within_one": true,
+    "cumulative_MC Q_run_at_most_three": true,
+    "source_page_metadata_matches_fact": true,
+    "caption_text_reviewed_at_250_dpi": true,
+    "source_excerpt_and_page_provenance_retained": true,
+    "old_master_rows_preserved": true,
+    "all_CH10_coverage_rows_updated": true,
+    "all_generated_rows_removed_from_excluded_facts": true
+  },
+  "verified_facts": {
+    "en": 23,
+    "fr": 26,
+    "total": 49
+  },
+  "eligible_facts": {
+    "en": 20,
+    "fr": 25,
+    "total": 45
+  },
+  "manual_review_only": {
+    "en": 3,
+    "fr": 1,
+    "total": 4
+  },
+  "new_questions": {
+    "en": 20,
+    "fr": 25,
+    "total": 45
+  },
+  "formats": {
+    "en": {
+      "MCQ": 14,
+      "TRUE_FALSE": 6,
+      "tf_true": 3,
+      "tf_false": 3
+    },
+    "fr": {
+      "MCQ": 18,
+      "TRUE_FALSE": 7,
+      "tf_true": 3,
+      "tf_false": 4
+    }
+  },
+  "bilingual_alignment": {
+    "direct_pairs": 18,
+    "unpaired_en": 2,
+    "unpaired_fr": 7,
+    "note": "Alignment is established only for directly equivalent propositions; the chronology and language-specific facts remain unpaired."
+  },
+  "cumulative_questions": {
+    "en": 725,
+    "fr": 678,
+    "total": 1403
+  },
+  "cumulative_fact_coverage": {
+    "represented": 1427,
+    "eligible": 1641,
+    "percent": 86.96,
+    "en": {
+      "represented": 736,
+      "eligible": 831,
+      "coverage_percent": 88.57
+    },
+    "fr": {
+      "represented": 691,
+      "eligible": 810,
+      "coverage_percent": 85.31
+    }
+  },
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 725,
+      "mcq": 511,
+      "true_false": 214,
+      "mcq_percent": 70.48,
+      "true_false_percent": 29.52,
+      "true_false_answers": {
+        "TRUE": 107,
+        "FALSE": 107
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 128,
+        "B": 127,
+        "C": 127,
+        "D": 129
+      },
+      "correct_option_percentages": {
+        "A": 25.05,
+        "B": 24.85,
+        "C": 24.85,
+        "D": 25.24
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 678,
+      "mcq": 478,
+      "true_false": 200,
+      "mcq_percent": 70.5,
+      "true_false_percent": 29.5,
+      "true_false_answers": {
+        "TRUE": 100,
+        "FALSE": 100
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 122,
+        "B": 120,
+        "C": 118,
+        "D": 118
+      },
+      "correct_option_percentages": {
+        "A": 25.52,
+        "B": 25.1,
+        "C": 24.69,
+        "D": 24.69
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "deferred_reviews": [
+    "independent critic",
+    "blind-solve",
+    "semantic distractor plausibility/collision",
+    "human editorial review",
+    "final global format allocation",
+    "study prompts",
+    "practice exams"
+  ],
+  "review_status_note": "Structural and source-provenance validations do not constitute independent semantic review or human editorial approval."
+}

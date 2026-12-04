@@ -1,0 +1,1769 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-068",
+  "chapter_id": "CH-11",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 24,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0001",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le Québec et l’Ontario forment la région du centre du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 3; Full same-page PDF text block(s): 3,5",
+        "exact_evidence_excerpt": "L’Ontario et le Québec forment la région du centre du Canada. Plus de la moitié de la population du pays \nvit dans les villes et les villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve \nSaint-Laurent. Cette région est le centre industriel et manufacturier du Canada. Les hivers sont froids et \nles étés sont chauds et humides dans le sud de l’Ontario et du Québec. Ensemble, l’Ontario et le Québec \nproduisent plus des trois quarts de tous les biens fabriqués au pays.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.le_quebec_et_lontario_forment_la_region_du_centre_du_canada",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Le Québec et l’Ontario forment la région du centre du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 61,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0002",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le guide indique que plus de la moitié de la population du pays vit dans les villes et villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve Saint-Laurent.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 3; Full same-page PDF text block(s): 3,5",
+        "exact_evidence_excerpt": "L’Ontario et le Québec forment la région du centre du Canada. Plus de la moitié de la population du pays \nvit dans les villes et les villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve \nSaint-Laurent. Cette région est le centre industriel et manufacturier du Canada. Les hivers sont froids et \nles étés sont chauds et humides dans le sud de l’Ontario et du Québec. Ensemble, l’Ontario et le Québec \nproduisent plus des trois quarts de tous les biens fabriqués au pays.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.946
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.le_guide_indique_que_plus_de_la_moitie_de_la_population_du_pays_vit_dans_les_vil",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Le guide indique que plus de la moitié de la population du pays vit dans les villes et villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve Saint-Laurent.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 178,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0003",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Cette région est présentée comme le centre industriel et manufacturier du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 3; Full same-page PDF text block(s): 3,5",
+        "exact_evidence_excerpt": "L’Ontario et le Québec forment la région du centre du Canada. Plus de la moitié de la population du pays \nvit dans les villes et les villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve \nSaint-Laurent. Cette région est le centre industriel et manufacturier du Canada. Les hivers sont froids et \nles étés sont chauds et humides dans le sud de l’Ontario et du Québec. Ensemble, l’Ontario et le Québec \nproduisent plus des trois quarts de tous les biens fabriqués au pays.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.829
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.cette_region_est_presentee_comme_le_centre_industriel_et_manufacturier_du_canada",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Cette région est présentée comme le centre industriel et manufacturier du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 81,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0004",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les hivers y sont froids et les étés chauds et humides",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 3; Full same-page PDF text block(s): 3,5",
+        "exact_evidence_excerpt": "L’Ontario et le Québec forment la région du centre du Canada. Plus de la moitié de la population du pays \nvit dans les villes et les villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve \nSaint-Laurent. Cette région est le centre industriel et manufacturier du Canada. Les hivers sont froids et \nles étés sont chauds et humides dans le sud de l’Ontario et du Québec. Ensemble, l’Ontario et le Québec \nproduisent plus des trois quarts de tous les biens fabriqués au pays.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.les_hivers_y_sont_froids_et_les_etes_chauds_et_humides",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Les hivers y sont froids et les étés chauds et humides",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 54,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0005",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "ensemble, l’Ontario et le Québec produisent plus des trois quarts de tous les biens fabriqués au pays.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 3; Full same-page PDF text block(s): 3,5",
+        "exact_evidence_excerpt": "L’Ontario et le Québec forment la région du centre du Canada. Plus de la moitié de la population du pays \nvit dans les villes et les villages du sud du Québec et de l’Ontario, près des Grands Lacs et du fleuve \nSaint-Laurent. Cette région est le centre industriel et manufacturier du Canada. Les hivers sont froids et \nles étés sont chauds et humides dans le sud de l’Ontario et du Québec. Ensemble, l’Ontario et le Québec \nproduisent plus des trois quarts de tous les biens fabriqués au pays.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.ensemble_lontario_et_le_quebec_produisent_plus_des_trois_quarts_de_tous_les_bien",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "ensemble, l’Ontario et le Québec produisent plus des trois quarts de tous les biens fabriqués au pays.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 102,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0006",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "**Le Québec** compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives du fleuve Saint-Laurent ou à proximité.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.936
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.le_quebec_compte_pres_de_huit_millions_dhabitants_dont_la_vaste_majorite_est_ins",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "**Le Québec** compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives du fleuve Saint-Laurent ou à proximité.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 146,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0007",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Plus des trois quarts des habitants ont le français comme langue maternelle.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.plus_des_trois_quarts_des_habitants_ont_le_francais_comme_langue_maternelle",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Plus des trois quarts des habitants ont le français comme langue maternelle.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 76,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0008",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les ressources du Bouclier canadien ont favorisé le développement de la foresterie, de l’énergie et de l’exploitation minière.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.78
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.les_ressources_du_bouclier_canadien_ont_favorise_le_developpement_de_la_forester",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Les ressources du Bouclier canadien ont favorisé le développement de la foresterie, de l’énergie et de l’exploitation minière.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 126,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0009",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Le Québec est le principal producteur de pâtes et papiers du Canada",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.le_quebec_est_le_principal_producteur_de_pates_et_papiers_du_canada",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Le Québec est le principal producteur de pâtes et papiers du Canada",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 67,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0010",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "ses réserves d’eau douce en font, selon le guide, le plus grand producteur d’hydroélectricité du pays.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.904
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.ses_reserves_deau_douce_en_font_selon_le_guide_le_plus_grand_producteur_dhydroel",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "ses réserves d’eau douce en font, selon le guide, le plus grand producteur d’hydroélectricité du pays.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 102,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0011",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les Québécois sont présentés comme des chefs de file dans les industries de pointe, notamment les produits pharmaceutiques et l’aéronautique.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.727
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.les_quebecois_sont_presentes_comme_des_chefs_de_file_dans_les_industries_de_poin",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Les Québécois sont présentés comme des chefs de file dans les industries de pointe, notamment les produits pharmaceutiques et l’aéronautique.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 141,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0012",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les films, la musique, la littérature et la cuisine du Québec ont un rayonnement international, particulièrement au sein de la Francophonie, décrite comme une association de pays francophones.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.807
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.les_films_la_musique_la_litterature_et_la_cuisine_du_quebec_ont_un_rayonnement_i",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Les films, la musique, la littérature et la cuisine du Québec ont un rayonnement international, particulièrement au sein de la Francophonie, décrite comme une association de pays francophones.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 192,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0013",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Montréal se classe au deuxième rang des villes les plus populeuses du Canada.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.775
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.montreal_se_classe_au_deuxieme_rang_des_villes_les_plus_populeuses_du_canada",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Montréal se classe au deuxième rang des villes les plus populeuses du Canada.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 77,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0014",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Pour les villes dont la population est principalement francophone, seule Paris la devance dans le classement évoqué par le guide.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.626
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.pour_les_villes_dont_la_population_est_principalement_francophone_seule_paris_la",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Pour les villes dont la population est principalement francophone, seule Paris la devance dans le classement évoqué par le guide.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 129,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0015",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Montréal est également reconnue pour sa diversité culturelle.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 47,
+        "physical_pdf_page": 47,
+        "source_block": "PDF page 47, text block 4; Full same-page PDF text block(s): 4,5",
+        "exact_evidence_excerpt": "Le Québec compte près de huit millions d’habitants, dont la vaste majorité est installée sur les rives \ndu fleuve Saint-Laurent ou tout près. Plus des trois quarts des habitants du Québec ont le français \ncomme langue maternelle. Les ressources du Bouclier canadien ont permis au Québec de développer \nd’importantes industries, notamment la foresterie, l’énergie et l’exploitation minière. Le Québec est \nle principal producteur de pâtes et papiers du Canada et ses immenses réserves d’eau douce en ont \nfait le plus grand producteur d’hydroélectricité du pays. Les Québécois sont des chefs de file dans des \nindustries de pointe comme l’industrie pharmaceutique et l’aéronautique. Les films, la musique, les \nœuvres littéraires et la cuisine du Québec connaissent un rayonnement international, en particulier au \nsein de la Francophonie, une association de pays francophones. Montréal, qui arrive au deuxième rang \ndes villes les plus populeuses du Canada et n’est dépassée que par Paris lorsqu’on dresse la liste des \nplus grandes villes à population principalement francophone du monde, est réputée pour sa diversité \nculturelle.\nQuébec",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.654
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.montreal_est_egalement_reconnue_pour_sa_diversite_culturelle",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Montréal est également reconnue pour sa diversité culturelle.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 61,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0016",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "**L’Ontario** compte plus de 12 millions d’habitants, soit plus du tiers de la population canadienne.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.903
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.lontario_compte_plus_de_12_millions_dhabitants_soit_plus_du_tiers_de_la_populati",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "**L’Ontario** compte plus de 12 millions d’habitants, soit plus du tiers de la population canadienne.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 101,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0017",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Sa population importante et diversifiée, ses ressources naturelles et sa position stratégique contribuent à la vitalité de son économie.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.sa_population_importante_et_diversifiee_ses_ressources_naturelles_et_sa_position",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Sa population importante et diversifiée, ses ressources naturelles et sa position stratégique contribuent à la vitalité de son économie.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 136,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0018",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Toronto est la plus importante ville du Canada et le principal centre financier du pays.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.toronto_est_la_plus_importante_ville_du_canada_et_le_principal_centre_financier_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Toronto est la plus importante ville du Canada et le principal centre financier du pays.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 88,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0019",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "De nombreuses personnes travaillent dans les services et l’industrie manufacturière, qui produisent une part considérable des exportations canadiennes.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.927
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.de_nombreuses_personnes_travaillent_dans_les_services_et_lindustrie_manufacturie",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "De nombreuses personnes travaillent dans les services et l’industrie manufacturière, qui produisent une part considérable des exportations canadiennes.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "atomicity_rationale": "Multiple clauses remain in this source statement; manual question segmentation is required.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "COMPOUND_OR_CONTEXTUAL_FACT",
+        "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+        "claim_characters": 151,
+        "rationale": "Multiple clauses remain in this source statement; manual question segmentation is required."
+      },
+      "question_eligibility": "MANUAL_EDITORIAL_REVIEW_ONLY",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0020",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "La région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.la_region_de_niagara_est_connue_pour_ses_vignobles_ses_vins_et_ses_cultures_frui",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "La région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 88,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0021",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Les fermiers élèvent des bovins laitiers et à viande, ainsi que de la volaille, et cultivent des légumes et des céréales.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.les_fermiers_elevent_des_bovins_laitiers_et_a_viande_ainsi_que_de_la_volaille_et",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Les fermiers élèvent des bovins laitiers et à viande, ainsi que de la volaille, et cultivent des légumes et des céréales.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 121,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0022",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Fondée par les loyalistes de l’Empire-Uni, l’Ontario compte la plus importante population francophone à l’extérieur du Québec",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.fondee_par_les_loyalistes_de_lempire_uni_lontario_compte_la_plus_importante_popu",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Fondée par les loyalistes de l’Empire-Uni, l’Ontario compte la plus importante population francophone à l’extérieur du Québec",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 125,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0023",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "le guide souligne son histoire de préservation de la langue et de la culture.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.627
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.le_guide_souligne_son_histoire_de_preservation_de_la_langue_et_de_la_culture",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "le guide souligne son histoire de préservation de la langue et de la culture.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "atomicity_rationale": "One independently testable proposition after second-pass source and claim review.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "ATOMIC_SINGLE_REVIEWED",
+        "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+        "claim_characters": 77,
+        "rationale": "One independently testable proposition after second-pass source and claim review."
+      },
+      "question_eligibility": "QUESTION_ELIGIBLE_AFTER_RELEASE_2_1_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-068-0024",
+      "candidate_id": null,
+      "unit_id": "LU-068",
+      "chapter_id": "CH-11",
+      "language": "fr",
+      "claim_text_source_language": "Il énumère les cinq Grands Lacs situés entre l’Ontario et les États-Unis : Ontario, Érié, Huron, Michigan (aux États-Unis) et Supérieur, ce dernier étant décrit comme le plus grand lac d’eau douce au monde.",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 48,
+        "physical_pdf_page": 48,
+        "source_block": "PDF page 48, text block 2; Full same-page PDF text block(s): 2,3",
+        "exact_evidence_excerpt": "Avec plus de 12 millions d’habitants, l’Ontario compte plus d’un tiers de la population canadienne. \nSa population importante et diversifiée sur le plan culturel, ses ressources naturelles et sa position \nstratégique contribuent à la vitalité de son économie. Toronto est la plus importante ville du Canada et le \nprincipal centre financier du pays. De nombreuses personnes travaillent dans le secteur des services et \ndans l’industrie manufacturière, qui produisent un pourcentage considérable des exportations du Canada. \nLa région de Niagara est connue pour ses vignobles, ses vins et ses cultures fruitières. Les fermiers de \nl’Ontario élèvent des bovins laitiers et à viande ainsi que de la volaille, et cultivent des légumes et des \ncéréales. On trouve en Ontario, fondée par les loyalistes de l’Empire-Uni, la plus importante population \nfrancophone à l’extérieur du Québec, dont l’histoire est jalonnée de luttes pour préserver sa langue et \nsa culture. Les cinq Grands Lacs se situent entre l’Ontario et les États-Unis; il s’agit du lac Ontario, du lac \nÉrié, du lac Huron, du lac Michigan (aux États-Unis) et du lac Supérieur, le plus grand lac d’eau douce au monde.\nOntario",
+        "evidence_method": "TEXT_LAYER_BLOCK_SEQUENCE_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "TEXT_LAYER_MATCH",
+        "rendered_page_image_review": "PAGE_IMAGE_REVIEWED_WITH_SOURCE_TEXT",
+        "disposition_note": "The same-language 2021 source PDF supports this statement at the cited printed page. This is source verification only; independent historical truth checking was not performed.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.79
+      },
+      "temporal_scope": "As presented in the accepted 2021 guide; retain the guide-era context and do not update implicitly.",
+      "qualifier_or_scope": "Do not generalize beyond the exact wording, dates, quantities, group labels and context of the cited source passage.",
+      "candidate_type": "source_statement",
+      "concept_key": "lu-068.il_enumere_les_cinq_grands_lacs_situes_entre_lontario_et_les_etats_unis_ontario_",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-068.md",
+        "summary_sha256": "f40f9e006ef6d6f0e582072b725b2cfa327ddd74411cfc3c4107fdaedb8781ad",
+        "coverage_statement": "Il énumère les cinq Grands Lacs situés entre l’Ontario et les États-Unis : Ontario, Érié, Huron, Michigan (aux États-Unis) et Supérieur, ce dernier étant décrit comme le plus grand lac d’eau douce au monde.",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_GROUPED_LIST",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 206,
+        "rationale": "Source-defined set/list retained intact; any question must preserve its full membership and qualifiers."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_TEXT_BLOCK_OR_PAGE_REPLAY",
+        "method": "INDEPENDENT_BLOCK_SEQUENCE_REPLAY",
+        "evidence_replay": "EXACT",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "47–48",
+    "verified_source_content_printed_pages": "47–48"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

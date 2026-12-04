@@ -1,0 +1,67 @@
+{
+  "batch_id": "CH-09-B",
+  "scope": [
+    "LU-059",
+    "LU-060",
+    "LU-061",
+    "LU-062",
+    "LU-063"
+  ],
+  "input_release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "input_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdfs": [
+    {
+      "source_pdf_id": "SRC-EN-2021-01",
+      "filename": "discover-en.pdf",
+      "sha256": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+      "printed_pages": [
+        40,
+        41
+      ],
+      "physical_pdf_pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "source_pdf_id": "SRC-FR-2021-01",
+      "filename": "decouvrir-fr.pdf",
+      "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+      "printed_pages": [
+        40,
+        41
+      ],
+      "physical_pdf_pages": [
+        40,
+        41
+      ]
+    }
+  ],
+  "page_rendering": {
+    "dpi": 250,
+    "physical_pdf_pages": [
+      40,
+      41
+    ],
+    "duplicate_scan_check": "Physical PDF pages 40 and 41 render byte-identically in each language edition; each image contains the same complete spread with printed pages 40 and 41.",
+    "visual_review": "English and French spreads inspected; source facts and visible caption/text relationships reviewed."
+  },
+  "facts": {
+    "verified_records_en": 43,
+    "verified_records_fr": 39,
+    "eligible_en": 40,
+    "eligible_fr": 35,
+    "manual_only_en": 3,
+    "manual_only_fr": 4
+  },
+  "existing_pilot_questions": {
+    "en": 17,
+    "fr": 17,
+    "lessons": [
+      "LU-062",
+      "LU-063"
+    ],
+    "action": "All 34 existing questions retained unchanged; the questions cover the complete eligible LU-063 table and selected LU-062 claims."
+  }
+}

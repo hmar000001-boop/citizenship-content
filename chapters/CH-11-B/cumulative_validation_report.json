@@ -1,0 +1,70 @@
+{
+  "checkpoint_through": "CH-11-B",
+  "status": "PASS",
+  "cumulative_questions": {
+    "en": 816,
+    "fr": 792,
+    "total": 1608
+  },
+  "eligible_facts_represented": 1632,
+  "eligible_facts_total": 1641,
+  "coverage_percent": 99.45,
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 816,
+      "mcq": 575,
+      "true_false": 241,
+      "mcq_percent": 70.47,
+      "true_false_percent": 29.53,
+      "true_false_answers": {
+        "TRUE": 120,
+        "FALSE": 121
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 144,
+        "B": 143,
+        "C": 142,
+        "D": 146
+      },
+      "correct_option_percentages": {
+        "A": 25.04,
+        "B": 24.87,
+        "C": 24.7,
+        "D": 25.39
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 792,
+      "mcq": 558,
+      "true_false": 234,
+      "mcq_percent": 70.45,
+      "true_false_percent": 29.55,
+      "true_false_answers": {
+        "TRUE": 117,
+        "FALSE": 117
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 142,
+        "B": 140,
+        "C": 138,
+        "D": 138
+      },
+      "correct_option_percentages": {
+        "A": 25.45,
+        "B": 25.09,
+        "C": 24.73,
+        "D": 24.73
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "zip_integrity": "PASS",
+  "manifest_integrity": "PASS",
+  "zip_sha256": "6029a4f7e22bb83df9466a5c208f9c4ea475dd4447eaec46d53e1cbec8a82d72",
+  "zip_crc_test": "PASS",
+  "checkpoint_manifest_entries_verified": 553,
+  "batch_manifest_entries_verified": 23
+}

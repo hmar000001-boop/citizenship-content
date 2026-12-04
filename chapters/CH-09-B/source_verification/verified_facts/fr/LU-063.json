@@ -1,0 +1,1039 @@
+{
+  "schema_version": "2.1",
+  "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+  "unit_id": "LU-063",
+  "chapter_id": "CH-09",
+  "language": "fr",
+  "coverage_status": "VERIFIED_FACTS_PRESENT",
+  "verified_fact_count": 14,
+  "verified_facts": [
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0002",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Jour de l’An | 1er janvier",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Jour de l’An | 1er janvier",
+        "exact_evidence_excerpt": "Jour de l’An; 1er janvier",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.jour_de_lan_1er_janvier",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Jour de l’An | 1er janvier",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 26,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0003",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Journée sir John A. Macdonald | 11 janvier",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Journée sir John A. Macdonald | 11 janvier",
+        "exact_evidence_excerpt": "Journée sir John A. Macdonald; 11 janvier",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.journee_sir_john_a_macdonald_11_janvier",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Journée sir John A. Macdonald | 11 janvier",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 42,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0004",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Vendredi saint | Vendredi précédant immédiatement le dimanche de Pâques",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Vendredi saint | Vendredi précédant immédiatement le dimanche de Pâques",
+        "exact_evidence_excerpt": "Vendredi saint; Vendredi précédant immédiatement le dimanche de Pâques",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.vendredi_saint_vendredi_precedant_immediatement_le_dimanche_de_paques",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Vendredi saint | Vendredi précédant immédiatement le dimanche de Pâques",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 71,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0005",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Lundi de Pâques | Lundi suivant immédiatement le dimanche de Pâques",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Lundi de Pâques | Lundi suivant immédiatement le dimanche de Pâques",
+        "exact_evidence_excerpt": "Lundi de Pâques; Lundi suivant immédiatement le dimanche de Pâques",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.lundi_de_paques_lundi_suivant_immediatement_le_dimanche_de_paques",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Lundi de Pâques | Lundi suivant immédiatement le dimanche de Pâques",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 67,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0006",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Jour de Vimy | 9 avril",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Jour de Vimy | 9 avril",
+        "exact_evidence_excerpt": "Jour de Vimy; 9 avril",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.429
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.jour_de_vimy_9_avril",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Jour de Vimy | 9 avril",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 22,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0007",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Fête de Victoria | Lundi précédant le 25 mai (anniversaire de la souveraine)",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Fête de Victoria | Lundi précédant le 25 mai (anniversaire de la souveraine)",
+        "exact_evidence_excerpt": "Fête de Victoria; Lundi précédant le 25 mai (anniversaire de la souveraine)",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.fete_de_victoria_lundi_precedant_le_25_mai_anniversaire_de_la_souveraine",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Fête de Victoria | Lundi précédant le 25 mai (anniversaire de la souveraine)",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 76,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0008",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Fête nationale (Québec) | 24 juin (fête de la Saint-Jean-Baptiste)",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Fête nationale (Québec) | 24 juin (fête de la Saint-Jean-Baptiste)",
+        "exact_evidence_excerpt": "Fête nationale (Québec); 24 juin (fête de la Saint-Jean-Baptiste)",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.fete_nationale_quebec_24_juin_fete_de_la_saint_jean_baptiste",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Fête nationale (Québec) | 24 juin (fête de la Saint-Jean-Baptiste)",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 66,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0009",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Fête du Canada | 1er juillet",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Fête du Canada | 1er juillet",
+        "exact_evidence_excerpt": "Fête du Canada; 1er juillet",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.379
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.fete_du_canada_1er_juillet",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Fête du Canada | 1er juillet",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 28,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0010",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Fête du Travail | Premier lundi de septembre",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Fête du Travail | Premier lundi de septembre",
+        "exact_evidence_excerpt": "Fête du Travail; Premier lundi de septembre",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.fete_du_travail_premier_lundi_de_septembre",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Fête du Travail | Premier lundi de septembre",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 44,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0011",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Action de grâces | Deuxième lundi d’octobre",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Action de grâces | Deuxième lundi d’octobre",
+        "exact_evidence_excerpt": "Action de grâces; Deuxième lundi d’octobre",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.action_de_graces_deuxieme_lundi_doctobre",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Action de grâces | Deuxième lundi d’octobre",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 43,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0012",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Jour du Souvenir | 11 novembre",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Jour du Souvenir | 11 novembre",
+        "exact_evidence_excerpt": "Jour du Souvenir; 11 novembre",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.jour_du_souvenir_11_novembre",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Jour du Souvenir | 11 novembre",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 30,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0013",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Journée sir Wilfrid Laurier | 20 novembre",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Journée sir Wilfrid Laurier | 20 novembre",
+        "exact_evidence_excerpt": "Journée sir Wilfrid Laurier; 20 novembre",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.journee_sir_wilfrid_laurier_20_novembre",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Journée sir Wilfrid Laurier | 20 novembre",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 41,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0014",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Noël | 25 décembre",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Noël | 25 décembre",
+        "exact_evidence_excerpt": "Noël; 25 décembre",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 0.747
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.noel_25_decembre",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Noël | 25 décembre",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 18,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    },
+    {
+      "verified_fact_id": "VF-R2-FR-LU-063-0015",
+      "candidate_id": null,
+      "unit_id": "LU-063",
+      "chapter_id": "CH-09",
+      "language": "fr",
+      "claim_text_source_language": "Lendemain de Noël | 26 décembre",
+      "original_candidate_claim_text": null,
+      "candidate_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "source": {
+        "source_id": "SRC-FR-2021-01",
+        "filename": "decouvrir-fr.pdf",
+        "sha256": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d",
+        "printed_page": 41,
+        "physical_pdf_page": 41,
+        "source_block": "Printed table row: Lendemain de Noël | 26 décembre",
+        "exact_evidence_excerpt": "Lendemain de Noël; 26 décembre",
+        "evidence_method": "VISUAL_TABLE_TRANSCRIPTION_CONFIRMED",
+        "edition_year": 2021,
+        "evidence_is_same_language": true
+      },
+      "verification": {
+        "scope": "SOURCE_SUPPORT_AND_PAGE_PROVENANCE_ONLY",
+        "text_layer_match": "VISUAL_TRANSCRIPTION_NOT_LITERAL_TEXT_LAYER",
+        "rendered_page_image_review": "HIGH_RESOLUTION_PAGE_IMAGE_REVIEWED",
+        "disposition_note": "High-resolution rendered page image was visually inspected. The row is transcribed from the source table, not inferred from the map.",
+        "independent_historical_truth_check": "NOT_PERFORMED",
+        "historical_claim_status": "ATTRIBUTED_TO_2021_GUIDE_NOT_EXTERNALLY_ADJUDICATED",
+        "summary_match_score": 1.0
+      },
+      "temporal_scope": "The printed table is from the 2021 guide; date rules or capitals are preserved as printed, not asserted as current policy.",
+      "qualifier_or_scope": "Transcribed from the rendered same-language source table; preserve the source-language spelling and grouping.",
+      "candidate_type": "visual_table_row",
+      "concept_key": "lu-063.lendemain_de_noel_26_decembre",
+      "fact_origin": "R2_NEW_EXTRACTION_FROM_APPROVED_PDF_WITH_SUMMARY_COVERAGE_CHECKLIST",
+      "summary_trace": {
+        "summary_path": "02_summaries/current/fr/LU-063.md",
+        "summary_sha256": "deefec07940694bc2e140467025f8ab4d3d3bc353519f0cf3f73d759516e1bd9",
+        "coverage_statement": "Lendemain de Noël | 26 décembre",
+        "summary_used_as_source_of_truth": false
+      },
+      "source_extraction_batch": "R2_FULL_COVERAGE_RECONCILIATION",
+      "source_candidate_provenance": {
+        "relationship": "NEW_EXTRACTION_OR_RECONSTRUCTION_FROM_ACCEPTED_SAME_LANGUAGE_PDF"
+      },
+      "overlap_or_corroboration": null,
+      "question_bank_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "release_id": "CCKB-RELEASE-2.1-2026-12-02",
+      "source_summary_release": "CCKB-RELEASE-1-2026-12-02",
+      "final_disposition": "VERIFIED_SOURCE_SUPPORTED",
+      "quality": {
+        "atomicity_status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "atomicity_rationale": "Single table-row proposition; keep the full row header/value relationship intact.",
+        "second_pass_reviewed": true
+      },
+      "atomicity_review": {
+        "status": "SOURCE_DEFINED_TABLE_ROW",
+        "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+        "claim_characters": 31,
+        "rationale": "Single table-row proposition; keep the full row header/value relationship intact."
+      },
+      "question_eligibility": "LIST_QUESTION_ONLY_AFTER_RELEASE_APPROVAL",
+      "question_generation_status": "BLOCKED_UNTIL_USER_APPROVES_RELEASE_2_1",
+      "second_pass_review": {
+        "disposition": "PASS_HIGH_RESOLUTION_VISUAL_TRANSCRIPTION",
+        "method": "INDEPENDENT_VISUAL_PAGE_CONFIRMATION",
+        "evidence_replay": "NOT_LITERAL_TEXT_LAYER",
+        "source_file_hash_match": true,
+        "reviewer_type": "SEPARATE_MODEL_ASSISTED_SECOND_PASS_NOT_EXTERNAL_HUMAN_REVIEW",
+        "note": "Second pass re-opened the accepted same-language PDF and independently replayed evidence at the recorded page; visual transcriptions are checked against the high-resolution rendered page. External historical fact-checking is not claimed."
+      }
+    }
+  ],
+  "source_scope": {
+    "approved_map_printed_pages": "41",
+    "verified_source_content_printed_pages": "41"
+  },
+  "fact_quality_metadata": "Per-fact atomicity, question eligibility, source-candidate lineage, and separate second-pass review are embedded on each verified fact."
+}

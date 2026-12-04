@@ -1,0 +1,79 @@
+{
+  "batch_id": "CH-11-B",
+  "scope": [
+    "LU-069",
+    "LU-070",
+    "LU-071",
+    "LU-072"
+  ],
+  "source_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdf_hashes": {
+    "en": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "fr": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "source_pdf_ids": {
+    "en": "SRC-EN-2021-01",
+    "fr": "SRC-FR-2021-01"
+  },
+  "verified_records": {
+    "en": 55,
+    "fr": 64,
+    "total": 119
+  },
+  "eligible_facts": {
+    "en": 47,
+    "fr": 58,
+    "total": 105
+  },
+  "manual_review_only": {
+    "en": 8,
+    "fr": 6,
+    "total": 14
+  },
+  "new_questions": {
+    "en": 47,
+    "fr": 58,
+    "total": 105
+  },
+  "formats": {
+    "en": {
+      "MCQ": 33,
+      "TRUE_FALSE": 14
+    },
+    "fr": {
+      "MCQ": 41,
+      "TRUE_FALSE": 17
+    }
+  },
+  "direct_bilingual_pairs": 35,
+  "partial_bilingual_fact_relations": 7,
+  "visual_inspection": {
+    "dpi": 250,
+    "printed_pages": [
+      48,
+      49,
+      50,
+      51
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "duplicate_scan_pairs": {
+      "en": [
+        [
+          50,
+          51
+        ]
+      ],
+      "fr": [
+        [
+          50,
+          51
+        ]
+      ]
+    },
+    "scope": "Printed guide pages 48–51 visually inspected in both editions; full-page images retained. Page facts retain original recorded printed and physical page references."
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "batch_id": "CH-11-A",
+  "scope": [
+    "LU-066",
+    "LU-067",
+    "LU-068"
+  ],
+  "source_archive": "Canadian_Citizenship_KB_Release_2_1_2026-12-02.zip",
+  "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdf_hashes": {
+    "en": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "fr": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "source_pdf_ids": {
+    "en": "SRC-EN-2021-01",
+    "fr": "SRC-FR-2021-01"
+  },
+  "verified_records": {
+    "en": 62,
+    "fr": 73,
+    "total": 135
+  },
+  "eligible_facts": {
+    "en": 57,
+    "fr": 70,
+    "total": 127
+  },
+  "manual_review_only": {
+    "en": 5,
+    "fr": 3,
+    "total": 8
+  },
+  "preexisting_pilots_retained": {
+    "en": 13,
+    "fr": 14,
+    "total": 27
+  },
+  "new_questions": {
+    "en": 44,
+    "fr": 56,
+    "total": 100
+  },
+  "formats": {
+    "en": {
+      "MCQ": 31,
+      "TRUE_FALSE": 13
+    },
+    "fr": {
+      "MCQ": 39,
+      "TRUE_FALSE": 17
+    }
+  },
+  "bilingual_direct_pairs": 31,
+  "bilingual_partial_fact_relations": 15,
+  "pilot_reconciliation": {
+    "question_id": "FR-R3-Q0017",
+    "from_fact_id": "VF-R2-FR-LU-066-0004",
+    "to_fact_id": "VF-R2.1-FR-LU-066-SPLIT-002",
+    "learner_content_unchanged": true,
+    "reason": "Pilot stem asks the Ottawa 1857 selection year, while the old source_fact_id was the adjacent Ottawa fourth-place city-ranking fact."
+  },
+  "pdf_visual_inspection": {
+    "dpi": 250,
+    "printed_pages": [
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "duplicate_physical_page_pairs": [
+      [
+        44,
+        45
+      ],
+      [
+        46,
+        47
+      ]
+    ],
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "scope": "Pages 44–48 source text, lists, map/table and relevant region text visually inspected; original per-fact physical page indices preserved."
+  },
+  "manifest_type": "CHAPTER_BATCH_MANIFEST",
+  "file_count_excluding_batch_manifest": 15,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 502,
+      "sha256": "466cf6262b45e564ac0ea55191d1767691efb291f4eebc65858d5e2c60d8f02a"
+    },
+    {
+      "path": "batch_question_bank_en.jsonl",
+      "bytes": 240746,
+      "sha256": "619c5988883610e33567d6ffb543f8f03aab8aaf7531aa74cf06f0eac26fac87"
+    },
+    {
+      "path": "batch_question_bank_fr.jsonl",
+      "bytes": 309298,
+      "sha256": "f42c4c8bc73d202b2dae5f672d1eadf1ecb1475dbc8a5758007a4a6f24ca6fba"
+    },
+    {
+      "path": "batch_validation_report.json",
+      "bytes": 4197,
+      "sha256": "4c83ef6840372941549b3e1607288eb83d56b4419a68245782780d26f4331d7a"
+    },
+    {
+      "path": "chapter_batch_report.md",
+      "bytes": 2344,
+      "sha256": "9a139e7777764ec97cf28a3be28868060f3ab481719bbf694925affa8c0489c7"
+    },
+    {
+      "path": "cumulative_validation_report.json",
+      "bytes": 1949,
+      "sha256": "cd5cbe266a9cdc4b60d4f8d3279ec6c7cdd933c827ed143c4009db75301a1511"
+    },
+    {
+      "path": "current_generation_status.json",
+      "bytes": 115,
+      "sha256": "1e9f8aeb785af22bb932e1e27e1d55fc7a9eab18e0c173076ede12adac4b8f69"
+    },
+    {
+      "path": "independent_validation_report.json",
+      "bytes": 1782,
+      "sha256": "f08c0be2beced326f86e9e1a80ee746d842ac2214658a70a39d7372d53936425"
+    },
+    {
+      "path": "source_input_manifest.json",
+      "bytes": 1912,
+      "sha256": "6d6039b2b206ea07579b3d5cfaa88c8536e5d670eb6f3bbe96c70ad66ee21712"
+    },
+    {
+      "path": "source_verification/verified_facts/en/LU-066.json",
+      "bytes": 92957,
+      "sha256": "abcf85befa7066c52f9ab638d96d9b3892d6650ba59e6dae75f042fb4f3a5cf9"
+    },
+    {
+      "path": "source_verification/verified_facts/en/LU-067.json",
+      "bytes": 119850,
+      "sha256": "5cd7581e3268a59464c462bec7b0c1ec46cf4c3904d21971909be4dc4825fb32"
+    },
+    {
+      "path": "source_verification/verified_facts/en/LU-068.json",
+      "bytes": 88242,
+      "sha256": "7cd134b798c71a202d6f7097449d09107da6a869881380fd3ad5633019827b53"
+    },
+    {
+      "path": "source_verification/verified_facts/fr/LU-066.json",
+      "bytes": 92226,
+      "sha256": "bbac16abe6846d78b93143a05eb936482c96bca7a98b91e01551cd019e0c848b"
+    },
+    {
+      "path": "source_verification/verified_facts/fr/LU-067.json",
+      "bytes": 146441,
+      "sha256": "f2b09a94208d5ea29c581a2d107feca4b69d870c48785c9a6b348244f84aebe8"
+    },
+    {
+      "path": "source_verification/verified_facts/fr/LU-068.json",
+      "bytes": 129840,
+      "sha256": "1a00392066d51aa7fd3cce4161fdbb129d6fa6e15178f75cbcf9a9810597adc8"
+    }
+  ],
+  "batch_validation_status": "PASS",
+  "independent_scripted_validation": "PASS",
+  "critic_review": "DEFERRED",
+  "blind_solve": "DEFERRED",
+  "human_editorial_review": "NOT_PERFORMED",
+  "question_bank_extract": {
+    "role": "NON_AUTHORITATIVE_BATCH_SCOPED_EXTRACT",
+    "lesson_scope": [
+      "LU-066",
+      "LU-067",
+      "LU-068"
+    ],
+    "derived_from": [
+      "../../cumulative_master/master_question_bank_en.jsonl",
+      "../../cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "files": {
+      "en": "batch_question_bank_en.jsonl",
+      "fr": "batch_question_bank_fr.jsonl"
+    },
+    "authority_note": "The only authoritative cumulative banks are cumulative_master/master_question_bank_en.jsonl and cumulative_master/master_question_bank_fr.jsonl."
+  }
+}

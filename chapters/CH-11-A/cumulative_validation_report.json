@@ -1,0 +1,82 @@
+{
+  "checkpoint_through": "CH-11-A",
+  "status": "PASS",
+  "cumulative_questions": {
+    "en": 769,
+    "fr": 734,
+    "total": 1503
+  },
+  "eligible_facts_represented": 1527,
+  "eligible_facts_total": 1641,
+  "coverage_percent": 93.05,
+  "cumulative_quality": {
+    "en": {
+      "total_questions": 769,
+      "mcq": 542,
+      "true_false": 227,
+      "mcq_percent": 70.48,
+      "true_false_percent": 29.52,
+      "true_false_answers": {
+        "TRUE": 113,
+        "FALSE": 114
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 136,
+        "B": 135,
+        "C": 134,
+        "D": 137
+      },
+      "correct_option_percentages": {
+        "A": 25.09,
+        "B": 24.91,
+        "C": 24.72,
+        "D": 25.28
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 734,
+      "mcq": 517,
+      "true_false": 217,
+      "mcq_percent": 70.44,
+      "true_false_percent": 29.56,
+      "true_false_answers": {
+        "TRUE": 108,
+        "FALSE": 109
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 132,
+        "B": 130,
+        "C": 127,
+        "D": 128
+      },
+      "correct_option_percentages": {
+        "A": 25.53,
+        "B": 25.15,
+        "C": 24.56,
+        "D": 24.76
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "zip_integrity": "PASS",
+  "manifest_integrity": "PASS",
+  "final_archive_validation_note": "Batch and cumulative manifest file hashes and byte counts were recalculated; ZIP CRC test and embedded archive file hashes passed.",
+  "independent_archive_validation": {
+    "pilot_content_preserved": true,
+    "FR_R3_Q0017_provenance_repaired": true,
+    "question_counts": {
+      "en": 769,
+      "fr": 734
+    },
+    "new_questions": {
+      "en": 44,
+      "fr": 56
+    },
+    "top_manifest_entries_verified": true,
+    "batch_manifest_entries_verified": true,
+    "zip_crc": "PASS"
+  }
+}
