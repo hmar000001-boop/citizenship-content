@@ -1,0 +1,151 @@
+{
+  "batch_id": "CH-02",
+  "status": "STRUCTURAL_AND_SOURCE_TRACEABILITY_CHECKS_PASSED; SEMANTIC_CRITIC_DEFERRED",
+  "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdf_hashes": {
+    "SRC-EN-2021-01": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "SRC-FR-2021-01": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "facts": {
+    "en_total": 25,
+    "fr_total": 29,
+    "en_eligible": 24,
+    "fr_eligible": 23,
+    "manual_review_en": 1,
+    "manual_review_fr": 6,
+    "fact_dispositions": 54,
+    "generated_facts": 47,
+    "manual_review_excluded": 7
+  },
+  "questions": {
+    "en": {
+      "total": 24,
+      "mcq": 17,
+      "true_false": 7,
+      "mcq_percentage": 70.83,
+      "correct_option_positions": {
+        "D": 4,
+        "B": 4,
+        "A": 5,
+        "C": 4
+      },
+      "correct_option_percentages": {
+        "A": 29.41,
+        "B": 23.53,
+        "C": 23.53,
+        "D": 23.53
+      },
+      "true_false_answers": {
+        "TRUE": 3,
+        "FALSE": 4
+      },
+      "true_false_difference": 1,
+      "max_correct_letter_run": 2,
+      "position_balance_note": "With 17 MCQs, the closest possible distribution is 5/4/4/4; the 5-position letter is 29.41%, mathematically just above the 22–28% target."
+    },
+    "fr": {
+      "total": 23,
+      "mcq": 16,
+      "true_false": 7,
+      "mcq_percentage": 69.57,
+      "correct_option_positions": {
+        "C": 4,
+        "D": 4,
+        "A": 4,
+        "B": 4
+      },
+      "correct_option_percentages": {
+        "A": 25.0,
+        "B": 25.0,
+        "C": 25.0,
+        "D": 25.0
+      },
+      "true_false_answers": {
+        "TRUE": 3,
+        "FALSE": 4
+      },
+      "true_false_difference": 1,
+      "max_correct_letter_run": 2,
+      "position_balance_note": "Four letters occur exactly four times each."
+    }
+  },
+  "checks": {
+    "input_archive_sha256": "PASS",
+    "zip_integrity": "PASS",
+    "source_pdf_hashes": "PASS",
+    "chapter_inventory_reconciled": "PASS",
+    "source_evidence_excerpt_and_page_checked": "PASS",
+    "page_provenance_present": "PASS",
+    "manual_review_fact_exclusion": "PASS",
+    "eligibility_categories_respected": "PASS",
+    "one_question_per_fact": "PASS",
+    "question_ids_unique": "PASS",
+    "mcq_four_options_and_one_key": "PASS",
+    "tf_single_proposition_and_false_correction": "PASS",
+    "distractor_evidence_ledger_complete": "PASS",
+    "distractor_fact_ids_existing_same_language_nonmanual": "PASS",
+    "candidate_attribution_scan": "PASS",
+    "candidate_layout_reference_scan": "PASS",
+    "learner_export_whitelist": "PASS",
+    "learner_answer_leak_scan": "PASS",
+    "fact_disposition_coverage": "PASS",
+    "format_distribution_chapter": "PASS",
+    "true_false_balance": "PASS",
+    "answer_position_distribution": "PASS_CLOSEST_INTEGER_DISTRIBUTION_WITH_SMALL_N_NOTE",
+    "bilingual_alignment_rows_created": "PASS",
+    "semantic_collision_critic": "DEFERRED_BY_USER",
+    "blind_solve": "DEFERRED_BY_USER",
+    "human_language_review": "NOT_PERFORMED"
+  },
+  "deferred": {
+    "independent_critic": "DEFERRED_BY_USER_TO_NEXT_REVIEW_PHASE",
+    "blind_solve": "DEFERRED_BY_USER_TO_NEXT_REVIEW_PHASE",
+    "human_editorial_review": "NOT_PERFORMED"
+  },
+  "collision_search": {
+    "en": {
+      "magna_carta_neighbour_years": {
+        "1214": [],
+        "1216": [],
+        "1217": []
+      },
+      "constitution_of_canada_neighbour_years": {
+        "1981": [],
+        "1983": [],
+        "1984": []
+      },
+      "fundamental_freedoms_count_neighbours": {
+        "3": [],
+        "5": [],
+        "6": []
+      }
+    },
+    "fr": {
+      "magna_carta_neighbour_years": {
+        "1214": [],
+        "1216": [],
+        "1217": []
+      },
+      "constitution_of_canada_neighbour_years": {
+        "1981": [],
+        "1983": [],
+        "1984": []
+      },
+      "fundamental_freedoms_count_neighbours": {
+        "3": [],
+        "5": [],
+        "6": []
+      }
+    }
+  },
+  "notes": [
+    "CH-02 source content inspected from English and French PDF spreads at 250 dpi; physical PDF pages 8 and 9 both render the same two-page spread, matching Release 2.1 stored page pairs.",
+    "All 47 eligible CH-02 facts are represented once: EN 24 and FR 23. All 7 manual-review facts remain excluded.",
+    "The five existing CH-02 pilot T/F records in the cumulative authoring checkpoint were retained by question ID, normalized to the current schema, and lightly refined where needed; prior wording is preserved in revision_history.jsonl.",
+    "EN/French source difference: the French equality-section list explicitly includes polygamy; the English list does not.",
+    "French LU-005-0004 and LU-007-0001 exact excerpts are incomplete relative to the corresponding visible text on the cited source page; completed wording was checked visually at 250 dpi and noted on the affected questions.",
+    "The chapter-level 70/30 target is met by EN 17 MCQ/7 T-F and FR 16 MCQ/7 T-F. T/F answers are balanced 4/3 in EN and 3/4 in FR.",
+    "All question records remain DRAFT_REQUIRES_NEXT_REVIEW. No independent critic, blind-solve or human review is claimed.",
+    "Cumulative balance revision: EN-R3-Q0003 changed from a True year statement (1215) to a controlled False year statement (1216); explanation and corrected fact retain the same Release 2.1 source evidence. CH-02 EN T/F now 3 True / 4 False."
+  ]
+}

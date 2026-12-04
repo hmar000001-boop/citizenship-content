@@ -1,0 +1,17 @@
+﻿en_fact_id,fr_fact_id,alignment_status,note
+VF-R2-EN-LU-001-0001,VF-R2-FR-LU-001-0001,SOURCE_DIFFERENCE,"Underlying application-screening list is similar, but EN is LIST_QUESTION_ONLY while FR is MANUAL_EDITORIAL_REVIEW_ONLY."
+VF-R2-EN-LU-001-0002,VF-R2-FR-LU-001-0002,SOURCE_DIFFERENCE,EN states the application may take several months; FR states the study of the application will take several months.
+,VF-R2-FR-LU-001-0003,FR_ONLY,French has a separate verified fact for keeping the Télécentre address exact; English includes address wording in the same source excerpt as its duration fact but has no separate fact ID.
+VF-R2-EN-LU-003-0001,VF-R2-FR-LU-003-0001,EQUIVALENT,Both describe a citizenship test that is generally written but may be an interview.
+VF-R2-EN-LU-003-0002,VF-R2-FR-LU-003-0002,EQUIVALENT,Both describe the two assessed citizenship requirements; both facts are manual-review-only.
+VF-R2-EN-LU-003-0003,VF-R2-FR-LU-003-0003,EQUIVALENT,Both identify the adult-applicant exemption beginning at age 55.
+VF-R2-EN-LU-003-0004,VF-R2-FR-LU-003-0004,PARTIAL,French combines the regulations subject-area and study-information concepts; English separates them.
+VF-R2-EN-LU-003-0005,VF-R2-FR-LU-003-0004,PARTIAL,French combines the information-in-study-material concept with the regulations subject-area concept recorded separately in English.
+VF-R2-EN-LU-004-0001,VF-R2-FR-LU-004-0001,EQUIVALENT,Both describe the Notice to Appear issued after passing the test and meeting other requirements; both are manual-review-only.
+VF-R2-EN-LU-004-0002,VF-R2-FR-LU-004-0002,EQUIVALENT,"Both identify the ceremony date, time and place as information in the notice."
+VF-R2-EN-LU-004-0003,VF-R2-FR-LU-004-0003,SOURCE_DIFFERENCE,"The same three ceremony actions are present, but EN is standard-eligible and FR is manual-review-only."
+VF-R2-EN-LU-004-0004,VF-R2-FR-LU-004-0004,EQUIVALENT,Both describe a notification of next steps after an unsuccessful test.
+VF-R2-EN-LU-004-0005,VF-R2-FR-LU-004-0005,EQUIVALENT,Both encourage bringing/inviting family and friends to the ceremony.
+VF-R2-EN-LU-002-0001,VF-R2-FR-LU-002-0001,SOURCE_DIFFERENCE,Both concern practice with a friend or family member; EN is standard-eligible while FR is manual-review-only.
+VF-R2-EN-LU-002-0002,VF-R2-FR-LU-002-0002,EQUIVALENT,Both list local institutions that can provide information about citizenship preparation classes; both are excluded as study-preparation guidance.
+VF-R2-EN-LU-002-0003,VF-R2-FR-LU-002-0003,EQUIVALENT,Both identify English or French classes as offered free of charge by the Government of Canada in the 2021 baseline.

@@ -1,0 +1,52 @@
+{
+  "en": {
+    "total": 24,
+    "mcq": 17,
+    "true_false": 7,
+    "mcq_percentage": 70.83,
+    "correct_option_positions": {
+      "D": 4,
+      "B": 4,
+      "A": 5,
+      "C": 4
+    },
+    "correct_option_percentages": {
+      "A": 29.41,
+      "B": 23.53,
+      "C": 23.53,
+      "D": 23.53
+    },
+    "true_false_answers": {
+      "TRUE": 3,
+      "FALSE": 4
+    },
+    "true_false_difference": 1,
+    "max_correct_letter_run": 2,
+    "position_balance_note": "With 17 MCQs, the closest possible distribution is 5/4/4/4; the 5-position letter is 29.41%, mathematically just above the 22–28% target."
+  },
+  "fr": {
+    "total": 23,
+    "mcq": 16,
+    "true_false": 7,
+    "mcq_percentage": 69.57,
+    "correct_option_positions": {
+      "C": 4,
+      "D": 4,
+      "A": 4,
+      "B": 4
+    },
+    "correct_option_percentages": {
+      "A": 25.0,
+      "B": 25.0,
+      "C": 25.0,
+      "D": 25.0
+    },
+    "true_false_answers": {
+      "TRUE": 3,
+      "FALSE": 4
+    },
+    "true_false_difference": 1,
+    "max_correct_letter_run": 2,
+    "position_balance_note": "Four letters occur exactly four times each."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "batch_id": "CH-03",
+  "status": "STRUCTURAL_SOURCE_PROVENANCE_CHECKS_PASSED_PENDING_SEPARATE_REVIEW",
+  "source_integrity": "PASS_INHERITED_FROM_REPRODUCED_R2_1_PREFLIGHT",
+  "questions_by_language": {
+    "en": {
+      "eligible_facts": 33,
+      "questions_generated": 33,
+      "coverage_percent": 100.0,
+      "mcq": 23,
+      "true_false": 10,
+      "mcq_percent": 69.7,
+      "true_false_percent": 30.3,
+      "true_count": 5,
+      "false_count": 5,
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "D": 5,
+        "B": 6,
+        "A": 6,
+        "C": 6
+      }
+    },
+    "fr": {
+      "eligible_facts": 34,
+      "questions_generated": 31,
+      "coverage_percent": 91.18,
+      "mcq": 21,
+      "true_false": 10,
+      "mcq_percent": 67.74,
+      "true_false_percent": 32.26,
+      "true_count": 5,
+      "false_count": 5,
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 6,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      }
+    },
+    "total": {
+      "questions_generated": 64,
+      "fact_records_in_chapter": 97,
+      "disposition_coverage_percent": 100.0,
+      "discrepancy_records": 2,
+      "excluded_manual_review_count": 30
+    }
+  },
+  "automated_checks": {
+    "unique_question_ids": "PASS",
+    "unique_tested_fact_per_question": "PASS",
+    "all_tested_facts_exist": "PASS",
+    "all_distractor_support_facts_exist": "PASS",
+    "no_manual_review_facts_as_tested_or_distractor_support": "PASS",
+    "all_questions_have_source_pdf_and_both_page_numbers": "PASS",
+    "mcq_four_A_to_D_options": "PASS",
+    "no_duplicate_mcq_options": "PASS",
+    "candidate_facing_source_attribution_scan": "PASS",
+    "layout_reference_scan": "PASS",
+    "all_eligible_and_manual_chapter_facts_have_disposition": "PASS",
+    "tf_answer_balance_within_one_chapter": "PASS",
+    "candidate_facing_export_whitelist": "PASS",
+    "learner_answer_leak_scan": "PASS"
+  },
+  "candidate_facing_attribution_hits": [],
+  "layout_reference_hits": [],
+  "structural_errors": [],
+  "duplicate_options": [],
+  "deferred_checks": {
+    "separate_critic_blind_solve": "DEFERRED_AT_USER_REQUEST",
+    "semantic_collision_review": "DEFERRED_AT_USER_REQUEST",
+    "human_editorial_review": "NOT_PERFORMED"
+  },
+  "known_issues": [
+    "Two French facts have registered claim/evidence mismatches and were not questioned.",
+    "One French LIST_QUESTION_ONLY record is an unenumerated single example and was not questioned.",
+    "French caption split 006 claim says United States while exact French caption excerpt says Canada.",
+    "The semantic critic, blind solve and human language review are deferred."
+  ]
+}

@@ -1,0 +1,4 @@
+﻿record_id,language,type,status,details,required_action
+VF-R2-FR-LU-009-0006,fr,SOURCE_EVIDENCE_LINK_DISCREPANCY,BLOCKED_NO_QUESTION,Registered excerpt concerns the word “Indien” and reserve communities.,Correct the Release 2.1 fact evidence link in a later source-control release before using this fact.
+VF-R2.1-FR-LU-013-SPLIT-006,fr,SOURCE_EVIDENCE_LINK_DISCREPANCY,BLOCKED_NO_QUESTION,Exact French caption says slavery remained legal in Canada until 1863.,Correct the Release 2.1 fact evidence link in a later source-control release before using this fact.
+VF-R2-FR-LU-012-0003,fr,ELIGIBILITY_FORMAT_MISMATCH,BLOCKED_NO_QUESTION,List-only eligibility is assigned to a single principle example rather than a genuinely enumerated list.,Reassess eligibility in source control; no scored question created.

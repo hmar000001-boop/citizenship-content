@@ -1,0 +1,306 @@
+{
+  "batch_id": "CH-02",
+  "chapter_id": "CH-02",
+  "release": "CCKB-RELEASE-3-DRAFT",
+  "created_date": "2026-12-03",
+  "input_release": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "counts": {
+    "verified_facts_en": 25,
+    "verified_facts_fr": 29,
+    "eligible_en": 24,
+    "eligible_fr": 23,
+    "manual_review_en": 1,
+    "manual_review_fr": 6,
+    "questions_en": 24,
+    "questions_fr": 23,
+    "questions_total": 47,
+    "mcq_en": 17,
+    "tf_en": 7,
+    "mcq_fr": 16,
+    "tf_fr": 7,
+    "generated_facts": 47,
+    "manual_facts_excluded": 7,
+    "distractor_option_rows": 132
+  },
+  "editorial_status": "DRAFT_REQUIRES_NEXT_REVIEW",
+  "critic_status": "DEFERRED_BY_USER_TO_NEXT_REVIEW_PHASE",
+  "human_review": "NOT_PERFORMED",
+  "validation": {
+    "batch_id": "CH-02",
+    "status": "STRUCTURAL_AND_SOURCE_TRACEABILITY_CHECKS_PASSED; SEMANTIC_CRITIC_DEFERRED",
+    "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+    "source_pdf_hashes": {
+      "SRC-EN-2021-01": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+      "SRC-FR-2021-01": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+    },
+    "facts": {
+      "en_total": 25,
+      "fr_total": 29,
+      "en_eligible": 24,
+      "fr_eligible": 23,
+      "manual_review_en": 1,
+      "manual_review_fr": 6,
+      "fact_dispositions": 54,
+      "generated_facts": 47,
+      "manual_review_excluded": 7
+    },
+    "questions": {
+      "en": {
+        "total": 24,
+        "mcq": 17,
+        "true_false": 7,
+        "mcq_percentage": 70.83,
+        "correct_option_positions": {
+          "D": 4,
+          "B": 4,
+          "A": 5,
+          "C": 4
+        },
+        "correct_option_percentages": {
+          "A": 29.41,
+          "B": 23.53,
+          "C": 23.53,
+          "D": 23.53
+        },
+        "true_false_answers": {
+          "TRUE": 3,
+          "FALSE": 4
+        },
+        "true_false_difference": 1,
+        "max_correct_letter_run": 2,
+        "position_balance_note": "With 17 MCQs, the closest possible distribution is 5/4/4/4; the 5-position letter is 29.41%, mathematically just above the 22–28% target."
+      },
+      "fr": {
+        "total": 23,
+        "mcq": 16,
+        "true_false": 7,
+        "mcq_percentage": 69.57,
+        "correct_option_positions": {
+          "C": 4,
+          "D": 4,
+          "A": 4,
+          "B": 4
+        },
+        "correct_option_percentages": {
+          "A": 25.0,
+          "B": 25.0,
+          "C": 25.0,
+          "D": 25.0
+        },
+        "true_false_answers": {
+          "TRUE": 3,
+          "FALSE": 4
+        },
+        "true_false_difference": 1,
+        "max_correct_letter_run": 2,
+        "position_balance_note": "Four letters occur exactly four times each."
+      }
+    },
+    "checks": {
+      "input_archive_sha256": "PASS",
+      "zip_integrity": "PASS",
+      "source_pdf_hashes": "PASS",
+      "chapter_inventory_reconciled": "PASS",
+      "source_evidence_excerpt_and_page_checked": "PASS",
+      "page_provenance_present": "PASS",
+      "manual_review_fact_exclusion": "PASS",
+      "eligibility_categories_respected": "PASS",
+      "one_question_per_fact": "PASS",
+      "question_ids_unique": "PASS",
+      "mcq_four_options_and_one_key": "PASS",
+      "tf_single_proposition_and_false_correction": "PASS",
+      "distractor_evidence_ledger_complete": "PASS",
+      "distractor_fact_ids_existing_same_language_nonmanual": "PASS",
+      "candidate_attribution_scan": "PASS",
+      "candidate_layout_reference_scan": "PASS",
+      "learner_export_whitelist": "PASS",
+      "learner_answer_leak_scan": "PASS",
+      "fact_disposition_coverage": "PASS",
+      "format_distribution_chapter": "PASS",
+      "true_false_balance": "PASS",
+      "answer_position_distribution": "PASS_CLOSEST_INTEGER_DISTRIBUTION_WITH_SMALL_N_NOTE",
+      "bilingual_alignment_rows_created": "PASS",
+      "semantic_collision_critic": "DEFERRED_BY_USER",
+      "blind_solve": "DEFERRED_BY_USER",
+      "human_language_review": "NOT_PERFORMED"
+    },
+    "deferred": {
+      "independent_critic": "DEFERRED_BY_USER_TO_NEXT_REVIEW_PHASE",
+      "blind_solve": "DEFERRED_BY_USER_TO_NEXT_REVIEW_PHASE",
+      "human_editorial_review": "NOT_PERFORMED"
+    },
+    "collision_search": {
+      "en": {
+        "magna_carta_neighbour_years": {
+          "1214": [],
+          "1216": [],
+          "1217": []
+        },
+        "constitution_of_canada_neighbour_years": {
+          "1981": [],
+          "1983": [],
+          "1984": []
+        },
+        "fundamental_freedoms_count_neighbours": {
+          "3": [],
+          "5": [],
+          "6": []
+        }
+      },
+      "fr": {
+        "magna_carta_neighbour_years": {
+          "1214": [],
+          "1216": [],
+          "1217": []
+        },
+        "constitution_of_canada_neighbour_years": {
+          "1981": [],
+          "1983": [],
+          "1984": []
+        },
+        "fundamental_freedoms_count_neighbours": {
+          "3": [],
+          "5": [],
+          "6": []
+        }
+      }
+    },
+    "notes": [
+      "CH-02 source content inspected from English and French PDF spreads at 250 dpi; physical PDF pages 8 and 9 both render the same two-page spread, matching Release 2.1 stored page pairs.",
+      "All 47 eligible CH-02 facts are represented once: EN 24 and FR 23. All 7 manual-review facts remain excluded.",
+      "The five existing CH-02 pilot T/F records in the cumulative authoring checkpoint were retained by question ID, normalized to the current schema, and lightly refined where needed; prior wording is preserved in revision_history.jsonl.",
+      "EN/French source difference: the French equality-section list explicitly includes polygamy; the English list does not.",
+      "French LU-005-0004 and LU-007-0001 exact excerpts are incomplete relative to the corresponding visible text on the cited source page; completed wording was checked visually at 250 dpi and noted on the affected questions.",
+      "The chapter-level 70/30 target is met by EN 17 MCQ/7 T-F and FR 16 MCQ/7 T-F. T/F answers are balanced 4/3 in EN and 3/4 in FR.",
+      "All question records remain DRAFT_REQUIRES_NEXT_REVIEW. No independent critic, blind-solve or human review is claimed.",
+      "Cumulative balance revision: EN-R3-Q0003 changed to a controlled false statement with year 1216; corrected statement retains the source-supported year 1215. CH-02 English T/F is now 3 True / 4 False."
+    ]
+  },
+  "files": [
+    {
+      "path": "answer_balance_report.json",
+      "bytes": 1127,
+      "sha256": "0607cad132df6813dda5b0b4a6a68121148d2d3d8b39e9212954627dab18c686"
+    },
+    {
+      "path": "answer_key_en.jsonl",
+      "bytes": 9456,
+      "sha256": "595e627fbf8c17074a8a7f92338c322aacfc399280223885969ca07e3dd4b66e"
+    },
+    {
+      "path": "answer_key_fr.jsonl",
+      "bytes": 9396,
+      "sha256": "d688d5b3707ac2d1bd4eac457ae2794d84b9135d44eba1f4cdc94fa7c8856b69"
+    },
+    {
+      "path": "batch_question_bank_en.jsonl",
+      "bytes": 101570,
+      "sha256": "cc6df3ba8a30d37f0e74f1f02f04392cda579171797938a0064992960a126ed1"
+    },
+    {
+      "path": "batch_question_bank_fr.jsonl",
+      "bytes": 99263,
+      "sha256": "cdbffa98ad1aba55ca8981fbd1bc44430260570785d179f11f47c479c87657e2"
+    },
+    {
+      "path": "batch_validation_report.json",
+      "bytes": 5465,
+      "sha256": "0d75fe736769f3b0afe32ca3e5615c4fdff0ce052879f5ff09ee6331b1267fc4"
+    },
+    {
+      "path": "bilingual_fact_alignment.csv",
+      "bytes": 4509,
+      "sha256": "915c3eeb615c190a5326653d744b988f2acb3a98b152729a578369ee1d513c40"
+    },
+    {
+      "path": "bilingual_question_alignment.csv",
+      "bytes": 4253,
+      "sha256": "d3118cca2e3f92932e8d6e4d5d94505335d95e0b170fd5b0d51df43072af60e0"
+    },
+    {
+      "path": "chapter_batch_report.md",
+      "bytes": 2579,
+      "sha256": "edd16241b19039eb849ed3120316e9242ce7be9da77a2f2bb7f3e77d3a169f23"
+    },
+    {
+      "path": "distractor_evidence_ledger.csv",
+      "bytes": 74335,
+      "sha256": "f456e90175aadc2cda7c775b48b87db2424837dbb7a516c1d5f77fe6d9042600"
+    },
+    {
+      "path": "excluded_facts.csv",
+      "bytes": 5026,
+      "sha256": "fea71c7747b0df5c757a55e94b72ba56dbcda12dac458abb7736c428ba3baf13"
+    },
+    {
+      "path": "fact_question_coverage.csv",
+      "bytes": 30147,
+      "sha256": "86bfd825e4044014e62735f4b403494bd5200f13570b992c3bf5d343c15cdb7a"
+    },
+    {
+      "path": "format_allocation.csv",
+      "bytes": 15616,
+      "sha256": "b39bb76a7659c06cd406c41d77b65884f0e7540c44b8de35afd8cff2beef0abd"
+    },
+    {
+      "path": "learner_export_en.jsonl",
+      "bytes": 10551,
+      "sha256": "e88b5c711225a799076cc77071a5fbe11b0aae3518783e7362dfdcc34e328c1b"
+    },
+    {
+      "path": "learner_export_fr.jsonl",
+      "bytes": 10734,
+      "sha256": "fa893cbe914aa0e01cd5d7a43e452a729ed7de002ac0eac124ca58d616423172"
+    },
+    {
+      "path": "learner_leak_scan.json",
+      "bytes": 91,
+      "sha256": "25ad3c21772e1308dbad9400f6aa9e649f1f58d852c968f3ae9607161e7f3534"
+    },
+    {
+      "path": "question_fact_links.csv",
+      "bytes": 10710,
+      "sha256": "2d40175e1ffb70fcd20e3cb77cc3185310eab70b81584d7fc0b37a3e831e0c38"
+    },
+    {
+      "path": "question_review_register.csv",
+      "bytes": 8341,
+      "sha256": "918f5cfb949ce5e865e48a987983d7818514836141dc7d7a5aacfba81483e986"
+    },
+    {
+      "path": "revision_history.jsonl",
+      "bytes": 14214,
+      "sha256": "08a742a7571ac7f9b65c007c00a15b9ac6e91341584dc5adfad4134b35f3da77"
+    },
+    {
+      "path": "source_attribution_scan.json",
+      "bytes": 1379,
+      "sha256": "8caf0e41766769261e4697e100d832c174bc536db30dc5d3152ff036d8ff5f2b"
+    },
+    {
+      "path": "visual_inspection_register.csv",
+      "bytes": 1506,
+      "sha256": "07aa0fd75a4a47e75b8d88ae1f7a61e2124bf4704497e8e907a984b51baac822"
+    }
+  ],
+  "file_count_excluding_batch_manifest": 21,
+  "question_bank_extract": {
+    "role": "NON_AUTHORITATIVE_BATCH_SCOPED_EXTRACT",
+    "lesson_scope": [
+      "LU-005",
+      "LU-006",
+      "LU-007",
+      "LU-008"
+    ],
+    "derived_from": [
+      "../../cumulative_master/master_question_bank_en.jsonl",
+      "../../cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "files": {
+      "en": "batch_question_bank_en.jsonl",
+      "fr": "batch_question_bank_fr.jsonl"
+    },
+    "authority_note": "The only authoritative cumulative banks are cumulative_master/master_question_bank_en.jsonl and cumulative_master/master_question_bank_fr.jsonl."
+  }
+}

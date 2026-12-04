@@ -1,0 +1,28 @@
+﻿en_question_id,fr_question_id,en_fact_id,fr_fact_id,alignment_status,note
+EN-R3-Q0003,FR-R3-Q0003,VF-R2-EN-LU-005-0003,VF-R2-FR-LU-005-0003,EQUIVALENT,Both test Magna Carta signed in England in 1215.
+EN-R3-Q0008,FR-R3-Q0008,VF-R2-EN-LU-005-0006,VF-R2-FR-LU-005-0005,EQUIVALENT,Both test habeas corpus as the right to challenge unlawful detention.
+EN-R3-Q0010,FR-R3-Q0010,VF-R2-EN-LU-005-0007,VF-R2-FR-LU-005-0006,EQUIVALENT,Both test the 1982 constitutional amendment that entrenched/included the Charter.
+EN-R3-Q0013,FR-R3-Q0013,VF-R2-EN-LU-006-0001,VF-R2-FR-LU-006-0001,EQUIVALENT,Both test equality of women and men under Canadian law.
+EN-R3-Q0018,FR-R3-Q0018,VF-R2-EN-LU-008-0001,VF-R2-FR-LU-008-0001,EQUIVALENT,Both test that military service is not compulsory in Canada.
+EN-R3-Q0070,,VF-R2-EN-LU-005-0001,,EN_ONLY,The corresponding French fact is manual-review-only.
+EN-R3-Q0071,,VF-R2-EN-LU-005-0002,,EN_ONLY,The corresponding French fact is manual-review-only.
+EN-R3-Q0072,,VF-R2-EN-LU-005-0004,,NOT_DIRECTLY_PARALLEL,"English asks for the number of fundamental freedoms; the French eligible records support questions about individual freedoms, not the aggregate count."
+EN-R3-Q0073,FR-R3-Q0069,VF-R2-EN-LU-005-0005,VF-R2-FR-LU-005-0004,EQUIVALENT,"Both test the freedom of thought, belief, opinion and expression, including speech/press."
+EN-R3-Q0074,FR-R3-Q0070,VF-R2-EN-LU-005-0009,VF-R2-FR-LU-005-0008,EQUIVALENT,Both test equal status of French and English in Parliament and throughout government.
+EN-R3-Q0075,FR-R3-Q0072,VF-R2-EN-LU-005-0010,VF-R2-FR-LU-005-0010,EQUIVALENT,Both test freedom of peaceful assembly.
+EN-R3-Q0076,FR-R3-Q0074,VF-R2-EN-LU-006-0002,VF-R2-FR-LU-006-0002,PARTIALLY_EQUIVALENT,French version explicitly adds polygamy to the specific examples; English version does not.
+EN-R3-Q0077,FR-R3-Q0075,VF-R2-EN-LU-006-0003,VF-R2-FR-LU-006-0003,EQUIVALENT,Both state that people guilty of the referenced crimes are severely punished under criminal laws.
+EN-R3-Q0078,FR-R3-Q0077,VF-R2-EN-LU-007-0002,VF-R2-FR-LU-007-0002,EQUIVALENT,Both define the rule of law as applying laws rather than arbitrary actions and no one being above the law.
+EN-R3-Q0079,FR-R3-Q0079,VF-R2-EN-LU-007-0003,VF-R2-FR-LU-007-0005,EQUIVALENT,"Both identify federal, provincial/territorial and local elections as contexts for the voting responsibility."
+EN-R3-Q0080,FR-R3-Q0078,VF-R2-EN-LU-007-0004,VF-R2-FR-LU-007-0003,SOURCE_DIFFERENCE,"Substance is similar, but EN fact is list-only and FR fact is standard-eligible."
+EN-R3-Q0081,FR-R3-Q0081,VF-R2-EN-LU-007-0006,VF-R2-FR-LU-007-0009,EQUIVALENT,"Both include helping people in need, schools, charities and newcomers through volunteering."
+EN-R3-Q0082,,VF-R2-EN-LU-007-0007,,EN_ONLY,The corresponding French heritage/environment fact is manual-review-only.
+EN-R3-Q0083,FR-R3-Q0082,VF-R2-EN-LU-008-0002,VF-R2-FR-LU-008-0003,PARTIALLY_EQUIVALENT,"Both concern military service options, but EN tests regular Forces branches while FR tests part-time Reserves, Militia and Cadets."
+EN-R3-Q0084,FR-R3-Q0083,VF-R2-EN-LU-008-0003,VF-R2-FR-LU-008-0004,EQUIVALENT,Both identify Coast Guard and community emergency services as ways to help protect the community.
+EN-R3-Q0085,FR-R3-Q0084,VF-R2-EN-LU-008-0004,VF-R2-FR-LU-008-0005,EQUIVALENT,Both link community protection to following the example of Canadians who made sacrifices.
+EN-R3-Q0086,FR-R3-Q0085,VF-R2-EN-LU-007-0005,VF-R2-FR-LU-007-0004,EQUIVALENT,Both test the legal obligation to serve on a jury when called.
+EN-R3-Q0087,FR-R3-Q0073,VF-R2-EN-LU-005-0011,VF-R2-FR-LU-005-0011,EQUIVALENT,Both test freedom of association.
+EN-R3-Q0088,FR-R3-Q0076,VF-R2-EN-LU-007-0001,VF-R2-FR-LU-007-0001,EQUIVALENT,Both test that rights are accompanied by responsibilities.
+,FR-R3-Q0071,,VF-R2-FR-LU-005-0009,FR_ONLY,The French fact isolates freedom of conscience and religion; no separate English fact/question isolates that component.
+,FR-R3-Q0080,,VF-R2-FR-LU-007-0007,FR_ONLY,The French fact tests the outcomes of work; the English fact does not isolate this proposition.
+,FR-R3-Q0086,,VF-R2-FR-LU-007-0008,FR_ONLY,The French fact isolates the importance of impartial juries; the English question tests the duty to serve when called.

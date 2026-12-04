@@ -1,0 +1,31 @@
+﻿en_fact_id,fr_fact_id,alignment_status,note
+VF-R2-EN-LU-005-0001,VF-R2-FR-LU-005-0001,SOURCE_DIFFERENCE,Concept is similar; French record is MANUAL_EDITORIAL_REVIEW_ONLY while English is list-eligible.
+VF-R2-EN-LU-005-0002,VF-R2-FR-LU-005-0002,SOURCE_DIFFERENCE,Concept is similar; French record is MANUAL_EDITORIAL_REVIEW_ONLY while English is list-eligible.
+VF-R2-EN-LU-005-0003,VF-R2-FR-LU-005-0003,EQUIVALENT,Both date Magna Carta signing in England to 1215 and connect it with an 800-year tradition.
+VF-R2-EN-LU-005-0004,VF-R2-FR-LU-005-0004,PARTIAL,"English fact captures the group of four fundamental freedoms; French fact isolates the freedom of thought, belief, opinion and expression."
+VF-R2-EN-LU-005-0004,VF-R2-FR-LU-005-0009,PARTIAL,"French fact isolates conscience and religion, a member of the English aggregate group."
+VF-R2-EN-LU-005-0004,VF-R2-FR-LU-005-0010,PARTIAL,"French fact isolates peaceful assembly, a member of the English aggregate group."
+VF-R2-EN-LU-005-0004,VF-R2-FR-LU-005-0011,PARTIAL,"French fact isolates association, a member of the English aggregate group."
+VF-R2-EN-LU-005-0005,VF-R2-FR-LU-005-0004,EQUIVALENT,"Both identify thought, belief, opinion and expression, including speech/press."
+VF-R2-EN-LU-005-0006,VF-R2-FR-LU-005-0005,EQUIVALENT,Both define habeas corpus as the right to challenge unlawful detention; French also identifies its British common-law source.
+VF-R2-EN-LU-005-0007,VF-R2-FR-LU-005-0006,EQUIVALENT,Both state the Constitution was amended in 1982 to entrench/include the Charter.
+VF-R2-EN-LU-005-0008,VF-R2-FR-LU-005-0007,EQUIVALENT,Both are manual-review-only and describe the Charter preamble reference and its significance.
+VF-R2-EN-LU-005-0009,VF-R2-FR-LU-005-0008,EQUIVALENT,The official-language/minority-language entry matches: French and English have equal status in Parliament and government.
+VF-R2-EN-LU-005-0010,VF-R2-FR-LU-005-0010,EQUIVALENT,Both identify freedom of peaceful assembly.
+VF-R2-EN-LU-005-0011,VF-R2-FR-LU-005-0011,EQUIVALENT,Both identify freedom of association.
+VF-R2-EN-LU-006-0001,VF-R2-FR-LU-006-0001,EQUIVALENT,Both state that women and men are equal under Canadian law.
+VF-R2-EN-LU-006-0002,VF-R2-FR-LU-006-0002,SOURCE_DIFFERENCE,French expressly includes polygamy in the examples; English does not. Both are list-only.
+VF-R2-EN-LU-006-0003,VF-R2-FR-LU-006-0003,EQUIVALENT,Both state that people guilty of the listed crimes are severely punished under Canadian criminal laws.
+VF-R2-EN-LU-007-0001,VF-R2-FR-LU-007-0001,EQUIVALENT,"Both connect citizenship rights with responsibilities; the French fact’s excerpt omits the heading, which was visually confirmed on the page."
+VF-R2-EN-LU-007-0002,VF-R2-FR-LU-007-0002,EQUIVALENT,Both describe the rule of law and state that no person/group is above the law.
+VF-R2-EN-LU-007-0003,VF-R2-FR-LU-007-0005,EQUIVALENT,"Both cover federal, provincial/territorial and local elections."
+VF-R2-EN-LU-007-0004,VF-R2-FR-LU-007-0003,SOURCE_DIFFERENCE,"Same responsibility content, but EN is list-only while FR is standard-eligible."
+VF-R2-EN-LU-007-0005,VF-R2-FR-LU-007-0004,PARTIAL,"Both cover jury service when called; the English fact also includes impartial-jury significance, which is a separate French fact."
+VF-R2-EN-LU-007-0005,VF-R2-FR-LU-007-0008,PARTIAL,The French fact isolates the importance of impartial juries for the justice system.
+VF-R2-EN-LU-007-0006,VF-R2-FR-LU-007-0009,EQUIVALENT,Both describe unpaid community volunteering examples and their benefits.
+VF-R2-EN-LU-007-0007,VF-R2-FR-LU-007-0010,SOURCE_DIFFERENCE,"Both cover waste/pollution and natural, cultural and architectural heritage, but FR is manual-review-only while EN is standard-eligible."
+VF-R2-EN-LU-008-0001,VF-R2-FR-LU-008-0001,EQUIVALENT,Both state that military service is not compulsory in Canada.
+VF-R2-EN-LU-008-0002,VF-R2-FR-LU-008-0003,PARTIAL,"EN describes regular Forces branches and adjacent service options; FR isolates the part-time Reserves, Militia and Cadets list."
+VF-R2-EN-LU-008-0002,VF-R2-FR-LU-008-0002,SOURCE_DIFFERENCE,FR fact on regular Forces as a career choice is manual-review-only; EN combines this material in a list-eligible record.
+VF-R2-EN-LU-008-0003,VF-R2-FR-LU-008-0004,EQUIVALENT,Both identify the Coast Guard and community emergency services such as police and fire services.
+VF-R2-EN-LU-008-0004,VF-R2-FR-LU-008-0005,EQUIVALENT,Both link community protection with following the example of Canadians who made sacrifices.

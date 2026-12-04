@@ -1,0 +1,79 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-R2-EN-LU-003-0002,en,CH-01,LU-003,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-EN-2021-01,6,6,"PDF page 6, text block 14; Full same-page PDF text block(s): 5,14","6
+The citizenship test is usually a written test, but 
+it could be an interview. You will be tested on two 
+basic requirements for citizenship: 1) knowledge 
+of Canada and of the rights and responsibilities 
+of citizenship, and 2) adequate knowledge of 
+English or French. Adult applicants 55 years of age 
+and over do not need to write the citizenship test. 
+The Citizenship Regulations provide information 
+on how your ability to meet the knowledge of 
+Canada requirement is determined. Information 
+about this requirement can be found on page 64 
+of the study guide.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-EN-LU-003-0004,en,CH-01,LU-003,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-EN-2021-01,6,6,"PDF page 6, text block 15; Full same-page PDF text block(s): 15","All the citizenship test questions are based 
+on the subject areas noted in the Citizenship 
+Regulations, and all required information is 
+provided in this study guide.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-EN-LU-003-0005,en,CH-01,LU-003,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,NEITHER,SRC-EN-2021-01,6,6,"PDF page 6, text block 15; Full same-page PDF text block(s): 15","All the citizenship test questions are based 
+on the subject areas noted in the Citizenship 
+Regulations, and all required information is 
+provided in this study guide.",,,UNSUITABLE_QUESTION_FORMAT,META_ABOUT_SOURCE,The fact concerns study/preparation instructions or information about the study material rather than Canadian citizenship knowledge; no scored item was created.
+VF-R2-EN-LU-004-0001,en,CH-01,LU-004,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-EN-2021-01,7,7,"PDF page 7, text block 3; Full same-page PDF text block(s): 3","If you pass the test and meet all the other 
+requirements, you will receive a Notice to Appear 
+to Take the Oath of Citizenship. This document 
+tells you the date, time and place of your 
+citizenship ceremony.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-EN-LU-002-0001,en,CH-01,LU-002,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,NEITHER,SRC-EN-2021-01,6,6,"PDF page 6, text block 10; Full same-page PDF text block(s): 10","• Ask a friend or family member to help you 
+practise answering questions about Canada;",,,UNSUITABLE_QUESTION_FORMAT,META_ABOUT_SOURCE,The fact concerns study/preparation instructions or information about the study material rather than Canadian citizenship knowledge; no scored item was created.
+VF-R2-EN-LU-002-0002,en,CH-01,LU-002,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,NEITHER,SRC-EN-2021-01,6,6,"PDF page 6, text block 11; Full same-page PDF text block(s): 11","• Call a local school or school board, a college, 
+a community centre or a local organization 
+that provides services to immigrants and ask 
+for information on citizenship classes;",,,UNSUITABLE_QUESTION_FORMAT,META_ABOUT_SOURCE,The fact concerns study/preparation instructions or information about the study material rather than Canadian citizenship knowledge; no scored item was created.
+VF-R2-FR-LU-001-0001,fr,CH-01,LU-001,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,6,6,"PDF page 6, text block 0; Full same-page PDF text block(s): 0","Lorsque vous demandez la citoyenneté, des fonctionnaires examinent votre statut, vérifient si vous avez 
+le droit de présenter une demande et s’assurent que vous remplissez les exigences.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-FR-LU-003-0002,fr,CH-01,LU-003,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,6,6,"PDF page 6, text block 10; Full same-page PDF text block(s): 10,13","L’examen pour la citoyenneté est en général 
+un examen écrit, mais peut aussi se faire sous 
+forme d’entrevue. On évaluera si vous remplissez 
+deux critères fondamentaux d’attribution de la 
+citoyenneté, c’est-à-dire : 1) si vous connaissez 
+le Canada ainsi que les droits et responsabilités 
+liés à la citoyenneté; et 2) si vous connaissez 
+suffisamment le français ou l’anglais. Les 
+candidats adultes qui ont 55 ans ou plus n’ont pas 
+besoin de passer l’examen pour la citoyenneté. 
+Le Règlement sur la citoyenneté fournit de 
+l’information sur la façon dont votre capacité de 
+remplir le critère relatif aux connaissances sur le 
+Canada est évaluée. Vous pouvez trouver de plus 
+amples renseignements sur cette exigence à la 
+page 64 du guide d’étude.
+6",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-FR-LU-003-0004,fr,CH-01,LU-003,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,6,6,"PDF page 6, text block 11; Full same-page PDF text block(s): 11","Toutes les questions qui composent l’examen 
+pour la citoyenneté ont été formulées à partir 
+des thèmes abordés dans le Règlement sur 
+la citoyenneté, et tous les renseignements 
+nécessaires figurent dans le présent guide 
+d’étude.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-FR-LU-004-0001,fr,CH-01,LU-004,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,7,7,"PDF page 7, text block 2; Full same-page PDF text block(s): 2","Si vous réussissez à l’examen et répondez à 
+toutes les autres conditions, vous recevrez une 
+lettre intitulée « Avis de convocation – Pour 
+prêter le serment de citoyenneté ». Ce document 
+vous indiquera la date, l’heure et le lieu de la 
+cérémonie de citoyenneté.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-FR-LU-004-0003,fr,CH-01,LU-004,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,7,7,"Page imprimée 7, blocs de texte 3 à 6; les trois étapes exactes de la cérémonie.","Au cours de cette cérémonie :
+• vous prêterez le serment de citoyenneté;
+• vous signerez le formulaire de ce serment;
+• vous recevrez votre certificat de citoyenneté canadienne.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-FR-LU-002-0001,fr,CH-01,LU-002,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,6,6,"PDF page 6, text block 6; Full same-page PDF text block(s): 6","•
+demander à un ami ou à un membre de votre
+famille de vous poser des questions sur le
+Canada afin de préparer vos réponses;",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Excluded under the Release 2.1 manual-editorial-review-only classification.
+VF-R2-FR-LU-002-0002,fr,CH-01,LU-002,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,NEITHER,SRC-FR-2021-01,6,6,"PDF page 6, text block 7; Full same-page PDF text block(s): 7","•
+téléphoner à une école, à une commission
+scolaire, à un collège, à un centre
+communautaire ou à un organisme d’aide
+aux immigrants de votre localité afin de vous
+informer sur les cours de préparation à la
+citoyenneté offerts;",,,UNSUITABLE_QUESTION_FORMAT,META_ABOUT_SOURCE,The fact concerns study/preparation instructions or information about the study material rather than Canadian citizenship knowledge; no scored item was created.

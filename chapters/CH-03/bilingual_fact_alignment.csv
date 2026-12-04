@@ -1,0 +1,17 @@
+﻿bilingual_alignment_id,english_fact_id,french_fact_id,status,note
+CH03-FA-001,VF-R2-EN-LU-010-0009,VF-R2-FR-LU-010-0006,EQUIVALENT,Three founding peoples
+CH03-FA-002,VF-R2-EN-LU-010-0008,VF-R2-FR-LU-010-0008,EQUIVALENT,John Buchan statement associated with 1937 Canadian Club of Halifax
+CH03-FA-003,VF-R2-EN-LU-011-0003,VF-R2-FR-LU-011-0003,EQUIVALENT,Guide-era first-language population estimates
+CH03-FA-004,VF-R2-EN-LU-011-0004,VF-R2-FR-LU-011-0004,PARTIAL,Both cover Francophone geographic distribution; the English record also includes the officially bilingual province detail.
+CH03-FA-005,VF-R2-EN-LU-011-0006,VF-R2-FR-LU-011-0007,EQUIVALENT,Acadian identity and culture after the Great Upheaval
+CH03-FA-006,VF-R2-EN-LU-011-0011,VF-R2-FR-LU-011-0012,EQUIVALENT,Anglophones are generally called English Canadians / Canadiens anglais
+CH03-FA-007,VF-R2-EN-LU-012-0001,VF-R2-FR-LU-012-0001,EQUIVALENT,Newcomers from conflict-affected regions
+CH03-FA-008,VF-R2-EN-LU-012-0002,VF-R2-FR-LU-012-0002,EQUIVALENT,Experiences do not justify violent/extreme/hateful prejudices
+CH03-FA-009,VF-R2-EN-LU-013-0002,VF-R2-FR-LU-013-0002,PARTIAL,Both contain principal ethnic groups; the English fact combines the group list with the post-1970s immigration statement.
+CH03-FA-010,VF-R2.1-EN-LU-013-SPLIT-001,VF-R2.1-FR-LU-013-SPLIT-001,EQUIVALENT,Majority of Canadians born in Canada since the 1800s
+CH03-FA-011,VF-R2-EN-LU-013-0004,VF-R2-FR-LU-013-0006,EQUIVALENT,"Catholic affiliation largest, followed by Protestant churches"
+CH03-FA-012,VF-R2-EN-LU-013-0008,VF-R2-FR-LU-013-0011,EQUIVALENT,Diverse groups sharing Canadian identity form multicultural society
+CH03-FA-013,VF-R2.1-EN-LU-013-SPLIT-003,VF-R2.1-FR-LU-013-SPLIT-003,EQUIVALENT,Marjorie Turner-Bailey identified as an Olympian from Nova Scotia
+CH03-FA-014,VF-R2.1-EN-LU-013-SPLIT-004,VF-R2.1-FR-LU-013-SPLIT-004,EQUIVALENT,Marjorie Turner-Bailey ancestry
+CH03-FA-015,VF-R2.1-EN-LU-013-SPLIT-005,VF-R2.1-FR-LU-013-SPLIT-005,EQUIVALENT,Ancestors fled the United States to Canada in the 1780s
+CH03-FA-016,VF-R2.1-EN-LU-013-SPLIT-006,VF-R2.1-FR-LU-013-SPLIT-006,SOURCE_DIFFERENCE,The English caption states slavery remained legal in America until 1863; the French caption states it remained legal in Canada. French claim/evidence mismatch is excluded.

@@ -1,0 +1,30 @@
+{
+  "attribution_hits": [],
+  "layout_reference_hits": [],
+  "annotated_layout_domain_terms": [
+    {
+      "question_id": "EN-R3-Q0078",
+      "field": "explanation",
+      "text": "The rule of law means individuals and governments are regulated by laws rather than arbitrary actions, and no person or group is above the law.",
+      "annotation": "DOMAIN_TERM_FALSE_POSITIVE: “above the law” is a legal concept, not a page/layout reference."
+    },
+    {
+      "question_id": "EN-R3-Q0078",
+      "field": "option_A",
+      "text": "Individuals are regulated by laws, but governments may act arbitrarily and stand above the law.",
+      "annotation": "DOMAIN_TERM_FALSE_POSITIVE: “above the law” is a legal concept, not a page/layout reference."
+    },
+    {
+      "question_id": "EN-R3-Q0078",
+      "field": "option_B",
+      "text": "Individuals and governments are regulated by laws rather than arbitrary actions, and no person or group is above the law.",
+      "annotation": "DOMAIN_TERM_FALSE_POSITIVE: “above the law” is a legal concept, not a page/layout reference."
+    },
+    {
+      "question_id": "EN-R3-Q0078",
+      "field": "option_D",
+      "text": "A person or group may be above the law when exercising authority.",
+      "annotation": "DOMAIN_TERM_FALSE_POSITIVE: “above the law” is a legal concept, not a page/layout reference."
+    }
+  ]
+}

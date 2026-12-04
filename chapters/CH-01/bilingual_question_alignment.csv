@@ -1,0 +1,11 @@
+﻿en_question_id,fr_question_id,en_fact_id,fr_fact_id,alignment_status,note
+EN-R3-Q0062,FR-R3-Q0061,VF-R2-EN-LU-003-0001,VF-R2-FR-LU-003-0001,EQUIVALENT,Same test-format concept; stems and options authored independently.
+EN-R3-Q0063,FR-R3-Q0062,VF-R2-EN-LU-003-0003,VF-R2-FR-LU-003-0003,EQUIVALENT,"Same 55-and-over age threshold, with 2021 time anchors."
+EN-R3-Q0064,FR-R3-Q0063,VF-R2-EN-LU-004-0002,VF-R2-FR-LU-004-0002,EQUIVALENT,"Both test the date, time and place supplied for the citizenship ceremony."
+EN-R3-Q0065,FR-R3-Q0067,VF-R2-EN-LU-004-0004,VF-R2-FR-LU-004-0004,EQUIVALENT,Same next-steps notification after an unsuccessful test; EN uses MCQ and FR uses true/false.
+EN-R3-Q0066,FR-R3-Q0065,VF-R2-EN-LU-002-0003,VF-R2-FR-LU-002-0003,EQUIVALENT,Same 2021 language-class offer; language-specific option phrasing is independent.
+EN-R3-Q0067,FR-R3-Q0066,VF-R2-EN-LU-001-0002,VF-R2-FR-LU-001-0002,PARTIALLY_EQUIVALENT,EN says an application may take several months; FR says it will take several months. The modal difference is preserved.
+EN-R3-Q0069,FR-R3-Q0068,VF-R2-EN-LU-004-0005,VF-R2-FR-LU-004-0005,EQUIVALENT,"Both preserve encouragement, not obligation, regarding family and friends at the ceremony."
+EN-R3-Q0061,,VF-R2-EN-LU-001-0001,VF-R2-FR-LU-001-0001,EN_ONLY,French counterpart is manual-review-only and cannot be used for a scored question.
+EN-R3-Q0068,,VF-R2-EN-LU-004-0003,VF-R2-FR-LU-004-0003,EN_ONLY,French ceremony-action counterpart is manual-review-only.
+,FR-R3-Q0064,,VF-R2-FR-LU-001-0003,FR_ONLY,French has a separate eligible address-maintenance fact; no equivalent separate English fact ID exists.

@@ -1,0 +1,250 @@
+{
+  "batch_id": "CH-01",
+  "chapter_id": "CH-01",
+  "release": "CCKB-RELEASE-3-DRAFT",
+  "created_date": "2026-12-03",
+  "input_release": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "counts": {
+    "verified_facts": 30,
+    "eligible_en": 12,
+    "eligible_fr": 9,
+    "manual_review_en": 3,
+    "manual_review_fr": 6,
+    "questions_en": 9,
+    "questions_fr": 8,
+    "questions_total": 17,
+    "mcq_en": 6,
+    "tf_en": 3,
+    "mcq_fr": 5,
+    "tf_fr": 3,
+    "generated_facts": 17,
+    "meta_excluded_eligible_facts": 4,
+    "option_ledger_rows": 44,
+    "distractor_rows": 33,
+    "tested_facts": 17
+  },
+  "editorial_status": "DRAFT_REQUIRES_NEXT_REVIEW",
+  "critic_status": "DEFERRED_BY_USER_TO_NEXT_REVIEW_PHASE",
+  "human_review": "NOT_PERFORMED",
+  "validation": {
+    "batch_id": "CH-01",
+    "status": "STRUCTURAL_AND_SOURCE_TRACEABILITY_CHECKS_PASSED; SEMANTIC_CRITIC_DEFERRED",
+    "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+    "source_pdf_ids": {
+      "en": "SRC-EN-2021-01",
+      "fr": "SRC-FR-2021-01"
+    },
+    "facts": {
+      "en_total": 15,
+      "fr_total": 15,
+      "en_eligible": 12,
+      "fr_eligible": 9,
+      "en_manual": 3,
+      "fr_manual": 6,
+      "all_fact_dispositions_present": true
+    },
+    "questions": {
+      "en": {
+        "total": 9,
+        "mcq": 6,
+        "true_false": 3,
+        "mcq_pct": 66.67,
+        "correct_option_positions": {
+          "C": 1,
+          "A": 2,
+          "B": 2,
+          "D": 1
+        },
+        "tf_answers": {
+          "TRUE": 2,
+          "FALSE": 1
+        },
+        "represented_facts": 9,
+        "tf_balance_difference": 1,
+        "position_balance_acceptance": "SMALL_CHAPTER_BATCH; GLOBAL_BALANCE_CHECK_REQUIRED"
+      },
+      "fr": {
+        "total": 8,
+        "mcq": 5,
+        "true_false": 3,
+        "mcq_pct": 62.5,
+        "correct_option_positions": {
+          "A": 1,
+          "B": 1,
+          "C": 2,
+          "D": 1
+        },
+        "tf_answers": {
+          "TRUE": 2,
+          "FALSE": 1
+        },
+        "represented_facts": 8,
+        "tf_balance_difference": 1,
+        "position_balance_acceptance": "SMALL_CHAPTER_BATCH; GLOBAL_BALANCE_CHECK_REQUIRED"
+      }
+    },
+    "checks": {
+      "input_archive_sha256": "PASS",
+      "zip_integrity": "PASS",
+      "chapter_inventory_reconciled": "PASS",
+      "source_evidence_excerpt_match": "PASS",
+      "page_provenance_present": "PASS",
+      "manual_review_fact_exclusion": "PASS",
+      "eligibility_categories_respected": "PASS",
+      "question_ids_unique": "PASS",
+      "mcq_four_options_and_one_key": "PASS",
+      "tf_one_answer_and_false_corrections": "PASS",
+      "distractor_ledger_complete": "PASS",
+      "distractor_fact_ids_existing_and_nonmanual": "PASS",
+      "candidate_attribution_scan": "PASS",
+      "candidate_layout_reference_scan": "PASS",
+      "learner_export_whitelist": "PASS",
+      "fact_disposition_coverage": "PASS",
+      "independent_semantic_critic": "DEFERRED",
+      "blind_solve": "DEFERRED",
+      "human_language_review": "NOT_PERFORMED"
+    },
+    "deferred": {
+      "independent_critic": "DEFERRED_BY_USER",
+      "blind_solve": "DEFERRED_BY_USER",
+      "human_editorial_review": "NOT_PERFORMED"
+    },
+    "age_threshold_collision_search": {
+      "en": {
+        "test_exemption_attribute": [
+          "VF-R2-EN-LU-003-0003"
+        ],
+        "separate_language_attribute": [
+          "VF-R2.1-EN-LU-057-SPLIT-002"
+        ]
+      },
+      "fr": {
+        "test_exemption_attribute": [
+          "VF-R2-FR-LU-003-0003"
+        ],
+        "separate_language_attribute": [
+          "VF-R2.1-FR-LU-057-SPLIT-002"
+        ]
+      }
+    },
+    "notes": [
+      "Chapter 01 facts authored from language-specific exact evidence excerpts, source blocks and inspected PDF pages 6-7.",
+      "Four eligible records about study-preparation instructions/material usage were excluded as META_ABOUT_SOURCE: 3 EN and 1 FR.",
+      "The EN application-screening list fact is scored; the French counterpart is manual-review-only and is not scored.",
+      "English and French processing-duration claims differ in modality (may vs will); question pair is PARTIALLY_EQUIVALENT.",
+      "The source-era 2021 age threshold, duration and free-class offer are time-anchored in candidate-facing stems."
+    ]
+  },
+  "files": [
+    {
+      "path": "answer_key_en.jsonl",
+      "bytes": 3276,
+      "sha256": "15e1ce54d7b2d6ee8fff92a6175a2ad656badd1148991665b183554c628c1245"
+    },
+    {
+      "path": "answer_key_fr.jsonl",
+      "bytes": 2908,
+      "sha256": "10e856c5b25e7d692404077d6470e24bbd22a779b1e290d9fa1e6c654cdb6d32"
+    },
+    {
+      "path": "batch_question_bank_en.jsonl",
+      "bytes": 33033,
+      "sha256": "00a41ec12bf4445d8dbae7f29ec28ec94172503f7008681eb00b8d771061d9ee"
+    },
+    {
+      "path": "batch_question_bank_fr.jsonl",
+      "bytes": 29296,
+      "sha256": "8102cf1e272089ae4000166d57c066752b0ada6bd2ab9260828a77ca9151e234"
+    },
+    {
+      "path": "batch_validation_report.json",
+      "bytes": 3377,
+      "sha256": "070d7dadbe09aa07c9d99c5a54a8f94819d70827035b94447b794e80f82eb36f"
+    },
+    {
+      "path": "bilingual_fact_alignment.csv",
+      "bytes": 2637,
+      "sha256": "ac7092bae382bed1a3d9b18d9e415422e4a2ea0689bd1612970991010ff84e01"
+    },
+    {
+      "path": "bilingual_question_alignment.csv",
+      "bytes": 1641,
+      "sha256": "c2539e513ac3d33adfb760568454de4bfb8306e79979f6212e14aa7df38ced20"
+    },
+    {
+      "path": "chapter_batch_report.md",
+      "bytes": 3068,
+      "sha256": "8abfd966fe8f63bdc35631685442a0141f7470f2ae1939a3ba32a67e78a4383c"
+    },
+    {
+      "path": "distractor_evidence_ledger.csv",
+      "bytes": 19060,
+      "sha256": "c3521553452c0313f9fc051cedbb2a63167f0787dcd7da2da180dff74eb3e1b0"
+    },
+    {
+      "path": "excluded_facts.csv",
+      "bytes": 8319,
+      "sha256": "01fa24056645593a82250f151e7fb00b32f9a338a68b7e3c9725219771a49a84"
+    },
+    {
+      "path": "fact_question_coverage.csv",
+      "bytes": 16814,
+      "sha256": "56f5b9a471ea6cb05d6e4298ed57806c9d4c71dfc8d611ccb3f6c293834748fa"
+    },
+    {
+      "path": "format_allocation.csv",
+      "bytes": 6932,
+      "sha256": "0f20cf54e909774067cd9ee74090d3d8f2720c9b22fa50da8244ba1d0ba17086"
+    },
+    {
+      "path": "learner_export_en.jsonl",
+      "bytes": 3356,
+      "sha256": "c6b0c1b4e48541050bc38b1464ce2bf0a671c79a855065282dc59a0c2a27f376"
+    },
+    {
+      "path": "learner_export_fr.jsonl",
+      "bytes": 3052,
+      "sha256": "3be0067d7ec00c8677d66fb6680fa556987761cc6e7545c4c7d0ed91fba5e7f2"
+    },
+    {
+      "path": "question_fact_links.csv",
+      "bytes": 3195,
+      "sha256": "bd16a6d89aacc0c51abbb6941dc086422386bd2b861b2d2246ee2b1a096ec786"
+    },
+    {
+      "path": "question_review_register.csv",
+      "bytes": 3973,
+      "sha256": "54d90349c19a4c581c39fd16168957de2ae193024312a7cc69b5d0097c06c727"
+    },
+    {
+      "path": "revision_history.jsonl",
+      "bytes": 2584,
+      "sha256": "3aeb58dec49ac62c41ccc37d4352ad4065cbe856dcefbc37e5af22e5080ca694"
+    },
+    {
+      "path": "run_output.json",
+      "bytes": 3773,
+      "sha256": "e82c7a4fa34ac82e8001d7e5fa9b6c6e32dd0cdde878220490db2e11b11f9e91"
+    }
+  ],
+  "file_count_excluding_batch_manifest": 18,
+  "question_bank_extract": {
+    "role": "NON_AUTHORITATIVE_BATCH_SCOPED_EXTRACT",
+    "lesson_scope": [
+      "LU-001",
+      "LU-002",
+      "LU-003",
+      "LU-004"
+    ],
+    "derived_from": [
+      "../../cumulative_master/master_question_bank_en.jsonl",
+      "../../cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "files": {
+      "en": "batch_question_bank_en.jsonl",
+      "fr": "batch_question_bank_fr.jsonl"
+    },
+    "authority_note": "The only authoritative cumulative banks are cumulative_master/master_question_bank_en.jsonl and cumulative_master/master_question_bank_fr.jsonl."
+  }
+}

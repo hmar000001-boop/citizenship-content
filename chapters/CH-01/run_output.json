@@ -1,0 +1,116 @@
+{
+  "batch_dir": "/mnt/data/_r3v2_authoring/out/batches/CH-01",
+  "questions_en": 9,
+  "questions_fr": 8,
+  "coverage_generated": 17,
+  "coverage_eligible": 21,
+  "validation": {
+    "batch_id": "CH-01",
+    "status": "STRUCTURAL_AND_SOURCE_TRACEABILITY_CHECKS_PASSED; SEMANTIC_CRITIC_DEFERRED",
+    "source_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+    "source_pdf_ids": {
+      "en": "SRC-EN-2021-01",
+      "fr": "SRC-FR-2021-01"
+    },
+    "facts": {
+      "en_total": 15,
+      "fr_total": 15,
+      "en_eligible": 12,
+      "fr_eligible": 9,
+      "en_manual": 3,
+      "fr_manual": 6,
+      "all_fact_dispositions_present": true
+    },
+    "questions": {
+      "en": {
+        "total": 9,
+        "mcq": 6,
+        "true_false": 3,
+        "mcq_pct": 66.67,
+        "correct_option_positions": {
+          "C": 1,
+          "A": 2,
+          "B": 2,
+          "D": 1
+        },
+        "tf_answers": {
+          "TRUE": 2,
+          "FALSE": 1
+        },
+        "represented_facts": 9,
+        "tf_balance_difference": 1,
+        "position_balance_acceptance": "SMALL_CHAPTER_BATCH; GLOBAL_BALANCE_CHECK_REQUIRED"
+      },
+      "fr": {
+        "total": 8,
+        "mcq": 5,
+        "true_false": 3,
+        "mcq_pct": 62.5,
+        "correct_option_positions": {
+          "A": 1,
+          "B": 1,
+          "C": 2,
+          "D": 1
+        },
+        "tf_answers": {
+          "TRUE": 2,
+          "FALSE": 1
+        },
+        "represented_facts": 8,
+        "tf_balance_difference": 1,
+        "position_balance_acceptance": "SMALL_CHAPTER_BATCH; GLOBAL_BALANCE_CHECK_REQUIRED"
+      }
+    },
+    "checks": {
+      "input_archive_sha256": "PASS",
+      "zip_integrity": "PASS",
+      "chapter_inventory_reconciled": "PASS",
+      "source_evidence_excerpt_match": "PASS",
+      "page_provenance_present": "PASS",
+      "manual_review_fact_exclusion": "PASS",
+      "eligibility_categories_respected": "PASS",
+      "question_ids_unique": "PASS",
+      "mcq_four_options_and_one_key": "PASS",
+      "tf_one_answer_and_false_corrections": "PASS",
+      "distractor_ledger_complete": "PASS",
+      "distractor_fact_ids_existing_and_nonmanual": "PASS",
+      "candidate_attribution_scan": "PASS",
+      "candidate_layout_reference_scan": "PASS",
+      "learner_export_whitelist": "PASS",
+      "fact_disposition_coverage": "PASS",
+      "independent_semantic_critic": "DEFERRED",
+      "blind_solve": "DEFERRED",
+      "human_language_review": "NOT_PERFORMED"
+    },
+    "deferred": {
+      "independent_critic": "DEFERRED_BY_USER",
+      "blind_solve": "DEFERRED_BY_USER",
+      "human_editorial_review": "NOT_PERFORMED"
+    },
+    "age_threshold_collision_search": {
+      "en": {
+        "test_exemption_attribute": [
+          "VF-R2-EN-LU-003-0003"
+        ],
+        "separate_language_attribute": [
+          "VF-R2.1-EN-LU-057-SPLIT-002"
+        ]
+      },
+      "fr": {
+        "test_exemption_attribute": [
+          "VF-R2-FR-LU-003-0003"
+        ],
+        "separate_language_attribute": [
+          "VF-R2.1-FR-LU-057-SPLIT-002"
+        ]
+      }
+    },
+    "notes": [
+      "Chapter 01 facts authored from language-specific exact evidence excerpts, source blocks and inspected PDF pages 6-7.",
+      "Four eligible records about study-preparation instructions/material usage were excluded as META_ABOUT_SOURCE: 3 EN and 1 FR.",
+      "The EN application-screening list fact is scored; the French counterpart is manual-review-only and is not scored.",
+      "English and French processing-duration claims differ in modality (may vs will); question pair is PARTIALLY_EQUIVALENT.",
+      "The source-era 2021 age threshold, duration and free-class offer are time-anchored in candidate-facing stems."
+    ]
+  }
+}

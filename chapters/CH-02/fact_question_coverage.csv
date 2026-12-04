@@ -1,0 +1,279 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-R2-EN-LU-005-0001,en,CH-02,LU-005,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,8,8,"PDF page 8, text block 0; Full same-page PDF text block(s): 0","Canadian citizens have rights and responsibilities. These come to us from our history, are secured by 
+Canadian law, and reflect our shared traditions, identity and values.",EN-R3-Q0070,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0002,en,CH-02,LU-005,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,8,8,"PDF page 8, text block 1; Full same-page PDF text block(s): 1","Canadian law has several sources, including laws passed by Parliament and the provincial legislatures, 
+English common law, the civil code of France and the unwritten constitution that we have inherited from 
+Great Britain.",EN-R3-Q0071,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0003,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,"PDF page 8, text block 4; Full same-page PDF text block(s): 3,4","8
+Together, these secure for Canadians an 800-
+year old tradition of ordered liberty, which dates 
+back to the signing of Magna Carta in 1215 in 
+England (also known as the Great Charter of 
+Freedoms), including:",EN-R3-Q0003,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0004,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,"PDF page 8, PDF text block 5; PDF text block 6; PDF text block 7; PDF text block 8; Full same-page PDF text block(s): 5,6,7,8","• Freedom of conscience and religion;
+• Freedom of thought, belief, opinion and 
+expression, including freedom of speech and 
+of the press;
+• Freedom of peaceful assembly; and
+• Freedom of association.",EN-R3-Q0072,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0005,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,"PDF page 8, text block 6; Full same-page PDF text block(s): 6","• Freedom of thought, belief, opinion and 
+expression, including freedom of speech and 
+of the press;",EN-R3-Q0073,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0006,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,"PDF page 8, text block 9; Full same-page PDF text block(s): 9","Habeas corpus, the right to challenge unlawful 
+detention by the state, comes from English 
+common law.",EN-R3-Q0008,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0007,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,"PDF page 8, text block 10; Full same-page PDF text block(s): 3,10","8
+The Constitution of Canada was amended in 
+1982 to entrench the Canadian Charter of Rights 
+and Freedoms, which begins with the words,",EN-R3-Q0010,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0008,en,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-EN-2021-01,8,8,"PDF page 8, text block 11; Full same-page PDF text block(s): 11","“Whereas Canada is founded upon principles 
+that recognize the supremacy of God and the rule 
+of law.” This phrase underlines the importance of 
+religious traditions to Canadian society and the 
+dignity and worth of the human person.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-EN-LU-005-0009,en,CH-02,LU-005,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,8,8,"PDF page 8, text block 15; Full same-page PDF text block(s): 15","• Official Language Rights and Minority 
+Language Educational Rights — French and 
+English have equal status in Parliament and 
+throughout the government.",EN-R3-Q0074,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0010,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,Direct PDF text-block review; PDF text block 7; Full same-page PDF text block(s): 7,• Freedom of peaceful assembly; and,EN-R3-Q0075,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-005-0011,en,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,8,8,Direct PDF text-block review; PDF text block 8; Full same-page PDF text block(s): 8,• Freedom of association.,EN-R3-Q0087,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-006-0001,en,CH-02,LU-006,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 4; Full same-page PDF text block(s): 4","In Canada, men and women are equal under the law. Canada’s openness and generosity do not extend 
+to barbaric cultural practices that tolerate spousal abuse, “honour killings,” female genital mutilation, 
+forced marriage or other gender-based violence. Those guilty of these crimes are severely punished under 
+Canada’s criminal laws.",EN-R3-Q0013,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-006-0002,en,CH-02,LU-006,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,9,9,"PDF page 9, text block 4; Full same-page PDF text block(s): 4","In Canada, men and women are equal under the law. Canada’s openness and generosity do not extend 
+to barbaric cultural practices that tolerate spousal abuse, “honour killings,” female genital mutilation, 
+forced marriage or other gender-based violence. Those guilty of these crimes are severely punished under 
+Canada’s criminal laws.",EN-R3-Q0076,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-006-0003,en,CH-02,LU-006,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 4; Full same-page PDF text block(s): 4","In Canada, men and women are equal under the law. Canada’s openness and generosity do not extend 
+to barbaric cultural practices that tolerate spousal abuse, “honour killings,” female genital mutilation, 
+forced marriage or other gender-based violence. Those guilty of these crimes are severely punished under 
+Canada’s criminal laws.",EN-R3-Q0077,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0001,en,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 6; Full same-page PDF text block(s): 6","In Canada, rights come with responsibilities. 
+These include:",EN-R3-Q0088,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0002,en,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, PDF text block 7; PDF text block 8; PDF text block 9; PDF text block 10; PDF text block 11; PDF text block 12; Full same-page PDF text block(s): 7,8,9,10,11,12","•
+Obeying the law — One of Canada’s founding
+principles is the rule of law. Individuals and
+governments are regulated by laws and not by
+arbitrary actions. No person or group is above 
+the law.
+•
+Taking responsibility for oneself and one’s
+family — Getting a job, taking care of one’s
+family and working hard in keeping with one’s 
+abilities are important Canadian values. Work 
+contributes to personal dignity and self-
+respect, and to Canada’s prosperity.
+•
+Serving on a jury — When called to do so, you 
+are legally required to serve. Serving on a jury is a
+privilege that makes the justice system work as it 
+depends on impartial juries made up of citizens.
+•
+Voting in elections — The right to vote comes
+with a responsibility to vote in federal,
+provincial or territorial and local elections.
+•
+Helping others in the community — Millions
+of volunteers freely donate their time to help
+others without pay—helping people in need,
+assisting at your child’s school, volunteering
+at a food bank or other charity, or encouraging 
+newcomers to integrate. Volunteering is an
+excellent way to gain useful skills and develop
+friends and contacts.
+•
+Protecting and enjoying our heritage and
+environment — Every citizen has a role to
+play in avoiding waste and pollution while
+protecting Canada’s natural, cultural and
+architectural heritage for future generations.",EN-R3-Q0078,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0003,en,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 10; Full same-page PDF text block(s): 10","•
+Voting in elections — The right to vote comes
+with a responsibility to vote in federal,
+provincial or territorial and local elections.",EN-R3-Q0079,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0004,en,CH-02,LU-007,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,9,9,"PDF page 9, text block 8; Full same-page PDF text block(s): 8","•
+Taking responsibility for oneself and one’s
+family — Getting a job, taking care of one’s
+family and working hard in keeping with one’s 
+abilities are important Canadian values. Work 
+contributes to personal dignity and self-
+respect, and to Canada’s prosperity.",EN-R3-Q0080,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0005,en,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 9; Full same-page PDF text block(s): 9","•
+Serving on a jury — When called to do so, you 
+are legally required to serve. Serving on a jury is a
+privilege that makes the justice system work as it 
+depends on impartial juries made up of citizens.",EN-R3-Q0086,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0006,en,CH-02,LU-007,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,9,9,"PDF page 9, text block 11; Full same-page PDF text block(s): 11","•
+Helping others in the community — Millions
+of volunteers freely donate their time to help
+others without pay—helping people in need,
+assisting at your child’s school, volunteering
+at a food bank or other charity, or encouraging 
+newcomers to integrate. Volunteering is an
+excellent way to gain useful skills and develop
+friends and contacts.",EN-R3-Q0081,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-007-0007,en,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 12; Full same-page PDF text block(s): 12","•
+Protecting and enjoying our heritage and
+environment — Every citizen has a role to
+play in avoiding waste and pollution while
+protecting Canada’s natural, cultural and
+architectural heritage for future generations.",EN-R3-Q0082,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-008-0001,en,CH-02,LU-008,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 1; Full same-page PDF text block(s): 1","There is no compulsory military service in Canada. However, serving in the regular Canadian Forces 
+(navy, army and air force) is a noble way to contribute to Canada and an excellent career choice 
+(www.forces.ca). You can serve in your local part-time navy, militia and air reserves and gain valuable 
+experience, skills and contacts. Young people can learn discipline, responsibility and skills by getting 
+involved in the cadets (www.cadets.ca).",EN-R3-Q0018,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-EN-LU-008-0002,en,CH-02,LU-008,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-EN-2021-01,9,9,"PDF page 9, text block 1; Full same-page PDF text block(s): 1","There is no compulsory military service in Canada. However, serving in the regular Canadian Forces 
+(navy, army and air force) is a noble way to contribute to Canada and an excellent career choice 
+(www.forces.ca). You can serve in your local part-time navy, militia and air reserves and gain valuable 
+experience, skills and contacts. Young people can learn discipline, responsibility and skills by getting 
+involved in the cadets (www.cadets.ca).",EN-R3-Q0083,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-008-0003,en,CH-02,LU-008,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 2; Full same-page PDF text block(s): 2","You may also serve in the Coast Guard or emergency services in your community such as a police force or 
+fire department. By helping to protect your community, you follow in the footsteps of Canadians before 
+you who made sacrifices in the service of our country.",EN-R3-Q0084,MCQ,QUESTION_GENERATED,,
+VF-R2-EN-LU-008-0004,en,CH-02,LU-008,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-EN-2021-01,9,9,"PDF page 9, text block 2; Full same-page PDF text block(s): 2","You may also serve in the Coast Guard or emergency services in your community such as a police force or 
+fire department. By helping to protect your community, you follow in the footsteps of Canadians before 
+you who made sacrifices in the service of our country.",EN-R3-Q0085,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0001,fr,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,8,8,"PDF page 8, text block 0; Full same-page PDF text block(s): 0","Tous les citoyens canadiens ont des droits et des responsabilités, qui nous viennent de notre passé, qui sont 
+garantis par le droit canadien et qui reflètent nos traditions, notre identité et nos valeurs communes.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-005-0002,fr,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,8,8,"PDF page 8, text block 1; Full same-page PDF text block(s): 1","Les règles juridiques du Canada proviennent entre autres des lois adoptées par le Parlement du Canada 
+et les assemblées législatives provinciales, de la common law, du code civil de la France et de la tradition 
+constitutionnelle héritée de la Grande-Bretagne.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-005-0003,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,"PDF page 8, text block 4; Full same-page PDF text block(s): 3,4","8
+Ensemble, ces règles préservent pour les Canadiens 
+une tradition de liberté ordonnée vieille de 800 
+ans, qui remonte à 1215, année de la signature de 
+la Magna Carta (aussi appelée Grande Charte des 
+libertés) en Angleterre, et qui comprend :",FR-R3-Q0003,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0004,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,"PDF page 8, text block 6; Full same-page PDF text block(s): 6","• la liberté de pensée, de croyance, d’opinion et",FR-R3-Q0069,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0005,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,"PDF page 8, text block 10; Full same-page PDF text block(s): 10","L’habeas corpus, ou droit de contester une 
+détention illégale par l’État, est emprunté à la 
+common law britannique.",FR-R3-Q0008,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0006,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,"PDF page 8, text block 11; Full same-page PDF text block(s): 3,11","8
+La Constitution du Canada a été modifiée en 1982 
+afin d’inclure la Charte canadienne des droits et 
+libertés, dont le libellé commence ainsi : « Attendu 
+que le Canada est fondé sur des principes qui",FR-R3-Q0010,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0007,fr,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,8,8,"PDF page 8, text block 12; Full same-page PDF text block(s): 12","reconnaissent la suprématie de Dieu et la primauté 
+du droit ». Ces mots soulignent l’importance des 
+traditions religieuses pour la société canadienne 
+ainsi que la dignité et la valeur de l’être humain.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-005-0008,fr,CH-02,LU-005,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-FR-2021-01,8,8,"PDF page 8, text block 16; Full same-page PDF text block(s): 16","• Les droits relatifs aux langues officielles et les
+droits à l’instruction dans la langue de la minorité 
+– Le français et l’anglais ont un statut égal au
+Parlement et dans l’ensemble du gouvernement.",FR-R3-Q0070,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0009,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,Direct PDF text-block review; PDF text block 5; Full same-page PDF text block(s): 5,• la liberté de conscience et de religion;,FR-R3-Q0071,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0010,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,Direct PDF text-block review; PDF text block 8; Full same-page PDF text block(s): 8,• la liberté de réunion pacifique;,FR-R3-Q0072,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-005-0011,fr,CH-02,LU-005,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,8,8,Direct PDF text-block review; PDF text block 9; Full same-page PDF text block(s): 9,• la liberté d’association.,FR-R3-Q0073,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-006-0001,fr,CH-02,LU-006,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 4; Full same-page PDF text block(s): 4","Au Canada, les hommes et les femmes sont égaux devant la loi. L’ouverture et la générosité du Canada excluent 
+les pratiques culturelles barbares qui tolèrent la violence conjugale, les « meurtres d’honneur », la mutilation 
+sexuelle des femmes, les mariages forcés, la polygamie ou d’autres actes de violence fondée sur le sexe. Les 
+personnes coupables de tels crimes sont sévèrement punies en vertu des lois pénales du Canada.",FR-R3-Q0013,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-006-0002,fr,CH-02,LU-006,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-FR-2021-01,9,9,"PDF page 9, text block 4; Full same-page PDF text block(s): 4","Au Canada, les hommes et les femmes sont égaux devant la loi. L’ouverture et la générosité du Canada excluent 
+les pratiques culturelles barbares qui tolèrent la violence conjugale, les « meurtres d’honneur », la mutilation 
+sexuelle des femmes, les mariages forcés, la polygamie ou d’autres actes de violence fondée sur le sexe. Les 
+personnes coupables de tels crimes sont sévèrement punies en vertu des lois pénales du Canada.",FR-R3-Q0074,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-006-0003,fr,CH-02,LU-006,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 4; Full same-page PDF text block(s): 4","Au Canada, les hommes et les femmes sont égaux devant la loi. L’ouverture et la générosité du Canada excluent 
+les pratiques culturelles barbares qui tolèrent la violence conjugale, les « meurtres d’honneur », la mutilation 
+sexuelle des femmes, les mariages forcés, la polygamie ou d’autres actes de violence fondée sur le sexe. Les 
+personnes coupables de tels crimes sont sévèrement punies en vertu des lois pénales du Canada.",FR-R3-Q0075,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0001,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, PDF text block 14; PDF text block 16; Full same-page PDF text block(s): 14,16","• Voter aux élections – Voter est non seulement 
+un droit, mais aussi une responsabilité 
+que vous exercez en votant aux élections 
+fédérales, 
+provinciales 
+ou 
+territoriales, 
+et locales.
+• Protéger notre patrimoine et notre environnement 
+– Tous les citoyens ont la responsabilité d’éviter le 
+gaspillage et la pollution, ainsi que de protéger le 
+patrimoine naturel, culturel et architectural du pays 
+pour les générations à venir.",FR-R3-Q0076,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0002,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 11; Full same-page PDF text block(s): 11","• Respecter les lois – L’un des principes fondateurs 
+du Canada est la primauté du droit. Les individus et 
+les gouvernements sont régis par des lois et non par 
+des mesures arbitraires. Aucune personne ni aucun 
+groupe n’est au-dessus des lois.",FR-R3-Q0077,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0003,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 12; Full same-page PDF text block(s): 12","• Répondre à ses propres besoins et à ceux de sa 
+famille – Il est important pour les Canadiens d’avoir 
+un emploi, de prendre soin de leur famille et de 
+mettre leurs habiletés à contribution. En travaillant 
+fort, les Canadiens obtiennent un sentiment de 
+dignité personnelle et d’estime de soi, en plus de 
+contribuer à la prospérité du Canada.",FR-R3-Q0078,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0004,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 13; Full same-page PDF text block(s): 13","• Faire partie d’un jury – Lorsqu’on vous le demande, 
+la loi vous oblige à le faire. Être membre d’un jury 
+est un privilège et la participation des citoyens 
+à des jurys impartiaux est essentielle au bon 
+fonctionnement du système judiciaire.",FR-R3-Q0085,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0005,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 14; Full same-page PDF text block(s): 14","• Voter aux élections – Voter est non seulement 
+un droit, mais aussi une responsabilité 
+que vous exercez en votant aux élections 
+fédérales, 
+provinciales 
+ou 
+territoriales, 
+et locales.",FR-R3-Q0079,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0006,fr,CH-02,LU-007,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,9,9,"PDF page 9, text block 12; Full same-page PDF text block(s): 12","• Répondre à ses propres besoins et à ceux de sa 
+famille – Il est important pour les Canadiens d’avoir 
+un emploi, de prendre soin de leur famille et de 
+mettre leurs habiletés à contribution. En travaillant 
+fort, les Canadiens obtiennent un sentiment de 
+dignité personnelle et d’estime de soi, en plus de 
+contribuer à la prospérité du Canada.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-007-0007,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 12; Full same-page PDF text block(s): 12","• Répondre à ses propres besoins et à ceux de sa 
+famille – Il est important pour les Canadiens d’avoir 
+un emploi, de prendre soin de leur famille et de 
+mettre leurs habiletés à contribution. En travaillant 
+fort, les Canadiens obtiennent un sentiment de 
+dignité personnelle et d’estime de soi, en plus de 
+contribuer à la prospérité du Canada.",FR-R3-Q0080,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0008,fr,CH-02,LU-007,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 13; Full same-page PDF text block(s): 13","• Faire partie d’un jury – Lorsqu’on vous le demande, 
+la loi vous oblige à le faire. Être membre d’un jury 
+est un privilège et la participation des citoyens 
+à des jurys impartiaux est essentielle au bon 
+fonctionnement du système judiciaire.",FR-R3-Q0086,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0009,fr,CH-02,LU-007,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-FR-2021-01,9,9,"PDF page 9, text block 15; Full same-page PDF text block(s): 15","• Offrir de l’aide aux membres de la communauté – 
+Des millions de bénévoles donnent de leur temps 
+aux autres sans être payés pour ce faire, que ce soit 
+en aidant des personnes dans le besoin, en prêtant 
+main-forte à l’école de leur enfant, en travaillant 
+dans une banque d’alimentation ou un autre 
+organisme de bienfaisance, ou en encourageant les 
+nouveaux arrivants à s’intégrer. Le bénévolat est un 
+excellent moyen d’acquérir des compétences utiles 
+et de se faire des amis et des relations.",FR-R3-Q0081,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-007-0010,fr,CH-02,LU-007,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,9,9,"PDF page 9, text block 16; Full same-page PDF text block(s): 16","• Protéger notre patrimoine et notre environnement 
+– Tous les citoyens ont la responsabilité d’éviter le 
+gaspillage et la pollution, ainsi que de protéger le 
+patrimoine naturel, culturel et architectural du pays 
+pour les générations à venir.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-008-0001,fr,CH-02,LU-008,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,T/F_SUPPORTED; MCQ_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 1; Full same-page PDF text block(s): 1","Le Canada n’impose pas le service militaire obligatoire. Toutefois, travailler dans les Forces canadiennes 
+(la Marine, l’Armée de terre et la Force aérienne) est une noble façon d’apporter sa contribution au Canada 
+et un excellent choix de carrière (www.forces.ca). Vous pouvez également travailler à temps partiel 
+dans la Réserve navale ou aérienne ou encore dans la Milice de votre localité, et acquérir une expérience 
+et des compétences utiles tout en élargissant votre réseau de connaissances. Les jeunes peuvent 
+acquérir une discipline, le sens des responsabilités et des compétences en s’engageant dans les Cadets 
+(www.cadets.ca).",FR-R3-Q0018,TRUE_FALSE,QUESTION_GENERATED,,
+VF-R2-FR-LU-008-0002,fr,CH-02,LU-008,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,9,9,"PDF page 9, text block 1; Full same-page PDF text block(s): 1","Le Canada n’impose pas le service militaire obligatoire. Toutefois, travailler dans les Forces canadiennes 
+(la Marine, l’Armée de terre et la Force aérienne) est une noble façon d’apporter sa contribution au Canada 
+et un excellent choix de carrière (www.forces.ca). Vous pouvez également travailler à temps partiel 
+dans la Réserve navale ou aérienne ou encore dans la Milice de votre localité, et acquérir une expérience 
+et des compétences utiles tout en élargissant votre réseau de connaissances. Les jeunes peuvent 
+acquérir une discipline, le sens des responsabilités et des compétences en s’engageant dans les Cadets 
+(www.cadets.ca).",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-008-0003,fr,CH-02,LU-008,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,MCQ_ONLY,SRC-FR-2021-01,9,9,"PDF page 9, text block 1; Full same-page PDF text block(s): 1","Le Canada n’impose pas le service militaire obligatoire. Toutefois, travailler dans les Forces canadiennes 
+(la Marine, l’Armée de terre et la Force aérienne) est une noble façon d’apporter sa contribution au Canada 
+et un excellent choix de carrière (www.forces.ca). Vous pouvez également travailler à temps partiel 
+dans la Réserve navale ou aérienne ou encore dans la Milice de votre localité, et acquérir une expérience 
+et des compétences utiles tout en élargissant votre réseau de connaissances. Les jeunes peuvent 
+acquérir une discipline, le sens des responsabilités et des compétences en s’engageant dans les Cadets 
+(www.cadets.ca).",FR-R3-Q0082,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-008-0004,fr,CH-02,LU-008,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, text block 2; Full same-page PDF text block(s): 2","Vous pouvez aussi faire partie de la Garde côtière ou des services d’urgence de votre communauté, comme le 
+service de police ou les pompiers. En contribuant à la protection de votre communauté, vous suivez les traces 
+des Canadiens qui vous ont précédé et qui ont fait des sacrifices pour notre pays.",FR-R3-Q0083,MCQ,QUESTION_GENERATED,,
+VF-R2-FR-LU-008-0005,fr,CH-02,LU-008,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,MCQ_SUPPORTED; T/F_ALTERNATIVE_NOT_ASSESSED,SRC-FR-2021-01,9,9,"PDF page 9, PDF text block 2; Full same-page PDF text block(s): 2","Vous pouvez aussi faire partie de la Garde côtière ou des services d’urgence de votre communauté, comme le 
+service de police ou les pompiers. En contribuant à la protection de votre communauté, vous suivez les traces 
+des Canadiens qui vous ont précédé et qui ont fait des sacrifices pour notre pays.",FR-R3-Q0084,MCQ,QUESTION_GENERATED,,

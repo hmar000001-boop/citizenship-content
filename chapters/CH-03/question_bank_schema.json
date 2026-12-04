@@ -1,0 +1,37 @@
+{
+  "required": [
+    "question_id",
+    "language",
+    "question_type",
+    "topic",
+    "chapter_id",
+    "lesson_id",
+    "difficulty",
+    "question_stem",
+    "options",
+    "correct_answer",
+    "explanation",
+    "source_fact_ids",
+    "source_pdf_id",
+    "source_printed_page",
+    "source_pdf_page_index",
+    "eligibility_category",
+    "time_sensitivity",
+    "editorial_status"
+  ],
+  "question_type": [
+    "MCQ",
+    "TRUE_FALSE"
+  ],
+  "difficulty": [
+    "EASY",
+    "MEDIUM",
+    "HARD"
+  ],
+  "option_labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ]
+}

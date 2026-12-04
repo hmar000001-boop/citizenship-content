@@ -1,0 +1,50 @@
+﻿bilingual_alignment_id,english_question_id,french_question_id,english_fact_id,french_fact_id,status,note
+CH03-FA-001,EN-R3-Q0101,FR-R3-Q0101,VF-R2-EN-LU-010-0009,VF-R2-FR-LU-010-0006,EQUIVALENT,Three founding peoples
+CH03-FA-002,EN-R3-Q0102,FR-R3-Q0102,VF-R2-EN-LU-010-0008,VF-R2-FR-LU-010-0008,EQUIVALENT,John Buchan statement associated with 1937 Canadian Club of Halifax
+CH03-FA-003,EN-R3-Q0103,FR-R3-Q0103,VF-R2-EN-LU-011-0003,VF-R2-FR-LU-011-0003,EQUIVALENT,Guide-era first-language population estimates
+CH03-FA-004,EN-R3-Q0092,FR-R3-Q0091,VF-R2-EN-LU-011-0004,VF-R2-FR-LU-011-0004,PARTIALLY_EQUIVALENT,Both cover Francophone geographic distribution; the English record also includes the officially bilingual province detail.
+CH03-FA-005,EN-R3-Q0119,FR-R3-Q0111,VF-R2-EN-LU-011-0006,VF-R2-FR-LU-011-0007,EQUIVALENT,Acadian identity and culture after the Great Upheaval
+CH03-FA-006,EN-R3-Q0105,FR-R3-Q0105,VF-R2-EN-LU-011-0011,VF-R2-FR-LU-011-0012,EQUIVALENT,Anglophones are generally called English Canadians / Canadiens anglais
+CH03-FA-007,EN-R3-Q0111,FR-R3-Q0112,VF-R2-EN-LU-012-0001,VF-R2-FR-LU-012-0001,EQUIVALENT,Newcomers from conflict-affected regions
+CH03-FA-008,EN-R3-Q0120,FR-R3-Q0113,VF-R2-EN-LU-012-0002,VF-R2-FR-LU-012-0002,EQUIVALENT,Experiences do not justify violent/extreme/hateful prejudices
+CH03-FA-009,EN-R3-Q0094,FR-R3-Q0094,VF-R2-EN-LU-013-0002,VF-R2-FR-LU-013-0002,PARTIALLY_EQUIVALENT,Both contain principal ethnic groups; the English fact combines the group list with the post-1970s immigration statement.
+CH03-FA-010,EN-R3-Q0110,FR-R3-Q0115,VF-R2.1-EN-LU-013-SPLIT-001,VF-R2.1-FR-LU-013-SPLIT-001,EQUIVALENT,Majority of Canadians born in Canada since the 1800s
+CH03-FA-011,EN-R3-Q0107,FR-R3-Q0106,VF-R2-EN-LU-013-0004,VF-R2-FR-LU-013-0006,EQUIVALENT,"Catholic affiliation largest, followed by Protestant churches"
+CH03-FA-012,EN-R3-Q0121,FR-R3-Q0107,VF-R2-EN-LU-013-0008,VF-R2-FR-LU-013-0011,EQUIVALENT,Diverse groups sharing Canadian identity form multicultural society
+CH03-FA-013,EN-R3-Q0096,FR-R3-Q0097,VF-R2.1-EN-LU-013-SPLIT-003,VF-R2.1-FR-LU-013-SPLIT-003,EQUIVALENT,Marjorie Turner-Bailey identified as an Olympian from Nova Scotia
+CH03-FA-014,EN-R3-Q0097,FR-R3-Q0098,VF-R2.1-EN-LU-013-SPLIT-004,VF-R2.1-FR-LU-013-SPLIT-004,EQUIVALENT,Marjorie Turner-Bailey ancestry
+CH03-FA-015,EN-R3-Q0098,FR-R3-Q0099,VF-R2.1-EN-LU-013-SPLIT-005,VF-R2.1-FR-LU-013-SPLIT-005,EQUIVALENT,Ancestors fled the United States to Canada in the 1780s
+CH03-FA-016,EN-R3-Q0099,,VF-R2.1-EN-LU-013-SPLIT-006,VF-R2.1-FR-LU-013-SPLIT-006,PARTIALLY_EQUIVALENT,The English caption states slavery remained legal in America until 1863; the French caption states it remained legal in Canada. French claim/evidence mismatch is excluded.
+CH03-QA-UNPAIRED-EN-R3-Q0089,EN-R3-Q0089,,VF-R2-EN-LU-009-0005,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0090,EN-R3-Q0090,,VF-R2-EN-LU-010-0003,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0091,EN-R3-Q0091,,VF-R2-EN-LU-010-0006,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0093,EN-R3-Q0093,,VF-R2-EN-LU-011-0009,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0095,EN-R3-Q0095,,VF-R2-EN-LU-013-0006,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0100,EN-R3-Q0100,,VF-R2-EN-LU-009-0011,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0104,EN-R3-Q0104,,VF-R2-EN-LU-011-0007,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0106,EN-R3-Q0106,,VF-R2-EN-LU-012-0003,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0108,EN-R3-Q0108,,VF-R2-EN-LU-013-0005,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0109,EN-R3-Q0109,,VF-R2-EN-LU-013-0007,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0112,EN-R3-Q0112,,VF-R2-EN-LU-009-0001,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0113,EN-R3-Q0113,,VF-R2-EN-LU-009-0012,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0114,EN-R3-Q0114,,VF-R2-EN-LU-010-0005,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0115,EN-R3-Q0115,,VF-R2-EN-LU-011-0001,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0116,EN-R3-Q0116,,VF-R2-EN-LU-009-0006,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0117,EN-R3-Q0117,,VF-R2-EN-LU-009-0008,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-EN-R3-Q0118,EN-R3-Q0118,,VF-R2-EN-LU-010-0002,,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0087,,FR-R3-Q0087,,VF-R2-FR-LU-009-0004,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0088,,FR-R3-Q0088,,VF-R2-FR-LU-010-0001,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0089,,FR-R3-Q0089,,VF-R2-FR-LU-010-0003,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0090,,FR-R3-Q0090,,VF-R2-FR-LU-010-0004,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0092,,FR-R3-Q0092,,VF-R2-FR-LU-011-0010,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0093,,FR-R3-Q0093,,VF-R2-FR-LU-011-0011,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0095,,FR-R3-Q0095,,VF-R2-FR-LU-013-0008,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0096,,FR-R3-Q0096,,VF-R2-FR-LU-013-0009,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0100,,FR-R3-Q0100,,VF-R2-FR-LU-009-0011,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0104,,FR-R3-Q0104,,VF-R2-FR-LU-011-0005,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0108,,FR-R3-Q0108,,VF-R2-FR-LU-009-0008,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0109,,FR-R3-Q0109,,VF-R2-FR-LU-009-0005,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0110,,FR-R3-Q0110,,VF-R2-FR-LU-009-0009,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0114,,FR-R3-Q0114,,VF-R2-FR-LU-013-0003,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0116,,FR-R3-Q0116,,VF-R2-FR-LU-013-0005,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.
+CH03-QA-UNPAIRED-FR-R3-Q0117,,FR-R3-Q0117,,VF-R2-FR-LU-013-0007,NOT_DIRECTLY_PARALLEL,No directly parallel eligible fact/question was paired in this chapter batch.

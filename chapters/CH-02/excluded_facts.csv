@@ -1,0 +1,34 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-R2-EN-LU-005-0008,en,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-EN-2021-01,8,8,"PDF page 8, text block 11; Full same-page PDF text block(s): 11","“Whereas Canada is founded upon principles 
+that recognize the supremacy of God and the rule 
+of law.” This phrase underlines the importance of 
+religious traditions to Canadian society and the 
+dignity and worth of the human person.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-005-0001,fr,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,8,8,"PDF page 8, text block 0; Full same-page PDF text block(s): 0","Tous les citoyens canadiens ont des droits et des responsabilités, qui nous viennent de notre passé, qui sont 
+garantis par le droit canadien et qui reflètent nos traditions, notre identité et nos valeurs communes.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-005-0002,fr,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,8,8,"PDF page 8, text block 1; Full same-page PDF text block(s): 1","Les règles juridiques du Canada proviennent entre autres des lois adoptées par le Parlement du Canada 
+et les assemblées législatives provinciales, de la common law, du code civil de la France et de la tradition 
+constitutionnelle héritée de la Grande-Bretagne.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-005-0007,fr,CH-02,LU-005,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,8,8,"PDF page 8, text block 12; Full same-page PDF text block(s): 12","reconnaissent la suprématie de Dieu et la primauté 
+du droit ». Ces mots soulignent l’importance des 
+traditions religieuses pour la société canadienne 
+ainsi que la dignité et la valeur de l’être humain.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-007-0006,fr,CH-02,LU-007,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,9,9,"PDF page 9, text block 12; Full same-page PDF text block(s): 12","• Répondre à ses propres besoins et à ceux de sa 
+famille – Il est important pour les Canadiens d’avoir 
+un emploi, de prendre soin de leur famille et de 
+mettre leurs habiletés à contribution. En travaillant 
+fort, les Canadiens obtiennent un sentiment de 
+dignité personnelle et d’estime de soi, en plus de 
+contribuer à la prospérité du Canada.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-007-0010,fr,CH-02,LU-007,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,9,9,"PDF page 9, text block 16; Full same-page PDF text block(s): 16","• Protéger notre patrimoine et notre environnement 
+– Tous les citoyens ont la responsabilité d’éviter le 
+gaspillage et la pollution, ainsi que de protéger le 
+patrimoine naturel, culturel et architectural du pays 
+pour les générations à venir.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.
+VF-R2-FR-LU-008-0002,fr,CH-02,LU-008,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NEITHER,SRC-FR-2021-01,9,9,"PDF page 9, text block 1; Full same-page PDF text block(s): 1","Le Canada n’impose pas le service militaire obligatoire. Toutefois, travailler dans les Forces canadiennes 
+(la Marine, l’Armée de terre et la Force aérienne) est une noble façon d’apporter sa contribution au Canada 
+et un excellent choix de carrière (www.forces.ca). Vous pouvez également travailler à temps partiel 
+dans la Réserve navale ou aérienne ou encore dans la Milice de votre localité, et acquérir une expérience 
+et des compétences utiles tout en élargissant votre réseau de connaissances. Les jeunes peuvent 
+acquérir une discipline, le sens des responsabilités et des compétences en s’engageant dans les Cadets 
+(www.cadets.ca).",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Excluded from scored question generation under the mandatory Release 3 rule; no automatic promotion.

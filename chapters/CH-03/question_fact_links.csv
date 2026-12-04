@@ -1,0 +1,207 @@
+﻿question_id,fact_id,language,link_role,option_label,note
+EN-R3-Q0089,VF-R2-EN-LU-009-0005,en,DISTRACTOR_SUPPORT,A,"This option omits the formal apology in 2008, which is part of the complete set of conditions and response."
+EN-R3-Q0089,VF-R2-EN-LU-009-0005,en,DISTRACTOR_SUPPORT,B,This option omits the physical abuse of some students.
+EN-R3-Q0089,VF-R2-EN-LU-009-0005,en,DISTRACTOR_SUPPORT,C,This option omits the poor funding and hardship.
+EN-R3-Q0089,VF-R2-EN-LU-009-0005,en,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0090,VF-R2-EN-LU-010-0003,en,DISTRACTOR_SUPPORT,A,"These are values named separately in the same passage, not the constitutional phrase."
+EN-R3-Q0090,VF-R2-EN-LU-010-0003,en,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0090,VF-R2-EN-LU-010-0003,en,DISTRACTOR_SUPPORT,C,"This describes Canada in the passage, not the phrase identified in the Act."
+EN-R3-Q0090,VF-R2-EN-LU-010-0005,en,DISTRACTOR_SUPPORT,D,"This is the expression poets and songwriters used for Canada, not the phrase in the Act."
+EN-R3-Q0091,VF-R2-EN-LU-010-0006,en,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0091,VF-R2-EN-LU-010-0006,en,DISTRACTOR_SUPPORT,B,It reverses the stated expectation that immigrant groups retain their individuality.
+EN-R3-Q0091,VF-R2-EN-LU-010-0006,en,DISTRACTOR_SUPPORT,C,It removes the stated expectation that each group contribute to the national character.
+EN-R3-Q0091,VF-R2-EN-LU-010-0006,en,DISTRACTOR_SUPPORT,D,It reverses the statement that groups could cherish their own traditions and also the new loyalty formed through their union.
+EN-R3-Q0092,VF-R2-EN-LU-011-0004,en,DISTRACTOR_SUPPORT,A,"Quebec is identified as the province where the majority of Francophones lived, not as part of the three-province group associated with the one-million figure."
+EN-R3-Q0092,VF-R2-EN-LU-011-0004,en,DISTRACTOR_SUPPORT,B,"Quebec is identified separately as the province where the majority of Francophones lived; the one-million group is Ontario, New Brunswick and Manitoba."
+EN-R3-Q0092,VF-R2-EN-LU-011-0004,en,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0092,VF-R2-EN-LU-011-0004,en,DISTRACTOR_SUPPORT,D,"Saskatchewan is named elsewhere as a province, but the three-province group for the one-million figure is Ontario, New Brunswick and Manitoba."
+EN-R3-Q0092,VF-R2-EN-LU-056-0002,en,DISTRACTOR_SUPPORT,D,"Saskatchewan is named elsewhere as a province, but the three-province group for the one-million figure is Ontario, New Brunswick and Manitoba."
+EN-R3-Q0093,VF-R2-EN-LU-011-0009,en,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0093,VF-R2-EN-LU-011-0009,en,DISTRACTOR_SUPPORT,B,French replaces Welsh; French is identified separately in the source as another founding people.
+EN-R3-Q0093,VF-R2-EN-LU-010-0009,en,DISTRACTOR_SUPPORT,B,French replaces Welsh; French is identified separately in the source as another founding people.
+EN-R3-Q0093,VF-R2-EN-LU-011-0009,en,DISTRACTOR_SUPPORT,C,"German replaces Scottish; German appears among the broader ethnic groups, not in this four-group set."
+EN-R3-Q0093,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,C,"German replaces Scottish; German appears among the broader ethnic groups, not in this four-group set."
+EN-R3-Q0093,VF-R2-EN-LU-011-0009,en,DISTRACTOR_SUPPORT,D,"Italian replaces Irish; Italian appears among the broader ethnic groups, not in this four-group set."
+EN-R3-Q0093,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,D,"Italian replaces Irish; Italian appears among the broader ethnic groups, not in this four-group set."
+EN-R3-Q0094,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,A,Nine is fewer than the twelve groups named.
+EN-R3-Q0094,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,B,Ten is fewer than the twelve groups named.
+EN-R3-Q0094,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,C,Eleven is one fewer than the twelve groups named.
+EN-R3-Q0094,VF-R2-EN-LU-013-0002,en,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0095,VF-R2-EN-LU-013-0006,en,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0095,VF-R2-EN-LU-013-0006,en,DISTRACTOR_SUPPORT,B,"This option omits the freedoms of religion, religious expression and conscience."
+EN-R3-Q0095,VF-R2-EN-LU-013-0006,en,DISTRACTOR_SUPPORT,C,This option omits education and health care.
+EN-R3-Q0095,VF-R2-EN-LU-013-0006,en,DISTRACTOR_SUPPORT,D,"This option omits social welfare, harmony and mutual respect."
+EN-R3-Q0096,VF-R2-EN-LU-011-0004,en,DISTRACTOR_SUPPORT,A,Ontario is a different Canadian province; the person is identified as being from Nova Scotia.
+EN-R3-Q0096,VF-R2.1-EN-LU-013-SPLIT-003,en,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0096,VF-R2-EN-LU-056-0002,en,DISTRACTOR_SUPPORT,C,Alberta is a different Canadian province; the person is identified as being from Nova Scotia.
+EN-R3-Q0096,VF-R2-EN-LU-011-0004,en,DISTRACTOR_SUPPORT,D,Manitoba is a different Canadian province; the person is identified as being from Nova Scotia.
+EN-R3-Q0097,VF-R2.1-EN-LU-013-SPLIT-004,en,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0097,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,B,"These are groups described in the history of Acadian settlement and other colonial contexts, not the ancestry identified for Marjorie Turner-Bailey."
+EN-R3-Q0097,VF-R2-EN-LU-011-0009,en,DISTRACTOR_SUPPORT,C,"These are the groups named among settlers, soldiers and migrants in English-speaking areas."
+EN-R3-Q0097,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,D,"These are groups named among principal ethnic communities, not the ancestry identified for Marjorie Turner-Bailey."
+EN-R3-Q0098,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,A,"The 1600s are associated with early French settlement in the Maritime provinces, not this migration."
+EN-R3-Q0098,VF-R2.1-EN-LU-013-SPLIT-005,en,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0098,VF-R2.1-EN-LU-013-SPLIT-001,en,DISTRACTOR_SUPPORT,C,The 1800s are used in a separate statement about the majority of Canadians being born in Canada.
+EN-R3-Q0098,VF-R2-EN-LU-010-0008,en,DISTRACTOR_SUPPORT,D,The 1930s are associated with John Buchan’s Canadian Club of Halifax statement.
+EN-R3-Q0099,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,A,1604 is associated with the beginning of Acadian settlement in the Maritime provinces.
+EN-R3-Q0099,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,B,1755 marks the beginning of the Acadian deportation period.
+EN-R3-Q0099,VF-R2.1-EN-LU-013-SPLIT-006,en,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0099,VF-R2-EN-LU-009-0005,en,DISTRACTOR_SUPPORT,D,2008 is the year Ottawa formally apologized to former residential-school students.
+EN-R3-Q0100,VF-R2-EN-LU-009-0011,en,DISTRACTOR_SUPPORT,A,Four per cent is the estimate given for Inuit.
+EN-R3-Q0100,VF-R2-EN-LU-009-0011,en,DISTRACTOR_SUPPORT,B,Thirty per cent is the estimate given for Métis.
+EN-R3-Q0100,VF-R2-EN-LU-009-0011,en,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0100,VF-R2-EN-LU-009-0011,en,DISTRACTOR_SUPPORT,D,Seventy per cent is not the estimate given for First Nations.
+EN-R3-Q0101,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,A,"Italian is named among principal ethnic groups, not among the three founding peoples."
+EN-R3-Q0101,VF-R2-EN-LU-010-0009,en,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0101,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,C,"German is named among principal ethnic groups, not among the three founding peoples."
+EN-R3-Q0101,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,D,"Ukrainian is named among principal ethnic groups, not among the three founding peoples."
+EN-R3-Q0102,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,A,1604 is associated with the beginning of Acadian settlement in the Maritime provinces.
+EN-R3-Q0102,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,B,1755 is the beginning year of the Acadian deportation period.
+EN-R3-Q0102,VF-R2-EN-LU-010-0008,en,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0102,VF-R2-EN-LU-009-0005,en,DISTRACTOR_SUPPORT,D,2008 is the year of Ottawa’s formal apology to former residential-school students.
+EN-R3-Q0103,VF-R2-EN-LU-011-0003,en,DISTRACTOR_SUPPORT,A,"One million is the combined figure given for Francophones in Ontario, New Brunswick and Manitoba."
+EN-R3-Q0103,VF-R2-EN-LU-011-0003,en,DISTRACTOR_SUPPORT,B,Seven million is the figure given for Francophones.
+EN-R3-Q0103,VF-R2-EN-LU-011-0003,en,DISTRACTOR_SUPPORT,C,Eight million is not the stated figure for Anglophones.
+EN-R3-Q0103,VF-R2-EN-LU-011-0003,en,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0104,VF-R2-EN-LU-011-0007,en,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0104,VF-R2-EN-LU-011-0007,en,DISTRACTOR_SUPPORT,B,"8,600 is a controlled numeric neighbour, not the stated figure."
+EN-R3-Q0104,VF-R2-EN-LU-011-0007,en,DISTRACTOR_SUPPORT,C,"8,700 is a controlled numeric neighbour, not the stated figure."
+EN-R3-Q0104,VF-R2-EN-LU-011-0007,en,DISTRACTOR_SUPPORT,D,"8,800 is a controlled numeric neighbour, not the stated figure."
+EN-R3-Q0105,VF-R2-EN-LU-011-0001,en,DISTRACTOR_SUPPORT,A,French Canadians are associated with the French-speaking part of Canadian society.
+EN-R3-Q0105,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,B,Acadians are a distinct French-speaking community.
+EN-R3-Q0105,VF-R2-EN-LU-011-0007,en,DISTRACTOR_SUPPORT,C,Quebecers are the people of Quebec.
+EN-R3-Q0105,VF-R2-EN-LU-011-0011,en,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0106,VF-R2-EN-LU-012-0003,en,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0106,VF-R2-EN-LU-010-0002,en,DISTRACTOR_SUPPORT,B,"Enterprise is named as a value associated with building a prosperous society, not as the democratic principle in this statement."
+EN-R3-Q0106,VF-R2-EN-LU-010-0002,en,DISTRACTOR_SUPPORT,C,"Fair play is named as a value associated with prosperity, not as the democratic principle in this statement."
+EN-R3-Q0106,VF-R2-EN-LU-010-0005,en,DISTRACTOR_SUPPORT,D,"The Great Dominion is an expression used to hail Canada, not a democratic principle."
+EN-R3-Q0107,VF-R2-EN-LU-013-0004,en,DISTRACTOR_SUPPORT,A,"Protestant churches are identified as the next largest group, after Catholic."
+EN-R3-Q0107,VF-R2-EN-LU-013-0004,en,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0107,VF-R2-EN-LU-013-0005,en,DISTRACTOR_SUPPORT,C,"Muslims are mentioned among groups whose numbers were growing, not as the largest affiliation."
+EN-R3-Q0107,VF-R2-EN-LU-013-0005,en,DISTRACTOR_SUPPORT,D,"Jews are mentioned among groups whose numbers were growing, not as the largest affiliation."
+EN-R3-Q0108,VF-R2-EN-LU-013-0004,en,DISTRACTOR_SUPPORT,A,"Catholic is identified as the largest religious affiliation, not as a member of the growing-number group in this statement."
+EN-R3-Q0108,VF-R2-EN-LU-013-0004,en,DISTRACTOR_SUPPORT,B,"Protestant churches are identified as the next largest religious affiliation, not as a member of the growing-number group in this statement."
+EN-R3-Q0108,VF-R2-EN-LU-013-0005,en,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0108,VF-R2-EN-LU-011-0003,en,DISTRACTOR_SUPPORT,D,Anglophones are described separately as people whose first language is English.
+EN-R3-Q0109,VF-R2-EN-LU-013-0006,en,DISTRACTOR_SUPPORT,A,Freedom of conscience is named among the freedoms maintained in the state’s traditional cooperation with faith communities.
+EN-R3-Q0109,VF-R2-EN-LU-013-0006,en,DISTRACTOR_SUPPORT,B,Freedom of religion is named in the discussion of cooperation with faith communities.
+EN-R3-Q0109,VF-R2-EN-LU-013-0006,en,DISTRACTOR_SUPPORT,C,Religious expression is named in the discussion of cooperation with faith communities; the specific protection in this statement is access to civil marriage.
+EN-R3-Q0109,VF-R2-EN-LU-013-0007,en,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0110,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,A,The 1600s are associated with early French settlement in the Maritime provinces.
+EN-R3-Q0110,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,B,The 1700s are associated with later settlement periods and other historical events.
+EN-R3-Q0110,VF-R2.1-EN-LU-013-SPLIT-001,en,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0110,VF-R2.1-EN-LU-013-SPLIT-001,en,DISTRACTOR_SUPPORT,D,"The statement identifies the 1800s as the starting period, not the 1900s."
+EN-R3-Q0111,VF-R2-EN-LU-011-0006,en,DISTRACTOR_SUPPORT,A,"French colonial settlement is described in connection with the Acadians, not as the conflict experience of some newcomers."
+EN-R3-Q0111,VF-R2-EN-LU-012-0001,en,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+EN-R3-Q0111,VF-R2-EN-LU-011-0009,en,DISTRACTOR_SUPPORT,C,"English, Welsh, Scottish and Irish migrants are described as establishing the basic way of life in English-speaking areas."
+EN-R3-Q0111,VF-R2-EN-LU-013-0002,en,DISTRACTOR_SUPPORT,D,Asian countries are named in the separate statement about most immigrants since the 1970s; this is not the conflict experience asked about.
+EN-R3-Q0112,VF-R2-EN-LU-009-0001,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0113,VF-R2-EN-LU-009-0012,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0114,VF-R2-EN-LU-010-0005,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0115,VF-R2-EN-LU-011-0001,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0116,VF-R2-EN-LU-009-0006,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0117,VF-R2-EN-LU-009-0008,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0118,VF-R2-EN-LU-010-0002,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0119,VF-R2-EN-LU-011-0006,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0120,VF-R2-EN-LU-012-0002,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+EN-R3-Q0121,VF-R2-EN-LU-013-0008,en,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0087,VF-R2-FR-LU-009-0004,fr,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0087,VF-R2-FR-LU-009-0004,fr,DISTRACTOR_SUPPORT,B,Cette option omet les excuses officielles présentées en 2008.
+FR-R3-Q0087,VF-R2-FR-LU-009-0004,fr,DISTRACTOR_SUPPORT,C,Cette option omet les sévices physiques subis par certains élèves.
+FR-R3-Q0087,VF-R2-FR-LU-009-0004,fr,DISTRACTOR_SUPPORT,D,Cette option omet le sous-financement et les souffrances causées.
+FR-R3-Q0088,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,A,"Cette option mélange l’engagement envers la paix, l’ordre et le bon gouvernement avec une caractéristique constitutionnelle; ce ne sont pas les quatre qualités demandées."
+FR-R3-Q0088,VF-R2-FR-LU-010-0001,fr,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0088,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,C,"Cette option omet l’honnêteté, qui fait partie des quatre qualités énumérées."
+FR-R3-Q0088,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,D,"Cette option omet la liberté ordonnée et ajoute la diversité culturelle, qui ne fait pas partie de cette énumération."
+FR-R3-Q0089,VF-R2-FR-LU-010-0004,fr,DISTRACTOR_SUPPORT,A,Ces qualités sont présentées séparément comme des valeurs ayant contribué à la prospérité.
+FR-R3-Q0089,VF-R2-FR-LU-010-0003,fr,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0089,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,C,"Cette expression décrit le Canada, mais ce n’est pas l’engagement constitutionnel demandé."
+FR-R3-Q0089,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,D,"Cette expression est associée aux poètes et aux auteurs de chansons, pas à l’engagement constitutionnel."
+FR-R3-Q0090,VF-R2-FR-LU-010-0004,fr,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0090,VF-R2-FR-LU-010-0003,fr,DISTRACTOR_SUPPORT,B,"La paix, l’ordre et le bon gouvernement forment une autre expression; l’identité unique est une autre caractéristique."
+FR-R3-Q0090,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,B,"La paix, l’ordre et le bon gouvernement forment une autre expression; l’identité unique est une autre caractéristique."
+FR-R3-Q0090,VF-R2-FR-LU-010-0001,fr,DISTRACTOR_SUPPORT,C,Ces termes sont liés à des thèmes différents et ne constituent pas les quatre qualités énumérées ici.
+FR-R3-Q0090,VF-R2-FR-LU-013-0008,fr,DISTRACTOR_SUPPORT,D,"Ces libertés et services sont mentionnés dans un autre contexte, pas comme les quatre qualités demandées."
+FR-R3-Q0091,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,A,Le Québec est identifié séparément comme la province où vit la majorité des francophones.
+FR-R3-Q0091,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,B,"L’Alberta est une autre province; les trois provinces nommées pour le groupe d’un million sont l’Ontario, le Nouveau-Brunswick et le Manitoba."
+FR-R3-Q0091,VF-R2-FR-LU-056-0001,fr,DISTRACTOR_SUPPORT,B,"L’Alberta est une autre province; les trois provinces nommées pour le groupe d’un million sont l’Ontario, le Nouveau-Brunswick et le Manitoba."
+FR-R3-Q0091,VF-R2-FR-LU-011-0004,fr,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0091,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,D,"La Saskatchewan est une autre province; les trois provinces nommées sont l’Ontario, le Nouveau-Brunswick et le Manitoba."
+FR-R3-Q0091,VF-R2-FR-LU-056-0001,fr,DISTRACTOR_SUPPORT,D,"La Saskatchewan est une autre province; les trois provinces nommées sont l’Ontario, le Nouveau-Brunswick et le Manitoba."
+FR-R3-Q0092,VF-R2-FR-LU-011-0010,fr,DISTRACTOR_SUPPORT,A,"Les Français remplacent les Gallois; les quatre groupes de cette énumération sont les Anglais, Gallois, Écossais et Irlandais."
+FR-R3-Q0092,VF-R2-FR-LU-010-0006,fr,DISTRACTOR_SUPPORT,A,"Les Français remplacent les Gallois; les quatre groupes de cette énumération sont les Anglais, Gallois, Écossais et Irlandais."
+FR-R3-Q0092,VF-R2-FR-LU-011-0010,fr,DISTRACTOR_SUPPORT,B,Les Allemands remplacent les Écossais; les Allemands apparaissent dans un autre ensemble de groupes ethniques.
+FR-R3-Q0092,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,B,Les Allemands remplacent les Écossais; les Allemands apparaissent dans un autre ensemble de groupes ethniques.
+FR-R3-Q0092,VF-R2-FR-LU-011-0010,fr,DISTRACTOR_SUPPORT,C,Les Italiens remplacent les Irlandais; les Italiens apparaissent dans un autre ensemble de groupes ethniques.
+FR-R3-Q0092,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,C,Les Italiens remplacent les Irlandais; les Italiens apparaissent dans un autre ensemble de groupes ethniques.
+FR-R3-Q0092,VF-R2-FR-LU-011-0010,fr,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0093,VF-R2-FR-LU-011-0011,fr,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0093,VF-R2-FR-LU-011-0011,fr,DISTRACTOR_SUPPORT,B,Cette option omet le fait qu’elles ont enduré de nombreuses épreuves.
+FR-R3-Q0093,VF-R2-FR-LU-011-0011,fr,DISTRACTOR_SUPPORT,C,Cette option omet le travail effectué par ces générations.
+FR-R3-Q0093,VF-R2-FR-LU-011-0011,fr,DISTRACTOR_SUPPORT,D,Cette option omet les investissements mentionnés.
+FR-R3-Q0094,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,A,Neuf est inférieur au nombre de groupes nommés.
+FR-R3-Q0094,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,B,Dix est inférieur au nombre de groupes nommés.
+FR-R3-Q0094,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,C,Onze est inférieur d’un au nombre de groupes nommés.
+FR-R3-Q0094,VF-R2-FR-LU-013-0002,fr,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0095,VF-R2-FR-LU-013-0008,fr,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0095,VF-R2-FR-LU-013-0008,fr,DISTRACTOR_SUPPORT,B,"Cette option omet le respect mutuel et les libertés de religion, d’expression religieuse et de conscience."
+FR-R3-Q0095,VF-R2-FR-LU-013-0008,fr,DISTRACTOR_SUPPORT,C,Cette option omet l’enseignement et les soins de santé.
+FR-R3-Q0095,VF-R2-FR-LU-013-0008,fr,DISTRACTOR_SUPPORT,D,"Cette option omet le bien-être social, l’harmonie et le respect mutuel."
+FR-R3-Q0096,VF-R2-FR-LU-013-0009,fr,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0096,VF-R2-FR-LU-013-0009,fr,DISTRACTOR_SUPPORT,B,"Cette option omet l’accès au mariage civil, qui fait partie des protections indiquées."
+FR-R3-Q0096,VF-R2-FR-LU-013-0009,fr,DISTRACTOR_SUPPORT,C,Cette option omet l’entière protection de la loi et l’égalité de traitement.
+FR-R3-Q0096,VF-R2-FR-LU-013-0009,fr,DISTRACTOR_SUPPORT,D,Cette option omet l’égalité de traitement et l’accès au mariage civil.
+FR-R3-Q0097,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,A,L’Ontario est une autre province; la légende identifie la Nouvelle-Écosse.
+FR-R3-Q0097,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,B,Le Manitoba est une autre province; la légende identifie la Nouvelle-Écosse.
+FR-R3-Q0097,VF-R2-FR-LU-056-0001,fr,DISTRACTOR_SUPPORT,C,L’Alberta est une autre province; la légende identifie la Nouvelle-Écosse.
+FR-R3-Q0097,VF-R2.1-FR-LU-013-SPLIT-003,fr,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0098,VF-R2-FR-LU-011-0007,fr,DISTRACTOR_SUPPORT,A,"Ces groupes sont associés à d’autres passages sur la colonisation et les Acadiens, pas à cette ascendance."
+FR-R3-Q0098,VF-R2.1-FR-LU-013-SPLIT-004,fr,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0098,VF-R2-FR-LU-011-0010,fr,DISTRACTOR_SUPPORT,C,"Ces groupes sont nommés parmi les colons, soldats et immigrants des régions anglophones."
+FR-R3-Q0098,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,D,"Ces groupes sont nommés parmi les principaux groupes ethniques, pas dans cette ascendance."
+FR-R3-Q0099,VF-R2-FR-LU-011-0007,fr,DISTRACTOR_SUPPORT,A,Les années 1600 sont associées aux débuts de l’établissement acadien dans les Maritimes.
+FR-R3-Q0099,VF-R2.1-FR-LU-013-SPLIT-005,fr,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0099,VF-R2.1-FR-LU-013-SPLIT-001,fr,DISTRACTOR_SUPPORT,C,Les années 1800 apparaissent dans l’énoncé sur la majorité des Canadiens nés au Canada.
+FR-R3-Q0099,VF-R2-FR-LU-010-0008,fr,DISTRACTOR_SUPPORT,D,Les années 1930 sont associées à la déclaration de John Buchan en 1937.
+FR-R3-Q0100,VF-R2-FR-LU-009-0011,fr,DISTRACTOR_SUPPORT,A,Quatre pour cent correspond à l’estimation des Inuits.
+FR-R3-Q0100,VF-R2-FR-LU-009-0011,fr,DISTRACTOR_SUPPORT,B,Trente pour cent correspond à l’estimation des Métis.
+FR-R3-Q0100,VF-R2-FR-LU-009-0011,fr,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0100,VF-R2-FR-LU-009-0011,fr,DISTRACTOR_SUPPORT,D,Soixante-dix pour cent n’est pas la proportion indiquée pour les Premières Nations.
+FR-R3-Q0101,VF-R2-FR-LU-010-0006,fr,TESTED,A,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0101,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,B,"Les Allemands figurent parmi les principaux groupes ethniques, mais pas parmi les trois peuples fondateurs nommés."
+FR-R3-Q0101,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,C,"Les Italiens figurent parmi les principaux groupes ethniques, mais pas parmi les trois peuples fondateurs nommés."
+FR-R3-Q0101,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,D,"Les Ukrainiens figurent parmi les principaux groupes ethniques, mais pas parmi les trois peuples fondateurs nommés."
+FR-R3-Q0102,VF-R2-FR-LU-011-0007,fr,DISTRACTOR_SUPPORT,A,1604 est associé aux débuts de l’établissement acadien dans les Maritimes.
+FR-R3-Q0102,VF-R2-FR-LU-011-0007,fr,DISTRACTOR_SUPPORT,B,1755 marque le début de la période de déportation des Acadiens.
+FR-R3-Q0102,VF-R2-FR-LU-010-0008,fr,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0102,VF-R2-FR-LU-009-0004,fr,DISTRACTOR_SUPPORT,D,2008 est l’année des excuses officielles présentées aux anciens élèves des pensionnats.
+FR-R3-Q0103,VF-R2-FR-LU-011-0003,fr,DISTRACTOR_SUPPORT,A,"Un million est associé aux francophones vivant en Ontario, au Nouveau-Brunswick et au Manitoba."
+FR-R3-Q0103,VF-R2-FR-LU-011-0003,fr,DISTRACTOR_SUPPORT,B,Sept millions est le nombre indiqué pour les francophones.
+FR-R3-Q0103,VF-R2-FR-LU-011-0003,fr,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0103,VF-R2-FR-LU-011-0003,fr,DISTRACTOR_SUPPORT,D,"Vingt millions est un voisin numérique contrôlé, mais ce n’est pas le nombre indiqué."
+FR-R3-Q0104,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,A,"Le Québec est nommé comme province où vit la majorité des francophones, pas comme la seule province officiellement bilingue."
+FR-R3-Q0104,VF-R2-FR-LU-011-0005,fr,TESTED,B,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0104,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,C,"L’Ontario figure parmi les provinces où vivent des francophones, mais le Nouveau-Brunswick est identifié comme la seule province officiellement bilingue."
+FR-R3-Q0104,VF-R2-FR-LU-011-0004,fr,DISTRACTOR_SUPPORT,D,"Le Manitoba figure parmi les provinces où vivent des francophones, mais le Nouveau-Brunswick est identifié comme la seule province officiellement bilingue."
+FR-R3-Q0105,VF-R2-FR-LU-011-0003,fr,DISTRACTOR_SUPPORT,A,Les Canadiens français sont associés à la société francophone.
+FR-R3-Q0105,VF-R2-FR-LU-011-0007,fr,DISTRACTOR_SUPPORT,B,Les Acadiens forment une communauté distincte.
+FR-R3-Q0105,VF-R2-FR-LU-011-0003,fr,DISTRACTOR_SUPPORT,C,"Les francophones désignent les personnes parlant le français, et non les anglophones."
+FR-R3-Q0105,VF-R2-FR-LU-011-0012,fr,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0106,VF-R2-FR-LU-013-0006,fr,DISTRACTOR_SUPPORT,A,Les Églises protestantes suivent les catholiques dans l’ordre indiqué.
+FR-R3-Q0106,VF-R2-FR-LU-013-0007,fr,DISTRACTOR_SUPPORT,B,"Les musulmans font partie des groupes dont le nombre augmente, mais ne sont pas le groupe le plus nombreux indiqué."
+FR-R3-Q0106,VF-R2-FR-LU-013-0006,fr,TESTED,C,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0106,VF-R2-FR-LU-013-0007,fr,DISTRACTOR_SUPPORT,D,"Les juifs font partie des groupes dont le nombre augmente, mais ne sont pas le groupe le plus nombreux indiqué."
+FR-R3-Q0107,VF-R2-FR-LU-013-0005,fr,DISTRACTOR_SUPPORT,A,La diversité religieuse est mentionnée; une même religion n’est pas présentée comme l’élément commun.
+FR-R3-Q0107,VF-R2-FR-LU-013-0002,fr,DISTRACTOR_SUPPORT,B,Plusieurs groupes ethniques différents sont nommés; une même origine ethnique n’est pas l’élément commun.
+FR-R3-Q0107,VF-R2-FR-LU-011-0003,fr,DISTRACTOR_SUPPORT,C,Les anglophones et les francophones sont distingués par leur langue maternelle; une même langue n’est pas l’élément commun.
+FR-R3-Q0107,VF-R2-FR-LU-013-0011,fr,TESTED,D,Correct option directly expresses the proposition tested by the linked fact.
+FR-R3-Q0108,VF-R2-FR-LU-009-0008,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0109,VF-R2-FR-LU-009-0005,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0110,VF-R2-FR-LU-009-0009,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0111,VF-R2-FR-LU-011-0007,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0112,VF-R2-FR-LU-012-0001,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0113,VF-R2-FR-LU-012-0002,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0114,VF-R2-FR-LU-013-0003,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0115,VF-R2.1-FR-LU-013-SPLIT-001,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0116,VF-R2-FR-LU-013-0005,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
+FR-R3-Q0117,VF-R2-FR-LU-013-0007,fr,TESTED,,One proposition; answer and correction are linked to the same evidence record.
