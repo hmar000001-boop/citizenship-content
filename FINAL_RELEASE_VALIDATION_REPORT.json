@@ -1,0 +1,105 @@
+{
+  "release": "CCKB-RELEASE-3-FINAL-GENERATION",
+  "date": "2026-12-04",
+  "scope": {
+    "approved_chapters": 11,
+    "approved_lesson_units": 72,
+    "chapter_12_in_approved_source": false
+  },
+  "question_counts": {
+    "en": 820,
+    "fr": 797,
+    "total": 1617
+  },
+  "fact_coverage": {
+    "eligible_fact_ids": 1730,
+    "represented_fact_ids": 1730,
+    "coverage_percent": 100.0,
+    "manual_editorial_review_only": 244,
+    "other_documented_reason": 0,
+    "already_represented_fact_ids": 6,
+    "question_generated_fact_records": 1724
+  },
+  "final_gap_closure": {
+    "items_reviewed": 10,
+    "previously_reported_outstanding_records": 9,
+    "questions_added": 9,
+    "held_for_editorial_review": 1,
+    "stale_coverage_rows_reconciled": 89,
+    "additional_source_block_mismatch_corrected": 1,
+    "held_fact_id": "VF-R2.1-FR-LU-013-SPLIT-006",
+    "new_french_question_id": "FR-R3-Q0797",
+    "paired_existing_english_question_id": "EN-R3-Q0113"
+  },
+  "automated_checks": {
+    "base_checkpoint_zip_integrity": "PASS",
+    "release_2_1_source_zip_integrity_and_sha256": "PASS",
+    "source_pdf_hashes": "PASS",
+    "all_question_ids_unique": "PASS",
+    "bank_answer_key_learner_export_counts_and_ids": "PASS",
+    "learner_export_whitelist_and_no_answer_leak": "PASS",
+    "all_mcq_four_options_and_key_mapping": "PASS",
+    "all_tf_answers_boolean_and_no_mcq_options": "PASS",
+    "new_distractors_resolve_to_same_language_eligible_facts": "PASS",
+    "eight_ch05_fact_gaps_covered": "PASS",
+    "89_ledger_rows_reconciled_to_exact_existing_tested_question_links": "PASS",
+    "fr_lu009_evidence_block_relinked_and_bilingual_question_added": "PASS",
+    "ninth_ch03_caption_transcription_reconciled_and_held": "PASS",
+    "additional_ch03_lu009_source_block_mismatch_repaired": "PASS",
+    "all_eligible_fact_ids_covered": "PASS",
+    "bilingual_fact_and_question_alignment_pairs": "PASS",
+    "cumulative_tf_answer_balance": "PASS",
+    "cumulative_mcq_answer_positions_22_to_28_percent": "PASS",
+    "cumulative_max_same_letter_run_three": "PASS",
+    "source_page_27_300dpi_visual_review": "PASS",
+    "source_page_11_fr_lu009_300dpi_visual_review": "PASS",
+    "source_page_13_300dpi_caption_visual_review": "PASS",
+    "all_question_records_have_valid_lesson_id": "PASS",
+    "one_authoritative_cumulative_bank_per_language": "PASS",
+    "batch_extracts_partition_cumulative_banks_without_duplicates": "PASS",
+    "png_free_manifest_matches_physical_archive_files": "PASS"
+  },
+  "deferred_reviews": {
+    "independent_critic": "NOT_PERFORMED",
+    "blind_solve": "NOT_PERFORMED",
+    "semantic_distractor_plausibility_and_collision": "NOT_PERFORMED",
+    "human_editorial_review": "NOT_PERFORMED",
+    "study_prompts": "NOT_CREATED",
+    "practice_exams": "NOT_CREATED"
+  },
+  "notes": "Final cumulative generation archive; not human editorial approval or production certification.",
+  "phase1_technical_cleanup": {
+    "status": "PASS",
+    "lesson_id_repairs": {
+      "question_ids": [
+        "EN-R3-Q0817",
+        "EN-R3-Q0818",
+        "EN-R3-Q0819",
+        "EN-R3-Q0820",
+        "FR-R3-Q0793",
+        "FR-R3-Q0794",
+        "FR-R3-Q0795",
+        "FR-R3-Q0796"
+      ],
+      "count": 8,
+      "assigned_lesson_id": "LU-035",
+      "basis": "Approved lesson map places LU-035 on printed page 27. Questions retain the explicit chapter-level callout source_block identity."
+    },
+    "authoritative_cumulative_banks": [
+      "cumulative_master/master_question_bank_en.jsonl",
+      "cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "number_of_authoritative_cumulative_banks": 2,
+    "chapter_batch_scopes": 20,
+    "batch_question_bank_extract_files": 40,
+    "batch_extract_counts": {
+      "en": 820,
+      "fr": 797
+    },
+    "all_question_lesson_ids_valid": true,
+    "all_batch_extracts_reconcile_to_cumulative_banks": true,
+    "png_files_in_archive": 0,
+    "top_level_manifest_regenerated": true,
+    "batch_manifests_regenerated": 21
+  }
+}
