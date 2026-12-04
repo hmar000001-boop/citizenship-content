@@ -1,0 +1,24 @@
+{
+  "input_release_id": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdfs": {
+    "SRC-EN-2021-01": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "SRC-FR-2021-01": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "verified_fact_paths": [
+    "03_facts/verified/lesson-level/en/LU-014.json",
+    "03_facts/verified/lesson-level/en/LU-015.json",
+    "03_facts/verified/lesson-level/en/LU-016.json",
+    "03_facts/verified/lesson-level/fr/LU-014.json",
+    "03_facts/verified/lesson-level/fr/LU-015.json",
+    "03_facts/verified/lesson-level/fr/LU-016.json"
+  ],
+  "page_renders": {
+    "printed_pages": [
+      14,
+      15
+    ],
+    "dpi": 250,
+    "caption_inspection": "Page 15 captions inspected text-only."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "required": [
+    "question_id",
+    "language",
+    "question_type",
+    "topic",
+    "chapter_id",
+    "lesson_id",
+    "difficulty",
+    "question_stem",
+    "options",
+    "correct_answer",
+    "correct_option",
+    "explanation",
+    "source_fact_ids",
+    "source_pdf_id",
+    "source_printed_page",
+    "source_pdf_page_index",
+    "eligibility_category",
+    "bilingual_alignment_id",
+    "bilingual_alignment_status",
+    "editorial_status"
+  ],
+  "question_type": [
+    "MCQ",
+    "TRUE_FALSE"
+  ],
+  "difficulty": [
+    "EASY",
+    "MEDIUM",
+    "HARD"
+  ]
+}

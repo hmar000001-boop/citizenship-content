@@ -1,0 +1,74 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-R2-EN-LU-017-0009,en,CH-04,LU-017,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,15,15,"PDF page 15, text block 15; Full same-page PDF text block(s): 15","To better govern the French Roman Catholic 
+majority, the British Parliament passed the 
+Quebec Act of 1774. One of the constitutional 
+foundations of Canada, the Quebec Act 
+accommodated the principles of British 
+institutions to the reality of the province. It 
+allowed religious freedom for Catholics and 
+permitted them to hold public office, a practice 
+not then allowed in Britain. The Quebec Act 
+restored French civil law while maintaining 
+British criminal law.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Kept out of the scored bank exactly as classified in Release 2.1.
+VF-R2-EN-LU-017-0017,en,CH-04,LU-017,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,15,15,"PDF page 15, text block 17; Full same-page PDF text block(s): 17","In 1776, the 13 British colonies to the south of 
+Quebec declared independence and formed the 
+United States. North America was again divided 
+by war. More than 40,000 people loyal to the 
+Crown, called “Loyalists,” fled the oppression 
+of the American Revolution to settle in Nova 
+Scotia and Quebec. Joseph Brant led thousands 
+of Loyalist Mohawk Indians into Canada. The 
+Loyalists came from Dutch, German, British, 
+Scandinavian, Aboriginal and other origins 
+and from Presbyterian, Anglican, Baptist, 
+Methodist, Jewish, Quaker and Catholic religious 
+backgrounds. About 3,000 black Loyalists, 
+freedmen and slaves came north seeking a better 
+life. In turn, in 1792, some black Nova Scotians, 
+who were given poor land, moved on to establish 
+Freetown, Sierra Leone (West Africa), a new 
+British colony for freed slaves.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Kept out of the scored bank exactly as classified in Release 2.1.
+VF-R2-FR-LU-017-0002,fr,CH-04,LU-017,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,15,15,"PDF page 15, text block 9; Full same-page PDF text block(s): 9","En 1670, le roi Charles II d’Angleterre accorde à 
+la Compagnie de la Baie d’Hudson l’exclusivité 
+du commerce dans le bassin hydrographique 
+se déversant dans la baie d’Hudson. Durant 
+les 100 années qui suivent, la Compagnie fait 
+concurrence aux négociants établis à Montréal. 
+Les hommes habiles et courageux qui se 
+déplacent en canot, appelés voyageurs ou 
+coureurs des bois, forment de solides alliances 
+avec les Premières Nations.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Kept out of the scored bank exactly as classified in Release 2.1.
+VF-R2-FR-LU-017-0005,fr,CH-04,LU-017,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,15,15,"PDF page 15, text block 10; Full same-page PDF text block(s): 10","Les colonies anglaises établies dès le début du 
+dix-septième siècle le long de la côte atlantique 
+finissent par devenir plus riches et plus peuplées 
+que la Nouvelle-France. Au dix-huitième siècle, 
+la France et la Grande-Bretagne se font la guerre 
+pour devenir maîtres de l’Amérique du Nord. En 
+1759, les Britanniques gagnent la bataille des 
+plaines d’Abraham à Québec, marquant ainsi 
+la fin de l’Empire français en Amérique. Les 
+commandants des deux armées, le brigadier 
+James Wolfe et le marquis de Montcalm, sont 
+tués tandis qu’ils mènent leurs troupes au 
+combat.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Kept out of the scored bank exactly as classified in Release 2.1.
+VF-R2-FR-LU-017-0015,fr,CH-04,LU-017,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,15,15,"PDF page 15, text block 16; Full same-page PDF text block(s): 16","En 1776, les treize colonies britanniques au 
+sud du Québec proclament leur indépendance 
+et forment les États-Unis. L’Amérique du Nord 
+est de nouveau divisée par la guerre. Plus de 
+40 000 personnes fidèles à la Couronne, les 
+« loyalistes », fuient l’oppression de la Révolution 
+américaine afin de s’établir en Nouvelle-Écosse 
+et au Québec. Joseph Brant conduit des milliers 
+d’Indiens mohawks loyalistes au Canada. Les 
+loyalistes sont notamment d’origine hollandaise, 
+allemande, britannique, scandinave, autochtone 
+et d’autres origines, et de confession 
+presbytérienne, anglicane, baptiste, méthodiste, 
+juive, quaker et catholique. Quelque 3 000 
+loyalistes noirs, esclaves ou affranchis, viennent 
+vers le nord à la recherche d’une vie meilleure. 
+Par la suite, certains Néo-Écossais noirs, ayant 
+reçu des terres stériles, se sont rendus en Afrique 
+de l’Ouest en 1792 afin d’y établir Freetown, en 
+Sierra Leone, nouvelle colonie britannique pour 
+les esclaves affranchis.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANDATORY_MANUAL_EXCLUSION,Kept out of the scored bank exactly as classified in Release 2.1.

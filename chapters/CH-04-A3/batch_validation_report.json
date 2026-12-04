@@ -1,0 +1,135 @@
+{
+  "batch_id": "CH-04-A3",
+  "status": "COMPLETED_DRAFT_REQUIRES_NEXT_REVIEW",
+  "counts": {
+    "en": {
+      "verified_records": 43,
+      "eligible_facts": 36,
+      "previously_represented": 3,
+      "newly_represented_fact_ids": 33,
+      "new_questions": 32,
+      "MCQ": 23,
+      "TRUE_FALSE": 9,
+      "T/F true": 4,
+      "T/F false": 5
+    },
+    "fr": {
+      "verified_records": 41,
+      "eligible_facts": 34,
+      "previously_represented": 3,
+      "newly_represented_fact_ids": 31,
+      "new_questions": 29,
+      "MCQ": 21,
+      "TRUE_FALSE": 8,
+      "T/F true": 4,
+      "T/F false": 4
+    }
+  },
+  "new_question_type_counts": {
+    "en": {
+      "TRUE_FALSE": 9,
+      "MCQ": 23
+    },
+    "fr": {
+      "TRUE_FALSE": 8,
+      "MCQ": 21
+    }
+  },
+  "cumulative_metrics": {
+    "en": {
+      "total_questions": 202,
+      "mcq": 145,
+      "true_false": 57,
+      "mcq_percent": 71.78,
+      "true_false_percent": 28.22,
+      "true_false_answers": {
+        "TRUE": 28,
+        "FALSE": 29
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 39,
+        "B": 37,
+        "C": 35,
+        "D": 34
+      },
+      "correct_option_percentages": {
+        "A": 26.9,
+        "B": 25.52,
+        "C": 24.14,
+        "D": 23.45
+      },
+      "max_correct_letter_run": 3
+    },
+    "fr": {
+      "total_questions": 193,
+      "mcq": 138,
+      "true_false": 55,
+      "mcq_percent": 71.5,
+      "true_false_percent": 28.5,
+      "true_false_answers": {
+        "TRUE": 28,
+        "FALSE": 27
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 36,
+        "B": 34,
+        "C": 34,
+        "D": 34
+      },
+      "correct_option_percentages": {
+        "A": 26.09,
+        "B": 24.64,
+        "C": 24.64,
+        "D": 24.64
+      },
+      "max_correct_letter_run": 2
+    }
+  },
+  "checks": {
+    "source_archive_integrity": true,
+    "source_archive_hash_match": true,
+    "source_pdf_hashes_match_registry": true,
+    "previous_question_ids_retained": true,
+    "new_question_ids_unique": true,
+    "question_ids_unique_cumulative": true,
+    "all_eligible_facts_scope_covered": true,
+    "manual_review_only_excluded": true,
+    "all_restricted_facts_mcq_only": true,
+    "provenance_fields_present": true,
+    "mcqs_four_distinct_options_one_key": true,
+    "distractor_support_same_language_and_non_manual": true,
+    "tf_balance_within_one": true,
+    "all_mcq_letter_shares_cumulative_22_to_28": true,
+    "cumulative_max_letter_run_at_most_3": true,
+    "bilingual_alignment_question_ids_exist": true,
+    "learner_export_whitelist_and_no_answer_metadata": true,
+    "zero_attribution_scan_hits": true,
+    "zero_layout_reference_scan_hits": true,
+    "caption_pages_visually_rendered": true
+  },
+  "known_discrepancies": [
+    {
+      "item": "EN and FR Simcoe 1793 wording",
+      "note": "Main paragraph uses a qualified move-toward-abolition phrase; side caption uses stronger abolition phrasing. Preserved separately and flagged for review."
+    },
+    {
+      "item": "Repeated claim fact IDs",
+      "note": "Two trading-post/city fact pairs and the French Robert Ross death/burial pair were linked to single questions to avoid duplicated learner items."
+    }
+  ],
+  "deferred": {
+    "independent_critic": "DEFERRED_BY_USER_REQUEST",
+    "blind_solve": "DEFERRED_BY_USER_REQUEST",
+    "human_editorial_review": "NOT_PERFORMED",
+    "semantic_collision_review": "DEFERRED_TO_NEXT_REVIEW_PHASE",
+    "study_prompts": "PENDING",
+    "practice_exams": "PENDING",
+    "global_format_allocation": "PENDING"
+  },
+  "scan_hits": {
+    "attribution": [],
+    "layout": []
+  }
+}

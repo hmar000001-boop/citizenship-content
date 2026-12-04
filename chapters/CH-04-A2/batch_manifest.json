@@ -1,0 +1,223 @@
+{
+  "batch_id": "CH-04-A2",
+  "chapter_id": "CH-04",
+  "lesson_units": [
+    "LU-017",
+    "LU-018"
+  ],
+  "status": "COMPLETED_DRAFT_REQUIRES_NEXT_REVIEW",
+  "input_release": "CCKB-RELEASE-2.1-2026-12-02",
+  "input_archive_sha256": "02aed6084732de9bf4d69a097e140ba119ad1233f022ceb15781c9f6770a9e40",
+  "source_pdf_hashes": {
+    "SRC-EN-2021-01": "b4ab29dd766a22f709bbaa02e008c053e1636b8e459b02bd8a186bd546f1057d",
+    "SRC-FR-2021-01": "e5fe314a8e01c26b5c653ec3d161a540ffb42e300a877e5cc0ae0654acb9769d"
+  },
+  "previous_checkpoint": "CH-04-A1",
+  "previous_checkpoint_zip": "Canadian_Citizenship_KB_Release_3_Chapter_Checkpoint_CH-04-A1_2026-12-03.zip",
+  "counts": {
+    "en": {
+      "verified_facts": 24,
+      "eligible_facts": 22,
+      "previously_represented": 3,
+      "questions_generated": 19,
+      "MCQ": 13,
+      "TRUE_FALSE": 6,
+      "MCQ_percent": 68.42,
+      "TRUE_FALSE_percent": 31.58,
+      "TF_true": 3,
+      "TF_false": 3,
+      "MCQ_answer_positions": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 4
+      }
+    },
+    "fr": {
+      "verified_facts": 26,
+      "eligible_facts": 23,
+      "previously_represented": 3,
+      "questions_generated": 20,
+      "MCQ": 14,
+      "TRUE_FALSE": 6,
+      "MCQ_percent": 70.0,
+      "TRUE_FALSE_percent": 30.0,
+      "TF_true": 3,
+      "TF_false": 3,
+      "MCQ_answer_positions": {
+        "D": 5,
+        "A": 3,
+        "B": 3,
+        "C": 3
+      }
+    }
+  },
+  "retained_existing_questions": {
+    "en": [
+      "EN-R3-Q0020",
+      "EN-R3-Q0023",
+      "EN-R3-Q0028"
+    ],
+    "fr": [
+      "FR-R3-Q0020",
+      "FR-R3-Q0023",
+      "FR-R3-Q0028"
+    ]
+  },
+  "caption_page_visual_checks": [
+    "EN printed page 16 caption",
+    "FR printed page 16 caption"
+  ],
+  "critic": "DEFERRED_BY_USER_REQUEST",
+  "blind_solve": "DEFERRED_BY_USER_REQUEST",
+  "human_review": "NOT_PERFORMED",
+  "file_count_excluding_batch_manifest": 26,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 227,
+      "sha256": "227f7e29323951f954ff06a0ad1c116ab2551d523fa97a1c125e9f8880c5f77c"
+    },
+    {
+      "path": "answer_key_en.jsonl",
+      "bytes": 7126,
+      "sha256": "04e070e18265bed9efbaf9dd7f39a087739e444a32171b4cb8bf3acdee12f906"
+    },
+    {
+      "path": "answer_key_fr.jsonl",
+      "bytes": 8016,
+      "sha256": "3d401c72bb4b46eec3149dbf76be5d9d5894a32de22b50a2d177034feee60f96"
+    },
+    {
+      "path": "batch_question_bank_en.jsonl",
+      "bytes": 77361,
+      "sha256": "1a709f3016719274618716ebba712249782af8ab62fcb7ccf540ccff9c3bf9ed"
+    },
+    {
+      "path": "batch_question_bank_fr.jsonl",
+      "bytes": 88531,
+      "sha256": "b5e6d6e36e9c62003b790c32827eb703ad4cac37f990ac92fbd7a3f8345e40e0"
+    },
+    {
+      "path": "batch_validation_report.json",
+      "bytes": 3911,
+      "sha256": "54930d038e28f1c0b3c3b76152fb6435b1815917e829b33b9e859e58d355103f"
+    },
+    {
+      "path": "bilingual_fact_alignment.csv",
+      "bytes": 4093,
+      "sha256": "f3e6d2212299ac02b3f92eff98ba5716998354c22c063b28ee52f7b6aa1833b4"
+    },
+    {
+      "path": "bilingual_question_alignment.csv",
+      "bytes": 4866,
+      "sha256": "24fe4a4b92948bd55ba7bd5f87b70f0305291f228da617235610527f7f23a161"
+    },
+    {
+      "path": "chapter_batch_report.md",
+      "bytes": 2948,
+      "sha256": "380cc018c231230f38d8606a383eac8243ee8bc15acccd1f1a906aa9da8ca5e2"
+    },
+    {
+      "path": "distractor_evidence_ledger.csv",
+      "bytes": 59389,
+      "sha256": "451a42650a5dc9e4d54280212479ac4f5e19856cb6883e82a865fe2387607cc0"
+    },
+    {
+      "path": "excluded_facts.csv",
+      "bytes": 5328,
+      "sha256": "b2edf7d80f3eeb5c982eeccd44e8f33107a092af2e3ec23376128f0f034e2651"
+    },
+    {
+      "path": "fact_question_coverage.csv",
+      "bytes": 44966,
+      "sha256": "48ad9aa6d2fee8e7f85ee7d1cefde40586ab724f6fd86535976d513c0c9bebda"
+    },
+    {
+      "path": "format_allocation.csv",
+      "bytes": 14436,
+      "sha256": "75650e66ea9092807217b3477597ec5ed90da2f263fbc1aeee15a963878c9fed"
+    },
+    {
+      "path": "learner_export_en.jsonl",
+      "bytes": 8173,
+      "sha256": "5a1f6064d2af03dc0638d313128dbf145303ccfcadcfed44ab145bfab8972fd2"
+    },
+    {
+      "path": "learner_export_fr.jsonl",
+      "bytes": 9358,
+      "sha256": "9df6eab980f0741479fae6c39e53303c9bbe43acddfdf1af484fd0e72cb1c4ac"
+    },
+    {
+      "path": "learner_export_schema.json",
+      "bytes": 449,
+      "sha256": "9116d53f32d8581e5dcfac031563b8ee08e24cc47d24cb007a64ba2975a442e3"
+    },
+    {
+      "path": "learner_leak_scan.json",
+      "bytes": 223,
+      "sha256": "5ccad32054bd668f5a21be0a657ddf03e0c49a18919b31124fa384babccf78f1"
+    },
+    {
+      "path": "question_bank_schema.json",
+      "bytes": 573,
+      "sha256": "e8b80308dcec80cfdb7b1357917ca3c93fb8ee39dd33b5b6b22609856650e9fd"
+    },
+    {
+      "path": "question_fact_links.csv",
+      "bytes": 22266,
+      "sha256": "2f642cbe21ddf575856d4c9889af88a6fa4c801844182238f19134390cf3eb15"
+    },
+    {
+      "path": "question_review_register.csv",
+      "bytes": 12671,
+      "sha256": "89ddf1617a94f187a9bd48ece05d8888d62f56ea0132c160b1b01ad99e1800f2"
+    },
+    {
+      "path": "revision_history.jsonl",
+      "bytes": 8775,
+      "sha256": "d38083017dd398d9c5d6dd9b08fef79710d7bc3a4f643fb8715248e999efbea5"
+    },
+    {
+      "path": "source_attribution_scan.json",
+      "bytes": 62,
+      "sha256": "6c02b55ea6efbd7aede708a336ea29d87ae9cdc0034bc948d6e4b3e80dc28b3c"
+    },
+    {
+      "path": "source_input_manifest.json",
+      "bytes": 587,
+      "sha256": "a8819a851ca29f726144098fc17cc47f188a96628d4b55179ff3d50ce7f8578d"
+    },
+    {
+      "path": "terminology_review_register.csv",
+      "bytes": 195,
+      "sha256": "058944b44a8a0b51ad5e73bdbfe38a769ca2b52ea2c958ff26a07dded765909c"
+    },
+    {
+      "path": "time_sensitivity_register.csv",
+      "bytes": 8506,
+      "sha256": "bed4fc96196b45082720a82522b01b902496f0e76d9ac40788447a3a004a31a8"
+    },
+    {
+      "path": "visual_inspection_register.csv",
+      "bytes": 764,
+      "sha256": "a02e058e699bfd3986006449a2a07511514090ad66a58049e25fe3ca54c5d814"
+    }
+  ],
+  "question_bank_extract": {
+    "role": "NON_AUTHORITATIVE_BATCH_SCOPED_EXTRACT",
+    "lesson_scope": [
+      "LU-017",
+      "LU-018"
+    ],
+    "derived_from": [
+      "../../cumulative_master/master_question_bank_en.jsonl",
+      "../../cumulative_master/master_question_bank_fr.jsonl"
+    ],
+    "files": {
+      "en": "batch_question_bank_en.jsonl",
+      "fr": "batch_question_bank_fr.jsonl"
+    },
+    "authority_note": "The only authoritative cumulative banks are cumulative_master/master_question_bank_en.jsonl and cumulative_master/master_question_bank_fr.jsonl."
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "batch_id": "CH-04-A2",
+  "status": "PASS",
+  "checks": {
+    "source_zip_integrity": true,
+    "source_archive_hash_match": true,
+    "source_pdf_hashes_match_registry": true,
+    "previous_question_ids_retained": true,
+    "new_question_ids_unique": true,
+    "question_ids_unique_cumulative": true,
+    "one_question_per_new_eligible_fact": true,
+    "all_eligible_facts_scope_covered": true,
+    "manual_review_only_excluded": true,
+    "all_restricted_facts_mcq_only": true,
+    "provenance_fields_present": true,
+    "mcqs_four_distinct_options_one_key": true,
+    "mcq_option_evidence_ledger_four_rows": true,
+    "distractor_support_same_language_and_non_manual": true,
+    "tf_balance_within_one": true,
+    "all_mcq_letter_shares_cumulative_22_to_28": true,
+    "cumulative_max_letter_run_at_most_3": true,
+    "bilingual_alignment_question_ids_exist": true,
+    "learner_export_whitelist_and_no_answer_metadata": true,
+    "zero_attribution_scan_hits": true,
+    "zero_layout_reference_scan_hits": true,
+    "caption_pages_visually_rendered": true,
+    "zip_test_passed": true,
+    "checkpoint_manifest_internal_hashes_passed": true
+  },
+  "counts": {
+    "en": {
+      "verified_facts": 24,
+      "eligible_facts": 22,
+      "previously_represented": 3,
+      "questions_generated": 19,
+      "MCQ": 13,
+      "TRUE_FALSE": 6,
+      "MCQ_percent": 68.42,
+      "TRUE_FALSE_percent": 31.58,
+      "TF_true": 3,
+      "TF_false": 3,
+      "MCQ_answer_positions": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 4
+      }
+    },
+    "fr": {
+      "verified_facts": 26,
+      "eligible_facts": 23,
+      "previously_represented": 3,
+      "questions_generated": 20,
+      "MCQ": 14,
+      "TRUE_FALSE": 6,
+      "MCQ_percent": 70.0,
+      "TRUE_FALSE_percent": 30.0,
+      "TF_true": 3,
+      "TF_false": 3,
+      "MCQ_answer_positions": {
+        "D": 5,
+        "A": 3,
+        "B": 3,
+        "C": 3
+      }
+    }
+  },
+  "cumulative_counts": {
+    "en": {
+      "total_questions": 170,
+      "mcq": 122,
+      "true_false": 48,
+      "mcq_percent": 71.76,
+      "true_false_percent": 28.24,
+      "true_false_answers": {
+        "TRUE": 24,
+        "FALSE": 24
+      },
+      "true_false_difference": 0,
+      "correct_option_positions": {
+        "A": 33,
+        "B": 31,
+        "C": 29,
+        "D": 29
+      },
+      "correct_option_percentages": {
+        "A": 27.05,
+        "B": 25.41,
+        "C": 23.77,
+        "D": 23.77
+      },
+      "max_correct_letter_run": 3,
+      "chapters_represented": {
+        "CH-11": 13,
+        "CH-09": 17,
+        "CH-02": 24,
+        "CH-04": 70,
+        "CH-07": 4,
+        "CH-01": 9,
+        "CH-03": 33
+      }
+    },
+    "fr": {
+      "total_questions": 164,
+      "mcq": 117,
+      "true_false": 47,
+      "mcq_percent": 71.34,
+      "true_false_percent": 28.66,
+      "true_false_answers": {
+        "TRUE": 24,
+        "FALSE": 23
+      },
+      "true_false_difference": 1,
+      "correct_option_positions": {
+        "A": 30,
+        "B": 29,
+        "C": 29,
+        "D": 29
+      },
+      "correct_option_percentages": {
+        "A": 25.64,
+        "B": 24.79,
+        "C": 24.79,
+        "D": 24.79
+      },
+      "max_correct_letter_run": 2,
+      "chapters_represented": {
+        "CH-11": 14,
+        "CH-02": 23,
+        "CH-09": 17,
+        "CH-04": 68,
+        "CH-07": 3,
+        "CH-01": 8,
+        "CH-03": 31
+      }
+    },
+    "total": 334
+  },
+  "deferred_review": {
+    "independent_critic": "DEFERRED_BY_USER_REQUEST",
+    "blind_solve": "DEFERRED_BY_USER_REQUEST",
+    "human_editorial_review": "NOT_PERFORMED"
+  },
+  "known_evidence_note": "French LU-018-0007 Release 2.1 excerpt metadata points to the paragraph, while the claim concerns the visible illustration caption. The exact caption was verified from the rendered source page and used as the question evidence; metadata reconciliation is logged."
+}

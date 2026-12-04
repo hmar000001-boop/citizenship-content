@@ -1,0 +1,35 @@
+﻿bilingual_alignment_id,english_question_id,french_question_id,english_fact_id,french_fact_id,alignment_status,material_difference
+BA-CH04A1-73E3ECEF32,EN-R3-Q0122,FR-R3-Q0118,VF-R2-EN-LU-014-0002,VF-R2-FR-LU-014-0002,EQUIVALENT,Same early-explorer explanation for the historical term “Indians”.
+BA-CH04A1-242182162B,EN-R3-Q0144,FR-R3-Q0137,VF-R2-EN-LU-014-0003,VF-R2-FR-LU-014-0003,EQUIVALENT,Same contrast between hunting/gathering and agriculture.
+BA-CH04A1-A663AB2EAC,EN-R3-Q0123,FR-R3-Q0119,VF-R2-EN-LU-014-0004,VF-R2-FR-LU-014-0004,EQUIVALENT,Same Great Lakes groups and farming/hunting description.
+BA-CH04A1-EA933B7871,EN-R3-Q0124,FR-R3-Q0120,VF-R2-EN-LU-014-0005,VF-R2-FR-LU-014-0005,EQUIVALENT,Same Cree and Dene hunter-gatherer description.
+BA-CH04A1-736A7CC747,EN-R3-Q0145,FR-R3-Q0138,VF-R2-EN-LU-014-0006,VF-R2-FR-LU-014-0006,EQUIVALENT,Same Sioux nomadic bison-herd description.
+BA-CH04A1-B7D152165D,EN-R3-Q0125,FR-R3-Q0121,VF-R2-EN-LU-014-0007,VF-R2-FR-LU-014-0007,EQUIVALENT,Same Inuit reliance on Arctic wildlife.
+BA-CH04A1-A04A576F91,EN-R3-Q0146,FR-R3-Q0139,VF-R2-EN-LU-014-0008,VF-R2-FR-LU-014-0008,EQUIVALENT,Same West Coast fish-preservation description.
+BA-CH04A1-95AB5E6A58,EN-R3-Q0149,FR-R3-Q0140,VF-R2-EN-LU-014-0011,VF-R2-FR-LU-014-0011,EQUIVALENT,Same European disease and lack-of-immunity claim.
+BA-CH04A1-7C62A516D7,EN-R3-Q0126,FR-R3-Q0122,VF-R2-EN-LU-014-0012,VF-R2-FR-LU-014-0012,EQUIVALENT,"Same economic, religious and military bonds list."
+BA-CH04A1-1C4B556FEC,EN-R3-Q0128,FR-R3-Q0123,VF-R2-EN-LU-015-0002,VF-R2-FR-LU-015-0002,EQUIVALENT,Same l’Anse aux Meadows World Heritage designation.
+BA-CH04A1-C889BF2833,EN-R3-Q0129,FR-R3-Q0124,VF-R2-EN-LU-015-0003,VF-R2-FR-LU-015-0003,EQUIVALENT,Same 1497 John Cabot expedition.
+BA-CH04A1-AFD4C97563,EN-R3-Q0130,FR-R3-Q0125,VF-R2-EN-LU-015-0004,VF-R2-FR-LU-015-0004,EQUIVALENT,Same first mapping of Canada’s East Coast by Cabot.
+BA-CH04A1-DEC2C26698,EN-R3-Q0131,FR-R3-Q0141,VF-R2-EN-LU-015-0006,VF-R2-FR-LU-015-0005,EQUIVALENT,Same 1610 starting point for English settlement.
+BA-CH04A1-22D2F345B4,EN-R3-Q0132,FR-R3-Q0126,VF-R2-EN-LU-015-0007,VF-R2-FR-LU-015-0006,EQUIVALENT,Same Cartier voyages from 1534 to 1542 and claim for Francis I.
+BA-CH04A1-9D1FDFF5A8,EN-R3-Q0133,FR-R3-Q0128,VF-R2-EN-LU-016-0001,VF-R2-FR-LU-016-0001,EQUIVALENT,Same 1604 first European settlement north of Florida.
+BA-CH04A1-0645A079D5,EN-R3-Q0134,FR-R3-Q0129,VF-R2-EN-LU-016-0003,VF-R2-FR-LU-016-0003,EQUIVALENT,Same 1608 Champlain fortress at Québec.
+BA-CH04A1-FE5BEC44F2,EN-R3-Q0135,FR-R3-Q0130,VF-R2-EN-LU-016-0004,VF-R2-FR-LU-016-0004,EQUIVALENT,"Same Champlain alliance with Algonquin, Montagnais and Huron."
+BA-CH04A1-1E0A3823A8,EN-R3-Q0136,FR-R3-Q0131,VF-R2-EN-LU-016-0005,VF-R2-FR-LU-016-0005,EQUIVALENT,"Same Iroquois Confederation count of five, later six."
+BA-CH04A1-A93FEFD6B8,EN-R3-Q0151,FR-R3-Q0143,VF-R2-EN-LU-016-0006,VF-R2-FR-LU-016-0006,EQUIVALENT,Same 1701 peace between the French and Iroquois.
+BA-CH04A1-D70DBAE13F,EN-R3-Q0138,FR-R3-Q0144,VF-R2.1-EN-LU-016-SPLIT-001,VF-R2-FR-LU-016-0009,EQUIVALENT,Same renaming of the colony as the Province of Quebec.
+BA-CH04A1-56F9849BF0,EN-R3-Q0140,FR-R3-Q0134,VF-R2.1-EN-LU-016-SPLIT-003,VF-R2.1-FR-LU-016-SPLIT-001,EQUIVALENT,Same Sir Guy Carleton role as Governor of Quebec defending Canadiens.
+BA-CH04A1-CAD358E0CE,EN-R3-Q0141,FR-R3-Q0135,VF-R2.1-EN-LU-016-SPLIT-004,VF-R2.1-FR-LU-016-SPLIT-002,EQUIVALENT,Same 1775 defeat of the American invasion of Quebec.
+BA-CH04A1-7B399C68E6,EN-R3-Q0142,FR-R3-Q0136,VF-R2.1-EN-LU-016-SPLIT-005,VF-R2.1-FR-LU-016-SPLIT-003,EQUIVALENT,Same Loyalist migration destinations and 1782–83 period.
+,EN-R3-Q0127,,VF-R2-EN-LU-015-0001,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,EN-R3-Q0137,,VF-R2-EN-LU-016-0007,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,EN-R3-Q0139,,VF-R2.1-EN-LU-016-SPLIT-002,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,EN-R3-Q0143,,VF-R2-EN-LU-014-0001,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,EN-R3-Q0147,,VF-R2-EN-LU-014-0009,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,EN-R3-Q0148,,VF-R2-EN-LU-014-0010,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,EN-R3-Q0150,,VF-R2-EN-LU-015-0005,,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,,FR-R3-Q0127,,VF-R2-FR-LU-015-0007,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,,FR-R3-Q0132,,VF-R2-FR-LU-016-0011,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,,FR-R3-Q0133,,VF-R2-FR-LU-016-0012,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.
+,,FR-R3-Q0142,,VF-R2-FR-LU-015-0008,NOT_DIRECTLY_PARALLEL,No directly corresponding eligible scored question was identified in the other language batch.

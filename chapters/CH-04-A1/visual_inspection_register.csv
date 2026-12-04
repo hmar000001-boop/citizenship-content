@@ -1,0 +1,7 @@
+﻿fact_id,language,source_pdf_id,printed_page,pdf_page_index,visual_region,render_dpi,caption_legible,caption_transcription_compared_with_exact_evidence_excerpt,inspection_scope,disposition
+VF-R2.1-EN-LU-016-SPLIT-003,en,SRC-EN-2021-01,15,15,Caption text adjacent to source illustration on printed page 15,250,YES,YES,CAPTION TEXT ONLY; no inference from image or surrounding prose,CAPTION_TEXT_VERIFIED
+VF-R2.1-EN-LU-016-SPLIT-004,en,SRC-EN-2021-01,15,15,Caption text adjacent to source illustration on printed page 15,250,YES,YES,CAPTION TEXT ONLY; no inference from image or surrounding prose,CAPTION_TEXT_VERIFIED
+VF-R2.1-EN-LU-016-SPLIT-005,en,SRC-EN-2021-01,15,15,Caption text adjacent to source illustration on printed page 15,250,YES,YES,CAPTION TEXT ONLY; no inference from image or surrounding prose,CAPTION_TEXT_VERIFIED
+VF-R2.1-FR-LU-016-SPLIT-001,fr,SRC-FR-2021-01,15,15,Caption text adjacent to source illustration on printed page 15,250,YES,YES,CAPTION TEXT ONLY; no inference from image or surrounding prose,CAPTION_TEXT_VERIFIED
+VF-R2.1-FR-LU-016-SPLIT-002,fr,SRC-FR-2021-01,15,15,Caption text adjacent to source illustration on printed page 15,250,YES,YES,CAPTION TEXT ONLY; no inference from image or surrounding prose,CAPTION_TEXT_VERIFIED
+VF-R2.1-FR-LU-016-SPLIT-003,fr,SRC-FR-2021-01,15,15,Caption text adjacent to source illustration on printed page 15,250,YES,YES,CAPTION TEXT ONLY; no inference from image or surrounding prose,CAPTION_TEXT_VERIFIED

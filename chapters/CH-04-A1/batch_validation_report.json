@@ -1,0 +1,117 @@
+{
+  "batch_id": "CH-04-A1",
+  "status": "STRUCTURAL_VALIDATION_PASSED_SEMANTIC_REVIEW_DEFERRED",
+  "automated_checks": {
+    "input_archive_hash_match": true,
+    "prior_checkpoint_hash_match": true,
+    "input_archive_zip_test": true,
+    "prior_checkpoint_zip_test": true,
+    "source_pdf_hashes_match_registry": true,
+    "target_verified_fact_ids_unique": true,
+    "question_ids_unique": true,
+    "one_question_per_eligible_fact": true,
+    "manual_review_only_excluded": true,
+    "provenance_fields_present": true,
+    "mcqs_four_distinct_options_one_key": true,
+    "mcq_option_evidence_ledger_rows": true,
+    "distractor_support_same_language_and_non_manual": true,
+    "true_false_balance_within_one": true,
+    "zero_attribution_scan_hits": true,
+    "zero_layout_reference_scan_hits": true,
+    "learner_export_whitelist": true,
+    "answer_key_complete": true,
+    "fact_disposition_coverage_100_percent": true,
+    "bilingual_alignment_question_ids_exist": true
+  },
+  "counts": {
+    "en": {
+      "verified_facts": 36,
+      "eligible_facts": 30,
+      "questions_generated": 30,
+      "MCQ": 21,
+      "TRUE_FALSE": 9,
+      "MCQ_percent": 70.0,
+      "TF_true": 4,
+      "TF_false": 5,
+      "MCQ_answer_positions": {
+        "D": 5,
+        "A": 6,
+        "C": 5,
+        "B": 5
+      },
+      "MCQ_position_percent": {
+        "A": 28.57,
+        "B": 23.81,
+        "C": 23.81,
+        "D": 23.81
+      },
+      "max_same_correct_option_run": 3
+    },
+    "fr": {
+      "verified_facts": 36,
+      "eligible_facts": 27,
+      "questions_generated": 27,
+      "MCQ": 19,
+      "TRUE_FALSE": 8,
+      "MCQ_percent": 70.37,
+      "TF_true": 4,
+      "TF_false": 4,
+      "MCQ_answer_positions": {
+        "D": 4,
+        "B": 5,
+        "C": 5,
+        "A": 5
+      },
+      "MCQ_position_percent": {
+        "A": 26.32,
+        "B": 26.32,
+        "C": 26.32,
+        "D": 21.05
+      },
+      "max_same_correct_option_run": 2
+    }
+  },
+  "known_limitations": [
+    "Strict 22–28% correct-letter share for each of A–D is mathematically infeasible with 21 English and 19 French MCQs; nearest feasible balanced allocations are used and reported.",
+    "Independent critic and blind-solve review are deferred at the user’s direction.",
+    "No human editorial review was performed.",
+    "The semantic collision and distractor-plausibility pass remains pending; option support IDs and per-option justifications are present.",
+    "Study prompts and practice exams remain for later full-bank phases."
+  ],
+  "answer_position_constraint_assessment": {
+    "status": "NEAREST_FEASIBLE_INTEGER_DISTRIBUTION; STRICT_22_TO_28_PERCENT_BOUNDS_MATHEMATICALLY_INFEASIBLE_FOR_THESE_DENOMINATORS",
+    "en": {
+      "mcq_total": 21,
+      "counts": {
+        "A": 6,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      "percentages": {
+        "A": 28.57,
+        "B": 23.81,
+        "C": 23.81,
+        "D": 23.81
+      },
+      "reason": "21 questions require at least one letter to have 6 answers when balanced; 6/21 = 28.57%, just above 28%."
+    },
+    "fr": {
+      "mcq_total": 19,
+      "counts": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 4
+      },
+      "percentages": {
+        "A": 26.32,
+        "B": 26.32,
+        "C": 26.32,
+        "D": 21.05
+      },
+      "reason": "19 questions require one letter to have 4 answers when balanced; 4/19 = 21.05%, just below 22%."
+    },
+    "allocation_rule": "Minimize count spread to one, deterministic seeded shuffle, and keep maximum consecutive correct-letter run at three or fewer."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "learner_records_scanned": 39,
+  "whitelist_fields": [
+    "question_id",
+    "language",
+    "type",
+    "stem",
+    "options"
+  ],
+  "answer_keys_separate": true,
+  "forbidden_metadata_hits": [],
+  "status": "PASS"
+}

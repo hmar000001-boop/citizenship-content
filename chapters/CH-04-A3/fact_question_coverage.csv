@@ -1,0 +1,708 @@
+﻿fact_id,language,chapter_id,lesson_id,eligibility_category,atomicity_status,time_sensitivity_class,format_suitability_assessment,source_pdf_id,source_printed_page,source_pdf_page_index,source_block,source_evidence_excerpt,generated_question_id,assigned_type,disposition,reason_code,reason
+VF-R2-EN-LU-019-0001,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,16,16,"PDF page 16, text block 9; Full same-page PDF text block(s): 9","Slavery has existed all over the world, from Asia, 
+Africa and the Middle East to the Americas. The 
+first movement to abolish the transatlantic slave 
+trade emerged in the British Parliament in the late 
+1700s. In 1793, Upper Canada, led by Lieutenant 
+Governor John Graves Simcoe, a Loyalist military 
+officer, became the first province in the Empire 
+to move toward abolition. In 1807, the British 
+Parliament prohibited the buying and selling of 
+slaves, and in 1833 abolished slavery throughout 
+the Empire. Thousands of slaves escaped from 
+the United States, followed “the North Star” and 
+settled in Canada via the Underground Railroad, 
+a Christian anti-slavery network.",EN-R3-Q0030,TRUE_FALSE,ALREADY_REPRESENTED,,Existing cumulative question retained by ID.
+VF-R2-EN-LU-019-0002,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,16,16,"PDF page 16, text block 9; Full same-page PDF text block(s): 9","Slavery has existed all over the world, from Asia, 
+Africa and the Middle East to the Americas. The 
+first movement to abolish the transatlantic slave 
+trade emerged in the British Parliament in the late 
+1700s. In 1793, Upper Canada, led by Lieutenant 
+Governor John Graves Simcoe, a Loyalist military 
+officer, became the first province in the Empire 
+to move toward abolition. In 1807, the British 
+Parliament prohibited the buying and selling of 
+slaves, and in 1833 abolished slavery throughout 
+the Empire. Thousands of slaves escaped from 
+the United States, followed “the North Star” and 
+settled in Canada via the Underground Railroad, 
+a Christian anti-slavery network.",EN-R3-Q0171,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0003,en,CH-04,LU-019,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 9; Full same-page PDF text block(s): 9","Slavery has existed all over the world, from Asia, 
+Africa and the Middle East to the Americas. The 
+first movement to abolish the transatlantic slave 
+trade emerged in the British Parliament in the late 
+1700s. In 1793, Upper Canada, led by Lieutenant 
+Governor John Graves Simcoe, a Loyalist military 
+officer, became the first province in the Empire 
+to move toward abolition. In 1807, the British 
+Parliament prohibited the buying and selling of 
+slaves, and in 1833 abolished slavery throughout 
+the Empire. Thousands of slaves escaped from 
+the United States, followed “the North Star” and 
+settled in Canada via the Underground Railroad, 
+a Christian anti-slavery network.",EN-R3-Q0172,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0004,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,16,16,"PDF page 16, text block 9; Full same-page PDF text block(s): 9","Slavery has existed all over the world, from Asia, 
+Africa and the Middle East to the Americas. The 
+first movement to abolish the transatlantic slave 
+trade emerged in the British Parliament in the late 
+1700s. In 1793, Upper Canada, led by Lieutenant 
+Governor John Graves Simcoe, a Loyalist military 
+officer, became the first province in the Empire 
+to move toward abolition. In 1807, the British 
+Parliament prohibited the buying and selling of 
+slaves, and in 1833 abolished slavery throughout 
+the Empire. Thousands of slaves escaped from 
+the United States, followed “the North Star” and 
+settled in Canada via the Underground Railroad, 
+a Christian anti-slavery network.",EN-R3-Q0033,TRUE_FALSE,ALREADY_REPRESENTED,,Existing cumulative question retained by ID.
+VF-R2-EN-LU-019-0006,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 6; Full same-page PDF text block(s): 6","Lieutenant-Colonel John 
+Graves Simcoe was 
+Upper Canada’s first 
+Lieutenant Governor 
+and founder of the City 
+of York (now Toronto). 
+Simcoe also made Upper 
+Canada the first province 
+in the British Empire to 
+abolish slavery",EN-R3-Q0173,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0007,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 6; Full same-page PDF text block(s): 6","Lieutenant-Colonel John 
+Graves Simcoe was 
+Upper Canada’s first 
+Lieutenant Governor 
+and founder of the City 
+of York (now Toronto). 
+Simcoe also made Upper 
+Canada the first province 
+in the British Empire to 
+abolish slavery",EN-R3-Q0174,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0008,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,16,16,"PDF page 16, text block 9; Full same-page PDF text block(s): 9","Slavery has existed all over the world, from Asia, 
+Africa and the Middle East to the Americas. The 
+first movement to abolish the transatlantic slave 
+trade emerged in the British Parliament in the late 
+1700s. In 1793, Upper Canada, led by Lieutenant 
+Governor John Graves Simcoe, a Loyalist military 
+officer, became the first province in the Empire 
+to move toward abolition. In 1807, the British 
+Parliament prohibited the buying and selling of 
+slaves, and in 1833 abolished slavery throughout 
+the Empire. Thousands of slaves escaped from 
+the United States, followed “the North Star” and 
+settled in Canada via the Underground Railroad, 
+a Christian anti-slavery network.",EN-R3-Q0175,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0009,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,16,16,"PDF page 16, text block 7; Full same-page PDF text block(s): 7","Mary Ann Shadd Cary 
+was an outspoken 
+activist in the movement 
+to abolish slavery in 
+the U.S.A. In 1853 she 
+became the first woman 
+publisher in Canada, 
+helping to found and edit 
+The Provincial Freeman, 
+a weekly newspaper 
+dedicated to anti-slavery, 
+black immigration to 
+Canada, temperance 
+(urging people to drink 
+less alcohol) and 
+upholding British rule",EN-R3-Q0038,TRUE_FALSE,ALREADY_REPRESENTED,,Existing cumulative question retained by ID.
+VF-R2-EN-LU-019-0011,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 11; Full same-page PDF text block(s): 11","The first companies in Canada were formed 
+during the French and British regimes and 
+competed for the fur trade. The Hudson’s Bay 
+Company, with French, British and Aboriginal 
+employees, came to dominate the trade in the 
+northwest from Fort Garry (Winnipeg) and Fort 
+Edmonton to Fort Langley (near Vancouver) and 
+Fort Victoria—trading posts that later became 
+cities.",EN-R3-Q0176,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0013,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 11; Full same-page PDF text block(s): 11","The first companies in Canada were formed 
+during the French and British regimes and 
+competed for the fur trade. The Hudson’s Bay 
+Company, with French, British and Aboriginal 
+employees, came to dominate the trade in the 
+northwest from Fort Garry (Winnipeg) and Fort 
+Edmonton to Fort Langley (near Vancouver) and 
+Fort Victoria—trading posts that later became 
+cities.",EN-R3-Q0177,MCQ,QUESTION_GENERATED,,One primary question is linked to this eligible fact; overlapping duplicate fact IDs are linked to the same item where applicable.
+VF-R2-EN-LU-019-0014,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 12; Full same-page PDF text block(s): 12","The first financial institutions opened in the 
+late 18th and early 19th centuries. The Montreal 
+Stock Exchange opened in 1832. For centuries 
+Canada’s economy was based mainly on farming 
+and on exporting natural resources such as fur, 
+fish and timber, transported by roads, lakes, 
+rivers and canals.",EN-R3-Q0178,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-019-0015,en,CH-04,LU-019,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, text block 12; Full same-page PDF text block(s): 12","The first financial institutions opened in the 
+late 18th and early 19th centuries. The Montreal 
+Stock Exchange opened in 1832. For centuries 
+Canada’s economy was based mainly on farming 
+and on exporting natural resources such as fur, 
+fish and timber, transported by roads, lakes, 
+rivers and canals.",EN-R3-Q0179,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-019-SPLIT-001,en,CH-04,LU-019,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, printed Mary Ann Shadd Cary caption","Mary Ann Shadd Cary was an outspoken activist in the movement to abolish slavery in the U.S.A. In 1853 she became the first woman publisher in Canada, helping to found and edit The Provincial Freeman, a weekly newspaper dedicated to anti-slavery, black immigration to Canada, temperance (urging people to drink less alcohol) and upholding British rule",EN-R3-Q0180,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-019-SPLIT-002,en,CH-04,LU-019,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, printed Mary Ann Shadd Cary caption","Mary Ann Shadd Cary was an outspoken activist in the movement to abolish slavery in the U.S.A. In 1853 she became the first woman publisher in Canada, helping to found and edit The Provincial Freeman, a weekly newspaper dedicated to anti-slavery, black immigration to Canada, temperance (urging people to drink less alcohol) and upholding British rule",EN-R3-Q0181,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-019-SPLIT-003,en,CH-04,LU-019,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, printed Mary Ann Shadd Cary caption","Mary Ann Shadd Cary was an outspoken activist in the movement to abolish slavery in the U.S.A. In 1853 she became the first woman publisher in Canada, helping to found and edit The Provincial Freeman, a weekly newspaper dedicated to anti-slavery, black immigration to Canada, temperance (urging people to drink less alcohol) and upholding British rule",EN-R3-Q0182,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-019-SPLIT-004,en,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,16,16,"PDF page 16, « Abolition of slavery », Underground Railroad sentence","Thousands of slaves escaped from the United States, followed “the North Star” and settled in Canada via the Underground Railroad, a Christian anti-slavery network.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-EN-LU-019-SPLIT-005,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,16,16,"PDF page 16, « Abolition of slavery », Underground Railroad sentence","Thousands of slaves escaped from the United States, followed “the North Star” and settled in Canada via the Underground Railroad, a Christian anti-slavery network.",EN-R3-Q0183,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-019-SPLIT-006,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, « A growing economy », Hudson’s Bay Company paragraph","The Hudson’s Bay Company, with French, British and Aboriginal employees, came to dominate the trade in the northwest from Fort Garry (Winnipeg) and Fort Edmonton to Fort Langley (near Vancouver) and Fort Victoria—trading posts that later became cities.",EN-R3-Q0184,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-019-SPLIT-007,en,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,16,16,"PDF page 16, « A growing economy », Hudson’s Bay Company paragraph","The Hudson’s Bay Company, with French, British and Aboriginal employees, came to dominate the trade in the northwest from Fort Garry (Winnipeg) and Fort Edmonton to Fort Langley (near Vancouver) and Fort Victoria—trading posts that later became cities.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-EN-LU-019-SPLIT-008,en,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,16,16,"PDF page 16, « A growing economy », Hudson’s Bay Company paragraph","The Hudson’s Bay Company, with French, British and Aboriginal employees, came to dominate the trade in the northwest from Fort Garry (Winnipeg) and Fort Edmonton to Fort Langley (near Vancouver) and Fort Victoria—trading posts that later became cities.",EN-R3-Q0177,MCQ,QUESTION_GENERATED,,One primary question is linked to this eligible fact; overlapping duplicate fact IDs are linked to the same item where applicable.
+VF-R2-EN-LU-020-0001,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0185,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0002,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0186,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0003,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0187,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0004,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0188,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0005,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0189,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0006,en,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-EN-LU-020-0007,en,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0190,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0008,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 4; Full same-page PDF text block(s): 4","After the defeat of Napoleon Bonaparte’s fleet in the Battle of Trafalgar (1805), the Royal Navy ruled the 
+waves. The British Empire, which included Canada, fought to resist Bonaparte’s bid to dominate Europe. 
+This led to American resentment at British interference with their shipping. Believing it would be easy to 
+conquer Canada, the United States launched an invasion in June 1812. The Americans were mistaken. 
+Canadian volunteers and First Nations, including Shawnee led by Chief Tecumseh, supported British 
+soldiers in Canada’s defence. In July, Major-General Sir Isaac Brock captured Detroit but was killed while 
+defending against an American attack at Queenston Heights, near Niagara Falls, a battle the Americans 
+lost. In 1813, Lieutenant-Colonel Charles de Salaberry and 460 soldiers, mostly French Canadiens, 
+turned back 4,000 American invaders at Châteauguay, south of Montreal. In 1813 the Americans 
+burned Government House and the Parliament Buildings in York (now Toronto). In retaliation in 1814, 
+Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and 
+other public buildings in Washington, D.C. Ross died in battle soon afterwards and was buried in Halifax 
+with full military honours.",EN-R3-Q0191,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0010,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,17,17,"PDF page 17, text block 2; Full same-page PDF text block(s): 2","By 1814, the American attempt to conquer Canada had failed. The British paid for a costly Canadian 
+defence system, including the Citadels at Halifax and Québec City, the naval drydock at Halifax and 
+Fort Henry at Kingston—today popular historic sites. The present-day Canada-U.S.A. border is partly an 
+outcome of the War of 1812, which ensured that Canada would remain independent of the United States.",EN-R3-Q0192,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0012,en,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,17,17,"PDF page 17, text block 2; Full same-page PDF text block(s): 2","By 1814, the American attempt to conquer Canada had failed. The British paid for a costly Canadian 
+defence system, including the Citadels at Halifax and Québec City, the naval drydock at Halifax and 
+Fort Henry at Kingston—today popular historic sites. The present-day Canada-U.S.A. border is partly an 
+outcome of the War of 1812, which ensured that Canada would remain independent of the United States.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-EN-LU-020-0013,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 6; Full same-page PDF text block(s): 6","HMS Shannon, a Royal 
+Navy frigate, leads 
+the captured USS 
+Chesapeake into Halifax 
+harbour, 1813. There 
+were also naval battles 
+on the Great Lakes",EN-R3-Q0193,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0014,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,17,17,"PDF page 17, text block 6; Full same-page PDF text block(s): 6","HMS Shannon, a Royal 
+Navy frigate, leads 
+the captured USS 
+Chesapeake into Halifax 
+harbour, 1813. There 
+were also naval battles 
+on the Great Lakes",EN-R3-Q0194,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0015,en,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 7; Full same-page PDF text block(s): 7","Major-General Sir 
+Isaac Brock and Chief 
+Tecumseh. Together, 
+British troops, First 
+Nations and Canadian 
+volunteers defeated an 
+American invasion in 
+1812–14",EN-R3-Q0195,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0016,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,17,17,"PDF page 17, text block 8; Full same-page PDF text block(s): 8","French-Canadian 
+militiamen helped 
+defend Canada in the 
+War of 1812",EN-R3-Q0196,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0018,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 1; Full same-page PDF text block(s): 1","The Duke of Wellington 
+sent some of his best 
+soldiers to defend 
+Canada in 1814. He then 
+chose Bytown (Ottawa) 
+as the endpoint of the 
+Rideau Canal, part 
+of a network of forts 
+to prevent the U.S.A. 
+from invading Canada 
+again. Wellington, who 
+defeated Napoleon in 
+1815, therefore played 
+a direct role in founding 
+the national capital",EN-R3-Q0197,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-EN-LU-020-0019,en,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,17,17,"PDF page 17, text block 0; Full same-page PDF text block(s): 0","In 1813, Laura Secord, 
+pioneer wife and mother 
+of five children, made a 
+dangerous 19-mile 
+(30-km) journey on foot 
+to warn Lieutenant James 
+FitzGibbon of a planned 
+American attack. Her 
+bravery contributed to 
+victory at the Battle of 
+Beaver Dams. She is 
+recognized as a heroine to 
+this day",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-EN-LU-020-0020,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, text block 0; Full same-page PDF text block(s): 0","In 1813, Laura Secord, 
+pioneer wife and mother 
+of five children, made a 
+dangerous 19-mile 
+(30-km) journey on foot 
+to warn Lieutenant James 
+FitzGibbon of a planned 
+American attack. Her 
+bravery contributed to 
+victory at the Battle of 
+Beaver Dams. She is 
+recognized as a heroine to 
+this day",EN-R3-Q0198,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-020-SPLIT-001,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, « War of 1812 », Robert Ross passage","In retaliation in 1814, Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and other public buildings in Washington, DC. Ross died in battle soon afterwards and was buried in Halifax with full military honours.",EN-R3-Q0199,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-020-SPLIT-002,en,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-EN-2021-01,17,17,"PDF page 17, « War of 1812 », Robert Ross passage","In retaliation in 1814, Major-General Robert Ross led an expedition from Nova Scotia that burned down the White House and other public buildings in Washington, DC. Ross died in battle soon afterwards and was buried in Halifax with full military honours.",EN-R3-Q0200,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-020-SPLIT-003,en,CH-04,LU-020,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, printed Duke of Wellington caption","The Duke of Wellington sent some of his best soldiers to defend Canada in 1814. He then chose Bytown (Ottawa) as the endpoint of the Rideau Canal, part of a network of forts intended to prevent the United States from invading Canada again.",EN-R3-Q0201,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-EN-LU-020-SPLIT-004,en,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,17,17,"PDF page 17, printed Duke of Wellington caption","The Duke of Wellington sent some of his best soldiers to defend Canada in 1814. He then chose Bytown (Ottawa) as the endpoint of the Rideau Canal, part of a network of forts intended to prevent the United States from invading Canada again.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-EN-LU-020-SPLIT-005,en,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-EN-2021-01,17,17,"PDF page 17, postwar defence paragraph","The British paid for a costly defence system in Canada, including the Citadels at Halifax and Québec City, the naval drydock at Halifax and Fort Henry at Kingston. These had become popular historic sites by the time the guide was written.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-EN-LU-020-SPLIT-006,en,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-EN-2021-01,17,17,"PDF page 17, postwar defence paragraph","The British paid for a costly defence system in Canada, including the Citadels at Halifax and Québec City, the naval drydock at Halifax and Fort Henry at Kingston. These had become popular historic sites by the time the guide was written.",EN-R3-Q0202,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-019-0001,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,16,16,"PDF page 16, text block 10; Full same-page PDF text block(s): 10","L’esclavage a existé dans le monde entier, en 
+Asie, en Afrique, au Moyen-Orient et jusqu’aux 
+Amériques. Le premier mouvement en faveur 
+de l’abolition du commerce transatlantique 
+des esclaves apparaît au sein du Parlement 
+britannique à la fin des années 1700. En 1793, le 
+Haut-Canada, dirigé par le lieutenant-gouverneur 
+John Graves Simcoe, un officier militaire 
+loyaliste, est la première province de l’Empire 
+à prendre le virage de l’abolition. En 1807, le 
+Parlement britannique interdit la vente et l’achat 
+d’esclaves et abolit ensuite l’esclavage dans tout 
+l’Empire en 1833. Des milliers d’esclaves fuient 
+les États-Unis. Ils suivent « l’étoile du Nord » et 
+s’établissent au Canada grâce au « chemin de fer 
+clandestin », un réseau chrétien antiesclavagiste.",FR-R3-Q0030,TRUE_FALSE,ALREADY_REPRESENTED,,Existing cumulative question retained by ID.
+VF-R2-FR-LU-019-0002,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,16,16,"PDF page 16, text block 10; Full same-page PDF text block(s): 10","L’esclavage a existé dans le monde entier, en 
+Asie, en Afrique, au Moyen-Orient et jusqu’aux 
+Amériques. Le premier mouvement en faveur 
+de l’abolition du commerce transatlantique 
+des esclaves apparaît au sein du Parlement 
+britannique à la fin des années 1700. En 1793, le 
+Haut-Canada, dirigé par le lieutenant-gouverneur 
+John Graves Simcoe, un officier militaire 
+loyaliste, est la première province de l’Empire 
+à prendre le virage de l’abolition. En 1807, le 
+Parlement britannique interdit la vente et l’achat 
+d’esclaves et abolit ensuite l’esclavage dans tout 
+l’Empire en 1833. Des milliers d’esclaves fuient 
+les États-Unis. Ils suivent « l’étoile du Nord » et 
+s’établissent au Canada grâce au « chemin de fer 
+clandestin », un réseau chrétien antiesclavagiste.",FR-R3-Q0165,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-019-0003,fr,CH-04,LU-019,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, text block 10; Full same-page PDF text block(s): 10","L’esclavage a existé dans le monde entier, en 
+Asie, en Afrique, au Moyen-Orient et jusqu’aux 
+Amériques. Le premier mouvement en faveur 
+de l’abolition du commerce transatlantique 
+des esclaves apparaît au sein du Parlement 
+britannique à la fin des années 1700. En 1793, le 
+Haut-Canada, dirigé par le lieutenant-gouverneur 
+John Graves Simcoe, un officier militaire 
+loyaliste, est la première province de l’Empire 
+à prendre le virage de l’abolition. En 1807, le 
+Parlement britannique interdit la vente et l’achat 
+d’esclaves et abolit ensuite l’esclavage dans tout 
+l’Empire en 1833. Des milliers d’esclaves fuient 
+les États-Unis. Ils suivent « l’étoile du Nord » et 
+s’établissent au Canada grâce au « chemin de fer 
+clandestin », un réseau chrétien antiesclavagiste.",FR-R3-Q0166,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-019-0004,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,16,16,"PDF page 16, text block 10; Full same-page PDF text block(s): 10","L’esclavage a existé dans le monde entier, en 
+Asie, en Afrique, au Moyen-Orient et jusqu’aux 
+Amériques. Le premier mouvement en faveur 
+de l’abolition du commerce transatlantique 
+des esclaves apparaît au sein du Parlement 
+britannique à la fin des années 1700. En 1793, le 
+Haut-Canada, dirigé par le lieutenant-gouverneur 
+John Graves Simcoe, un officier militaire 
+loyaliste, est la première province de l’Empire 
+à prendre le virage de l’abolition. En 1807, le 
+Parlement britannique interdit la vente et l’achat 
+d’esclaves et abolit ensuite l’esclavage dans tout 
+l’Empire en 1833. Des milliers d’esclaves fuient 
+les États-Unis. Ils suivent « l’étoile du Nord » et 
+s’établissent au Canada grâce au « chemin de fer 
+clandestin », un réseau chrétien antiesclavagiste.",FR-R3-Q0033,TRUE_FALSE,ALREADY_REPRESENTED,,Existing cumulative question retained by ID.
+VF-R2-FR-LU-019-0006,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, text block 6; Full same-page PDF text block(s): 6","Le lieutenant-colonel 
+John Graves Simcoe est 
+le premier lieutenant-
+gouverneur du Haut-
+Canada. Il fonde la ville 
+de York (aujourd’hui 
+Toronto). Grâce à John 
+Simcoe, le Haut-Canada 
+est la première colonie 
+de l’Empire britannique à 
+abolir l’esclavage",FR-R3-Q0167,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-019-0007,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, text block 10; Full same-page PDF text block(s): 10","L’esclavage a existé dans le monde entier, en 
+Asie, en Afrique, au Moyen-Orient et jusqu’aux 
+Amériques. Le premier mouvement en faveur 
+de l’abolition du commerce transatlantique 
+des esclaves apparaît au sein du Parlement 
+britannique à la fin des années 1700. En 1793, le 
+Haut-Canada, dirigé par le lieutenant-gouverneur 
+John Graves Simcoe, un officier militaire 
+loyaliste, est la première province de l’Empire 
+à prendre le virage de l’abolition. En 1807, le 
+Parlement britannique interdit la vente et l’achat 
+d’esclaves et abolit ensuite l’esclavage dans tout 
+l’Empire en 1833. Des milliers d’esclaves fuient 
+les États-Unis. Ils suivent « l’étoile du Nord » et 
+s’établissent au Canada grâce au « chemin de fer 
+clandestin », un réseau chrétien antiesclavagiste.",FR-R3-Q0168,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-019-0008,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,16,16,"PDF page 16, text block 8; Full same-page PDF text block(s): 8","Mary Ann Shadd Cary 
+est une militante 
+au franc-parler du 
+mouvement visant 
+à abolir l’esclavage 
+aux États-Unis. En 
+1853, elle devient la 
+première éditrice au 
+Canada, contribuant à 
+fonder et à diriger The 
+Provincial Freeman, un 
+hebdomadaire dédié à la 
+lutte contre l’esclavage, 
+à la promotion de 
+l’immigration noire 
+au Canada et de la 
+modération (incitant 
+les gens à boire moins 
+d’alcool), et au soutien 
+du pouvoir britannique",FR-R3-Q0038,TRUE_FALSE,ALREADY_REPRESENTED,,Existing cumulative question retained by ID.
+VF-R2-FR-LU-019-0010,fr,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,16,16,"PDF page 16, text block 12; Full same-page PDF text block(s): 12","Les premières entreprises au Canada, formées 
+sous les régimes français et britannique, se 
+font concurrence pour la traite des fourrures. 
+La Compagnie de la Baie d’Hudson, dont 
+les employés sont français, britanniques et 
+autochtones, en vient à dominer le commerce 
+dans le Nord-Ouest, de Fort Garry (Winnipeg) et 
+Fort Edmonton à Fort Langley (près de Vancouver) 
+et Fort Victoria – des postes de traite devenus 
+plus tard des villes.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-019-0012,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, text block 12; Full same-page PDF text block(s): 12","Les premières entreprises au Canada, formées 
+sous les régimes français et britannique, se 
+font concurrence pour la traite des fourrures. 
+La Compagnie de la Baie d’Hudson, dont 
+les employés sont français, britanniques et 
+autochtones, en vient à dominer le commerce 
+dans le Nord-Ouest, de Fort Garry (Winnipeg) et 
+Fort Edmonton à Fort Langley (près de Vancouver) 
+et Fort Victoria – des postes de traite devenus 
+plus tard des villes.",FR-R3-Q0169,MCQ,QUESTION_GENERATED,,One primary question is linked to this eligible fact; overlapping duplicate fact IDs are linked to the same item where applicable.
+VF-R2-FR-LU-019-0013,fr,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,16,16,"PDF page 16, text block 13; Full same-page PDF text block(s): 13","Les premières institutions financières voient 
+le jour à la fin du dix-huitième siècle et au 
+début du dix-neuvième siècle. La Bourse de 
+Montréal est créée en 1832. Pendant des siècles, 
+l’économie du Canada repose essentiellement 
+sur l’agriculture et l’exportation de ressources 
+naturelles, comme la fourrure, le poisson et 
+le bois de sciage, qui sont transportées par 
+les routes, les lacs, les rivières, les fleuves et 
+les canaux.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-019-0014,fr,CH-04,LU-019,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, text block 13; Full same-page PDF text block(s): 13","Les premières institutions financières voient 
+le jour à la fin du dix-huitième siècle et au 
+début du dix-neuvième siècle. La Bourse de 
+Montréal est créée en 1832. Pendant des siècles, 
+l’économie du Canada repose essentiellement 
+sur l’agriculture et l’exportation de ressources 
+naturelles, comme la fourrure, le poisson et 
+le bois de sciage, qui sont transportées par 
+les routes, les lacs, les rivières, les fleuves et 
+les canaux.",FR-R3-Q0170,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-019-SPLIT-001,fr,CH-04,LU-019,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, légende imprimée de Mary Ann Shadd Cary","Mary Ann Shadd Cary est une militante au franc-parler du mouvement visant à abolir l’esclavage aux États-Unis. En 1853, elle devient la première éditrice au Canada, contribuant à fonder et à diriger The Provincial Freeman, un hebdomadaire dédié à la lutte contre l’esclavage, à la promotion de l’immigration noire au Canada et de la modération (incitant les gens à boire moins d’alcool), et au soutien du pouvoir britannique.",FR-R3-Q0171,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-019-SPLIT-002,fr,CH-04,LU-019,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, légende imprimée de Mary Ann Shadd Cary","Mary Ann Shadd Cary est une militante au franc-parler du mouvement visant à abolir l’esclavage aux États-Unis. En 1853, elle devient la première éditrice au Canada, contribuant à fonder et à diriger The Provincial Freeman, un hebdomadaire dédié à la lutte contre l’esclavage, à la promotion de l’immigration noire au Canada et de la modération (incitant les gens à boire moins d’alcool), et au soutien du pouvoir britannique.",FR-R3-Q0172,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-019-SPLIT-003,fr,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,16,16,"PDF page 16, légende imprimée de Mary Ann Shadd Cary","Mary Ann Shadd Cary est une militante au franc-parler du mouvement visant à abolir l’esclavage aux États-Unis. En 1853, elle devient la première éditrice au Canada, contribuant à fonder et à diriger The Provincial Freeman, un hebdomadaire dédié à la lutte contre l’esclavage, à la promotion de l’immigration noire au Canada et de la modération (incitant les gens à boire moins d’alcool), et au soutien du pouvoir britannique.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-FR-LU-019-SPLIT-004,fr,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,16,16,"PDF page 16, « Abolition de l’esclavage », phrase sur le chemin de fer clandestin","Des milliers d’esclaves fuient les États-Unis. Ils suivent « l’étoile du Nord » et s’établissent au Canada grâce au « chemin de fer clandestin », un réseau chrétien antiesclavagiste.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-FR-LU-019-SPLIT-005,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,16,16,"PDF page 16, « Abolition de l’esclavage », phrase sur le chemin de fer clandestin","Des milliers d’esclaves fuient les États-Unis. Ils suivent « l’étoile du Nord » et s’établissent au Canada grâce au « chemin de fer clandestin », un réseau chrétien antiesclavagiste.",FR-R3-Q0173,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-019-SPLIT-006,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, « Une économie en croissance », paragraphe sur la Compagnie de la Baie d’Hudson","La Compagnie de la Baie d’Hudson, dont les employés sont français, britanniques et autochtones, en vient à dominer le commerce dans le Nord-Ouest, de Fort Garry (Winnipeg) et Fort Edmonton à Fort Langley (près de Vancouver) et Fort Victoria – des postes de traite devenus plus tard des villes.",FR-R3-Q0174,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-019-SPLIT-007,fr,CH-04,LU-019,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,16,16,"PDF page 16, « Une économie en croissance », paragraphe sur la Compagnie de la Baie d’Hudson","La Compagnie de la Baie d’Hudson, dont les employés sont français, britanniques et autochtones, en vient à dominer le commerce dans le Nord-Ouest, de Fort Garry (Winnipeg) et Fort Edmonton à Fort Langley (près de Vancouver) et Fort Victoria – des postes de traite devenus plus tard des villes.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2.1-FR-LU-019-SPLIT-008,fr,CH-04,LU-019,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,16,16,"PDF page 16, « Une économie en croissance », paragraphe sur la Compagnie de la Baie d’Hudson","La Compagnie de la Baie d’Hudson, dont les employés sont français, britanniques et autochtones, en vient à dominer le commerce dans le Nord-Ouest, de Fort Garry (Winnipeg) et Fort Edmonton à Fort Langley (près de Vancouver) et Fort Victoria – des postes de traite devenus plus tard des villes.",FR-R3-Q0169,MCQ,QUESTION_GENERATED,,One primary question is linked to this eligible fact; overlapping duplicate fact IDs are linked to the same item where applicable.
+VF-R2-FR-LU-020-0001,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0175,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0002,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0176,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0003,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0177,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0004,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0178,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0005,fr,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-020-0006,fr,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0179,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0007,fr,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0180,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0008,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0181,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0009,fr,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0182,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0010,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, text block 3; Full same-page PDF text block(s): 3","Après la défaite de la flotte de Napoléon Bonaparte à la bataille de Trafalgar (1805), la Royal Navy domine 
+sur la mer. L’Empire britannique, dont le Canada fait partie, résiste à Bonaparte qui cherche à dominer 
+l’Europe. Cet affrontement amène les Britanniques à s’ingérer dans le commerce maritime des Américains, 
+ce que ces derniers acceptent mal. Convaincus qu’il sera facile de s’emparer du Canada, les États-Unis 
+lancent une invasion en juin 1812. Mais les Américains se trompent. Des volontaires canadiens et des 
+membres des Premières Nations, dont des Shawnees dirigés par le chef Tecumseh, aident les soldats 
+britanniques à défendre le Canada. En juillet, le major­-général sir Isaac Brock s’empare de Detroit, mais 
+il est tué lors d’une attaque américaine à Queenston Heights, près de Niagara Falls, attaque qui sera tout 
+de même repoussée avec succès. En 1813, le lieutenant-colonel Charles de Salaberry et 460 soldats, 
+pour la plupart des Canadiens français, refoulent 4 000 envahisseurs américains à Châteauguay, au sud 
+de Montréal. En 1813, les Américains incendient la résidence du gouverneur général et les édifices du 
+Parlement à York (aujourd’hui Toronto). En guise de représailles, en 1814, le major­-général Robert Ross 
+quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et 
+d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec 
+tous les honneurs militaires.",FR-R3-Q0183,TRUE_FALSE,QUESTION_GENERATED,,One primary question is linked to this eligible fact; overlapping duplicate fact IDs are linked to the same item where applicable.
+VF-R2-FR-LU-020-0011,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, text block 10; Full same-page PDF text block(s): 10","En 1814, la tentative de conquête du Canada par les Américains est un échec complet. Les Britanniques 
+mettent en place un coûteux système de défense au Canada, notamment les citadelles de Halifax et 
+de Québec, la cale sèche à Halifax et Fort Henry à Kingston, qui sont aujourd’hui des lieux historiques 
+populaires. La frontière canado-américaine actuelle a été en partie tracée à la suite de la guerre de 1812, 
+qui a permis de garantir que le Canada resterait indépendant des États-Unis.",FR-R3-Q0184,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0013,fr,CH-04,LU-020,MANUAL_EDITORIAL_REVIEW_ONLY,COMPOUND_OR_CONTEXTUAL_FACT,STABLE,NOT_ELIGIBLE,SRC-FR-2021-01,17,17,"PDF page 17, text block 10; Full same-page PDF text block(s): 10","En 1814, la tentative de conquête du Canada par les Américains est un échec complet. Les Britanniques 
+mettent en place un coûteux système de défense au Canada, notamment les citadelles de Halifax et 
+de Québec, la cale sèche à Halifax et Fort Henry à Kingston, qui sont aujourd’hui des lieux historiques 
+populaires. La frontière canado-américaine actuelle a été en partie tracée à la suite de la guerre de 1812, 
+qui a permis de garantir que le Canada resterait indépendant des États-Unis.",,,MANUAL_EDITORIAL_REVIEW_ONLY,MANUAL_EDITORIAL_REVIEW_ONLY,Multiple clauses remain in this source statement; manual question segmentation is required.
+VF-R2-FR-LU-020-0014,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 5; Full same-page PDF text block(s): 5","Le HMS Shannon, 
+bâtiment de la Royal 
+Navy, guide l’USS 
+Chesapeake, qu’il a 
+capturé, dans le port 
+de Halifax, en 1813. Il 
+y a aussi des batailles 
+navales sur les Grands 
+Lacs",FR-R3-Q0185,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0015,fr,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 6; Full same-page PDF text block(s): 6","Le major-général 
+Isaac Brock et le chef 
+Tecumseh. Ensemble, les 
+troupes britanniques, les 
+Premières Nations et les 
+volontaires canadiens 
+repoussent une invasion 
+américaine en 1812-1814",FR-R3-Q0186,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0016,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, text block 8; Full same-page PDF text block(s): 8","Des miliciens canadiens- 
+français ont aidé à 
+défendre le Canada 
+pendant la guerre de 
+1812",FR-R3-Q0187,TRUE_FALSE,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0018,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 1; Full same-page PDF text block(s): 1","Le duc de Wellington a 
+envoyé quelques-uns 
+de ses meilleurs soldats 
+pour défendre le Canada 
+en 1814. Il a ensuite 
+décidé de terminer le 
+canal Rideau à Bytown 
+(Ottawa) dans le cadre 
+de la mise en place d’un 
+réseau de forts visant à 
+empêcher les États-Unis 
+d’envahir encore une fois 
+le Canada. Wellington, 
+qui a vaincu Napoléon en 
+1815, a donc joué un rôle 
+direct dans la fondation 
+de la capitale nationale",FR-R3-Q0188,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2-FR-LU-020-0019,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, text block 0; Full same-page PDF text block(s): 0","En 1813, Laura Secord, 
+pionnière et mère de 
+cinq enfants, a entrepris 
+une marche dangereuse 
+de 19 miles (30 km) afin 
+d’avertir le lieutenant 
+James FitzGibbon d’une 
+attaque planifiée par les 
+Américains. Sa bravoure 
+a contribué à la victoire 
+remportée à Beaver Dams. 
+Son héroïsme est encore 
+reconnu aujourd’hui",FR-R3-Q0189,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-020-SPLIT-001,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_TRUE_FALSE,SRC-FR-2021-01,17,17,"PDF page 17, « La guerre de 1812 », passage sur Robert Ross","En guise de représailles, en 1814, le major-général Robert Ross quitte la Nouvelle-Écosse à la tête d’une expédition qui se solde par l’incendie de la Maison-Blanche et d’autres édifices publics à Washington D.C. Ross meurt au combat peu après et est enterré à Halifax avec tous les honneurs militaires.",FR-R3-Q0183,TRUE_FALSE,QUESTION_GENERATED,,One primary question is linked to this eligible fact; overlapping duplicate fact IDs are linked to the same item where applicable.
+VF-R2.1-FR-LU-020-SPLIT-002,fr,CH-04,LU-020,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, légende imprimée du duc de Wellington",Le duc de Wellington a envoyé quelques-uns de ses meilleurs soldats défendre le Canada en 1814. Il a ensuite décidé de terminer le canal Rideau à Bytown (Ottawa) dans le cadre de la mise en place d’un réseau de forts visant à empêcher les États-Unis d’envahir encore une fois le Canada.,FR-R3-Q0190,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-020-SPLIT-003,fr,CH-04,LU-020,CAPTION_QUESTION_ONLY,CAPTION_SUPPORTED_SINGLE,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, légende imprimée du duc de Wellington",Le duc de Wellington a envoyé quelques-uns de ses meilleurs soldats défendre le Canada en 1814. Il a ensuite décidé de terminer le canal Rideau à Bytown (Ottawa) dans le cadre de la mise en place d’un réseau de forts visant à empêcher les États-Unis d’envahir encore une fois le Canada.,FR-R3-Q0191,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-020-SPLIT-004,fr,CH-04,LU-020,LIST_QUESTION_ONLY,SOURCE_DEFINED_GROUPED_LIST,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, paragraphe sur la défense après la guerre","Les Britanniques mettent en place un coûteux système de défense au Canada, notamment les citadelles de Halifax et de Québec, la cale sèche à Halifax et Fort Henry à Kingston, qui sont aujourd’hui des lieux historiques populaires.",FR-R3-Q0192,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.
+VF-R2.1-FR-LU-020-SPLIT-005,fr,CH-04,LU-020,STANDARD,ATOMIC_SINGLE_REVIEWED,STABLE,SUITABLE_FOR_MCQ,SRC-FR-2021-01,17,17,"PDF page 17, paragraphe sur la défense après la guerre","Les Britanniques mettent en place un coûteux système de défense au Canada, notamment les citadelles de Halifax et de Québec, la cale sèche à Halifax et Fort Henry à Kingston, qui sont aujourd’hui des lieux historiques populaires.",FR-R3-Q0193,MCQ,QUESTION_GENERATED,,One primary question generated and linked by TESTED relation.

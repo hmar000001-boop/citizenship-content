@@ -1,0 +1,274 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-R2-EN-LU-019-0002,EN-R3-Q0171,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-018-0003,EN-R3-Q0172,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,"The Province of Quebec is named in the guide as a later colonial designation, not as the province associated with Simcoe’s 1793 move toward abolition."
+VF-R2-EN-LU-018-0002,EN-R3-Q0172,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,"Nova Scotia is identified elsewhere as a colony with an elected assembly, not as the province associated with Simcoe’s 1793 action."
+VF-R2-EN-LU-019-0003,EN-R3-Q0172,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,
+VF-R2-EN-LU-017-0005,EN-R3-Q0172,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,D,"New France is discussed as the French colonial territory, not the province named in the 1793 abolition passage."
+VF-R2-EN-LU-019-0003,EN-R3-Q0172,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-018-0003,EN-R3-Q0173,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,"The guide identifies Québec as the centre of the former Province of Quebec, not as the city Simcoe founded."
+VF-R2-EN-LU-018-0002,EN-R3-Q0173,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,Halifax is identified as the site of Nova Scotia’s first representative assembly.
+VF-R2-EN-LU-019-0014,EN-R3-Q0173,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"Montreal is associated with the Stock Exchange opened in 1832, not with Simcoe’s founding of York."
+VF-R2-EN-LU-019-0006,EN-R3-Q0173,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,
+VF-R2-EN-LU-019-0006,EN-R3-Q0173,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-019-0014,EN-R3-Q0174,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,The Montreal Stock Exchange is dated to 1832 in the economy paragraph; it is not attributed to Simcoe.
+VF-R2-EN-LU-019-0007,EN-R3-Q0174,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,
+VF-R2-EN-LU-019-0002,EN-R3-Q0174,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,The first movement is located in the British Parliament; the caption’s Simcoe claim concerns Upper Canada.
+VF-R2-EN-LU-019-0006,EN-R3-Q0174,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,The guide links York’s founding to Simcoe but separately dates Mary Ann Shadd Cary’s first-woman-publisher milestone to 1853.
+VF-R2.1-EN-LU-019-SPLIT-001,EN-R3-Q0174,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,The guide links York’s founding to Simcoe but separately dates Mary Ann Shadd Cary’s first-woman-publisher milestone to 1853.
+VF-R2-EN-LU-019-0007,EN-R3-Q0174,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-019-0008,EN-R3-Q0175,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-019-0011,EN-R3-Q0176,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,
+VF-R2-EN-LU-019-0014,EN-R3-Q0176,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,"The Stock Exchange is described as a financial institution opened in 1832, not a trade competed for by the first companies."
+VF-R2-EN-LU-019-0002,EN-R3-Q0176,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"The guide discusses the movement to abolish the transatlantic slave trade, not as the business competed for by the first Canadian companies."
+VF-R2-EN-LU-019-0004,EN-R3-Q0176,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"The guide discusses the movement to abolish the transatlantic slave trade, not as the business competed for by the first Canadian companies."
+VF-R2-EN-LU-019-0015,EN-R3-Q0176,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,"The guide names farming and natural-resource exports such as fur, fish and timber, not wheat and manufactured goods in this passage."
+VF-R2-EN-LU-019-0011,EN-R3-Q0176,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-019-0014,EN-R3-Q0177,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,Financial institutions are discussed separately; the guide says the trading posts later became cities.
+VF-R2-EN-LU-020-0008,EN-R3-Q0177,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,The Parliament Buildings are named in the War of 1812 account as buildings burned at York.
+VF-R2-EN-LU-019-0013,EN-R3-Q0177,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,
+VF-R2.1-EN-LU-019-SPLIT-008,EN-R3-Q0177,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,
+VF-R2.1-EN-LU-020-SPLIT-006,EN-R3-Q0177,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"A naval drydock is listed as part of a later defence system, not as the outcome of the fur-trade posts."
+VF-R2-EN-LU-019-0013,EN-R3-Q0177,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2.1-EN-LU-019-SPLIT-008,EN-R3-Q0177,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-019-0003,EN-R3-Q0178,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,1793 is the year associated with Upper Canada’s move toward abolition.
+VF-R2-EN-LU-019-0014,EN-R3-Q0178,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,
+VF-R2-EN-LU-019-0004,EN-R3-Q0178,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,1807 is the year the British Parliament prohibited the buying and selling of slaves.
+VF-R2.1-EN-LU-019-SPLIT-001,EN-R3-Q0178,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,1853 is the year Mary Ann Shadd Cary became the first woman publisher in Canada.
+VF-R2-EN-LU-019-0014,EN-R3-Q0178,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-019-0015,EN-R3-Q0179,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,
+VF-R2-EN-LU-019-0015,EN-R3-Q0179,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,Farming is described as an economic base and roads and canals as transport routes; they are not the three natural resources named.
+VF-R2-EN-LU-019-0006,EN-R3-Q0179,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"These are place names mentioned in the guide, not natural resources exported."
+VF-R2-EN-LU-019-0014,EN-R3-Q0179,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"These are place names mentioned in the guide, not natural resources exported."
+VF-R2-EN-LU-018-0002,EN-R3-Q0179,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"These are place names mentioned in the guide, not natural resources exported."
+VF-R2-EN-LU-019-0015,EN-R3-Q0179,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,"The cited list names fur, fish and timber; it does not list gold, cotton or coal."
+VF-R2-EN-LU-019-0015,EN-R3-Q0179,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-020-0020,EN-R3-Q0180,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,"Laura Secord is associated with the 1813 warning journey and Beaver Dams, not the 1853 publishing milestone."
+VF-R2-EN-LU-020-0005,EN-R3-Q0180,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,Tecumseh is identified in the War of 1812 account as a Shawnee leader.
+VF-R2-EN-LU-020-0018,EN-R3-Q0180,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"Wellington is associated with Napoleon’s defeat in 1815 and the founding of the national capital, not Canadian publishing."
+VF-R2.1-EN-LU-019-SPLIT-001,EN-R3-Q0180,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,
+VF-R2.1-EN-LU-019-SPLIT-001,EN-R3-Q0180,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2.1-EN-LU-019-SPLIT-006,EN-R3-Q0181,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,"The Hudson’s Bay Company is identified as a trading company, not as a weekly newspaper."
+VF-R2.1-EN-LU-019-SPLIT-005,EN-R3-Q0181,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,"The Underground Railroad is described as a Christian anti-slavery network, not a newspaper."
+VF-R2.1-EN-LU-019-SPLIT-002,EN-R3-Q0181,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,
+VF-R2-EN-LU-019-0002,EN-R3-Q0181,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,"The British Parliament is the institution where the first abolition movement emerged, not the newspaper title."
+VF-R2.1-EN-LU-019-SPLIT-002,EN-R3-Q0181,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2.1-EN-LU-020-SPLIT-006,EN-R3-Q0182,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,"The forts and defence system are discussed in the later War of 1812 material, not among the newspaper’s stated purposes."
+VF-R2.1-EN-LU-019-SPLIT-003,EN-R3-Q0182,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,
+VF-R2-EN-LU-019-0011,EN-R3-Q0182,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"The fur trade is discussed in the economy paragraph, not as a purpose of The Provincial Freeman."
+VF-R2-EN-LU-019-0014,EN-R3-Q0182,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,The Stock Exchange and early financial institutions are discussed separately from the newspaper caption.
+VF-R2.1-EN-LU-019-SPLIT-003,EN-R3-Q0182,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2.1-EN-LU-019-SPLIT-005,EN-R3-Q0183,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2.1-EN-LU-019-SPLIT-006,EN-R3-Q0184,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,A,
+VF-R2-EN-LU-019-0011,EN-R3-Q0184,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,"The guide names French, British and Aboriginal employees; it does not give this alternative group."
+VF-R2-EN-LU-020-0003,EN-R3-Q0184,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"The guide names French, British and Aboriginal employees; it does not give this alternative group."
+VF-R2-EN-LU-019-0011,EN-R3-Q0184,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,The company’s employee list in the guide does not include this alternative combination.
+VF-R2-EN-LU-020-0005,EN-R3-Q0184,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"The War of 1812 passage discusses British soldiers and Canadian/First Nations support, not the company’s employee list."
+VF-R2.1-EN-LU-019-SPLIT-006,EN-R3-Q0184,en,TESTED,SRC-EN-2021-01,16,16,,Primary tested fact.
+VF-R2-EN-LU-020-0001,EN-R3-Q0185,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0018,EN-R3-Q0186,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,"Wellington is described as the leader who defeated Napoleon in 1815, not the ruler whose attempt to dominate Europe was being resisted."
+VF-R2-EN-LU-020-0005,EN-R3-Q0186,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,Tecumseh is identified as a Shawnee leader who helped defend Canada.
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0186,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"Robert Ross is associated with the 1814 expedition to Washington, not with the attempt to dominate Europe."
+VF-R2-EN-LU-020-0002,EN-R3-Q0186,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,
+VF-R2-EN-LU-020-0002,EN-R3-Q0186,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0003,EN-R3-Q0187,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0008,EN-R3-Q0188,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,"1813 is associated in the guide with the burning of buildings at York, not with the US invasion month."
+VF-R2-EN-LU-020-0008,EN-R3-Q0188,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,1813 is associated with the burning of buildings at York and the fighting at Châteauguay.
+VF-R2-EN-LU-020-0007,EN-R3-Q0188,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,1813 is associated with the burning of buildings at York and the fighting at Châteauguay.
+VF-R2-EN-LU-020-0004,EN-R3-Q0188,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,
+VF-R2-EN-LU-020-0010,EN-R3-Q0188,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,1814 is associated with the failed attempt to conquer Canada and the Robert Ross expedition.
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0188,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,1814 is associated with the failed attempt to conquer Canada and the Robert Ross expedition.
+VF-R2-EN-LU-020-0004,EN-R3-Q0188,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2.1-EN-LU-020-SPLIT-003,EN-R3-Q0189,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,Wellington’s soldiers are mentioned in a separate caption; the War of 1812 text names Canadian volunteers and First Nations as supporters.
+VF-R2-EN-LU-020-0005,EN-R3-Q0189,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,
+VF-R2-EN-LU-020-0013,EN-R3-Q0189,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"The Royal Navy and British Parliament appear elsewhere in the guide, but they are not the supporting groups named in this sentence."
+VF-R2-EN-LU-019-0002,EN-R3-Q0189,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,"The Royal Navy and British Parliament appear elsewhere in the guide, but they are not the supporting groups named in this sentence."
+VF-R2-EN-LU-020-0008,EN-R3-Q0189,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"American forces are described as burning buildings at York, not supporting Canada’s defence."
+VF-R2-EN-LU-020-0005,EN-R3-Q0189,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0007,EN-R3-Q0190,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,
+VF-R2-EN-LU-020-0007,EN-R3-Q0190,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"The guide distinguishes 460 defenders from 4,000 American invaders; this option reverses those numbers and sides."
+VF-R2-EN-LU-020-0020,EN-R3-Q0190,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"Laura Secord is connected with Beaver Dams, not the force at Châteauguay."
+VF-R2-EN-LU-020-0013,EN-R3-Q0190,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"HMS Shannon is part of a naval caption about Halifax harbour, not the land force at Châteauguay."
+VF-R2-EN-LU-020-0007,EN-R3-Q0190,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0191,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,"Those buildings are associated with Robert Ross’s 1814 expedition to Washington, not the 1813 burning at York."
+VF-R2.1-EN-LU-020-SPLIT-006,EN-R3-Q0191,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"The citadels are listed as part of a costly Canadian defence system, not as the buildings burned at York."
+VF-R2.1-EN-LU-020-SPLIT-006,EN-R3-Q0191,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"These are defence installations named in another paragraph, not the York buildings burned in 1813."
+VF-R2-EN-LU-020-0008,EN-R3-Q0191,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,
+VF-R2-EN-LU-020-0008,EN-R3-Q0191,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0010,EN-R3-Q0192,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0008,EN-R3-Q0193,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,York is the location where the guide says Government House and the Parliament Buildings were burned.
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0193,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,Washington is the destination of Robert Ross’s expedition in a separate 1814 account.
+VF-R2-EN-LU-020-0013,EN-R3-Q0193,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,
+VF-R2-EN-LU-020-0007,EN-R3-Q0193,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"Montreal is identified as south of the Châteauguay battlefield, not as the harbour in the naval caption."
+VF-R2-EN-LU-020-0013,EN-R3-Q0193,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0014,EN-R3-Q0194,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0002,EN-R3-Q0195,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,Napoleon is the European leader resisted by the British Empire; he is not part of the group named in the caption.
+VF-R2-EN-LU-020-0015,EN-R3-Q0195,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0195,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"Ross is linked with the Washington expedition, while the caption lists Brock, Tecumseh and several groups."
+VF-R2-EN-LU-020-0013,EN-R3-Q0195,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"Ross is linked with the Washington expedition, while the caption lists Brock, Tecumseh and several groups."
+VF-R2-EN-LU-020-0007,EN-R3-Q0195,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,This is the separate Châteauguay force described in the text; the caption names a broader group for 1812–14.
+VF-R2-EN-LU-020-0015,EN-R3-Q0195,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0016,EN-R3-Q0196,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0018,EN-R3-Q0197,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,
+VF-R2-EN-LU-020-0002,EN-R3-Q0197,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,Napoleon is the leader Wellington defeated; the guide attributes the role in founding the capital to Wellington.
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0197,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"Ross is associated with the 1814 expedition to Washington, not the founding of the national capital."
+VF-R2-EN-LU-020-0005,EN-R3-Q0197,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"Tecumseh is associated with the defence of Canada during the War of 1812, not the national-capital claim."
+VF-R2-EN-LU-020-0018,EN-R3-Q0197,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0007,EN-R3-Q0198,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,Châteauguay is associated with Charles de Salaberry and the 460 soldiers.
+VF-R2-EN-LU-020-0001,EN-R3-Q0198,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,Trafalgar is the 1805 naval battle that opens the guide’s account.
+VF-R2-EN-LU-020-0008,EN-R3-Q0198,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"The source describes buildings burned at York in 1813, not a battle associated with Laura Secord."
+VF-R2-EN-LU-020-0020,EN-R3-Q0198,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,
+VF-R2-EN-LU-020-0020,EN-R3-Q0198,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0008,EN-R3-Q0199,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,York is where American forces burned Government House and the Parliament Buildings in 1813.
+VF-R2-EN-LU-020-0013,EN-R3-Q0199,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"Halifax is linked to the naval caption and Ross’s burial, not the buildings burned by his expedition."
+VF-R2.1-EN-LU-020-SPLIT-002,EN-R3-Q0199,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"Halifax is linked to the naval caption and Ross’s burial, not the buildings burned by his expedition."
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0199,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,
+VF-R2-EN-LU-020-0007,EN-R3-Q0199,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"Châteauguay is the location of the 1813 land battle, not Ross’s expedition."
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0199,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2.1-EN-LU-020-SPLIT-002,EN-R3-Q0200,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-EN-LU-020-0001,EN-R3-Q0201,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,1805 is the year of the Battle of Trafalgar.
+VF-R2.1-EN-LU-020-SPLIT-003,EN-R3-Q0201,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,
+VF-R2-EN-LU-020-0004,EN-R3-Q0201,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,1812 is the year the United States launched its invasion of Canada.
+VF-R2-EN-LU-020-0008,EN-R3-Q0201,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,1813 is associated with the burning of buildings at York and the HMS Shannon caption.
+VF-R2-EN-LU-020-0013,EN-R3-Q0201,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,1813 is associated with the burning of buildings at York and the HMS Shannon caption.
+VF-R2.1-EN-LU-020-SPLIT-003,EN-R3-Q0201,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2.1-EN-LU-020-SPLIT-006,EN-R3-Q0202,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,A,
+VF-R2-EN-LU-020-0007,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"These are locations in the wartime narrative, not the set of post-war defence installations."
+VF-R2-EN-LU-020-0008,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"These are locations in the wartime narrative, not the set of post-war defence installations."
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,B,"These are locations in the wartime narrative, not the set of post-war defence installations."
+VF-R2-EN-LU-020-0013,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"These are places in the wartime narrative, not the set of post-war defence installations."
+VF-R2-EN-LU-020-0008,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"These are places in the wartime narrative, not the set of post-war defence installations."
+VF-R2-EN-LU-020-0007,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,C,"These are places in the wartime narrative, not the set of post-war defence installations."
+VF-R2-EN-LU-020-0008,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"These are buildings named in the account of wartime destruction, not the historic defence sites."
+VF-R2.1-EN-LU-020-SPLIT-001,EN-R3-Q0202,en,DISTRACTOR_OPTION_EVIDENCE,SRC-EN-2021-01,17,17,D,"These are buildings named in the account of wartime destruction, not the historic defence sites."
+VF-R2.1-EN-LU-020-SPLIT-006,EN-R3-Q0202,en,TESTED,SRC-EN-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-019-0002,FR-R3-Q0165,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-018-0003,FR-R3-Q0166,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,"La province de Québec est nommée dans le contexte colonial, mais le passage de 1793 associe Simcoe au Haut-Canada."
+VF-R2-FR-LU-019-0003,FR-R3-Q0166,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,
+VF-R2-FR-LU-018-0002,FR-R3-Q0166,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,C,"La Nouvelle-Écosse est associée à sa première assemblée représentative, et non à l’action de Simcoe en 1793."
+VF-R2-FR-LU-017-0006,FR-R3-Q0166,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,D,"La France et la Grande-Bretagne sont nommées dans le contexte des rivalités impériales, pas comme la province de Simcoe."
+VF-R2-FR-LU-019-0003,FR-R3-Q0166,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-018-0003,FR-R3-Q0167,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,Québec est le centre de l’ancienne province de Québec; le guide attribue à Simcoe la fondation de York.
+VF-R2-FR-LU-018-0002,FR-R3-Q0167,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,Halifax est mentionnée comme lieu de la première assemblée représentative de la Nouvelle-Écosse.
+VF-R2-FR-LU-019-0006,FR-R3-Q0167,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,C,
+VF-R2.1-FR-LU-020-SPLIT-003,FR-R3-Q0167,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"Bytown est mentionnée dans la légende du canal Rideau, pas comme la ville fondée par Simcoe."
+VF-R2-FR-LU-019-0006,FR-R3-Q0167,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-019-0004,FR-R3-Q0168,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,"L’abolition dans tout l’Empire est associée à 1833, tandis que la formulation principale pour 1793 est plus nuancée."
+VF-R2-FR-LU-019-0004,FR-R3-Q0168,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,"Cette interdiction est associée à 1807, et non à la formulation concernant le Haut-Canada en 1793."
+VF-R2-FR-LU-020-0009,FR-R3-Q0168,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Cette expédition est associée à Robert Ross en 1814, et non à l’action de Simcoe en 1793."
+VF-R2-FR-LU-019-0007,FR-R3-Q0168,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,D,
+VF-R2-FR-LU-019-0007,FR-R3-Q0168,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-019-0012,FR-R3-Q0169,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,
+VF-R2.1-FR-LU-019-SPLIT-008,FR-R3-Q0169,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,
+VF-R2.1-FR-LU-020-SPLIT-004,FR-R3-Q0169,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"La liste des installations défensives décrit un autre groupe de lieux, pas le devenir des postes de traite."
+VF-R2-FR-LU-020-0008,FR-R3-Q0169,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Les édifices du Parlement sont nommés dans le récit de l’incendie de York en 1813.
+VF-R2.1-FR-LU-020-SPLIT-004,FR-R3-Q0169,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"La cale sèche d’Halifax est une installation de défense, pas la transformation décrite pour les postes de traite."
+VF-R2-FR-LU-019-0012,FR-R3-Q0169,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2.1-FR-LU-019-SPLIT-008,FR-R3-Q0169,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-019-0014,FR-R3-Q0170,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,
+VF-R2-FR-LU-019-0014,FR-R3-Q0170,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,L’agriculture est une base de l’économie et les routes et canaux sont des voies de transport; ce ne sont pas les trois ressources naturelles citées.
+VF-R2-FR-LU-020-0008,FR-R3-Q0170,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Ces noms désignent des lieux cités dans le récit, et non des ressources naturelles."
+VF-R2.1-FR-LU-020-SPLIT-003,FR-R3-Q0170,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Ces noms désignent des lieux cités dans le récit, et non des ressources naturelles."
+VF-R2-FR-LU-020-0007,FR-R3-Q0170,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Ces noms désignent des lieux cités dans le récit, et non des ressources naturelles."
+VF-R2-FR-LU-019-0014,FR-R3-Q0170,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,D,"Le passage nomme la fourrure, le poisson et le bois de sciage, et non ces trois ressources."
+VF-R2-FR-LU-019-0014,FR-R3-Q0170,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-020-0019,FR-R3-Q0171,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"Laura Secord est associée au récit de sa marche et à Beaver Dams, pas à l’édition en 1853."
+VF-R2.1-FR-LU-019-SPLIT-001,FR-R3-Q0171,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,
+VF-R2-FR-LU-020-0015,FR-R3-Q0171,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Tecumseh est présenté comme un chef shawnee qui aide à défendre le Canada.
+VF-R2-FR-LU-020-0018,FR-R3-Q0171,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"Wellington est associé à Napoléon et à la fondation de la capitale, non à l’édition au Canada."
+VF-R2.1-FR-LU-019-SPLIT-001,FR-R3-Q0171,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2.1-FR-LU-019-SPLIT-006,FR-R3-Q0172,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,"La Compagnie de la Baie d’Hudson est une entreprise commerciale, pas le titre d’un hebdomadaire."
+VF-R2.1-FR-LU-019-SPLIT-005,FR-R3-Q0172,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,"Le chemin de fer clandestin est décrit comme un réseau antiesclavagiste, pas comme un journal."
+VF-R2.1-FR-LU-019-SPLIT-002,FR-R3-Q0172,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,C,
+VF-R2-FR-LU-019-0002,FR-R3-Q0172,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,D,"Le Parlement britannique est une institution où apparaît le mouvement abolitionniste, pas le titre du journal."
+VF-R2.1-FR-LU-019-SPLIT-002,FR-R3-Q0172,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2.1-FR-LU-019-SPLIT-005,FR-R3-Q0173,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2.1-FR-LU-019-SPLIT-006,FR-R3-Q0174,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,A,"Les miliciens canadiens-français sont mentionnés dans le récit de la guerre, tandis que la liste des employés inclut les Autochtones."
+VF-R2-FR-LU-020-0016,FR-R3-Q0174,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"Les miliciens canadiens-français sont mentionnés dans le récit de la guerre, tandis que la liste des employés inclut les Autochtones."
+VF-R2-FR-LU-020-0003,FR-R3-Q0174,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"Les Américains et les volontaires canadiens sont évoqués dans le récit de guerre, pas comme les trois groupes d’employés de la compagnie."
+VF-R2-FR-LU-020-0016,FR-R3-Q0174,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"Les Américains et les volontaires canadiens sont évoqués dans le récit de guerre, pas comme les trois groupes d’employés de la compagnie."
+VF-R2-FR-LU-020-0016,FR-R3-Q0174,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Les miliciens canadiens-français sont mentionnés dans le récit de la guerre; la liste des employés comprend les Autochtones.
+VF-R2.1-FR-LU-019-SPLIT-006,FR-R3-Q0174,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,D,
+VF-R2.1-FR-LU-019-SPLIT-006,FR-R3-Q0174,fr,TESTED,SRC-FR-2021-01,16,16,,Primary tested fact.
+VF-R2-FR-LU-020-0001,FR-R3-Q0175,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0002,FR-R3-Q0176,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,
+VF-R2-FR-LU-020-0018,FR-R3-Q0176,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Le guide présente Wellington comme celui qui vainc Napoléon en 1815; il ne s’agit pas du dirigeant qui cherche à dominer l’Europe.
+VF-R2-FR-LU-020-0015,FR-R3-Q0176,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Tecumseh est nommé parmi les chefs ayant contribué à repousser l’invasion américaine.
+VF-R2.1-FR-LU-020-SPLIT-001,FR-R3-Q0176,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"Robert Ross est associé à l’expédition de 1814 vers Washington, non à la domination de l’Europe."
+VF-R2-FR-LU-020-0002,FR-R3-Q0176,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0003,FR-R3-Q0177,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0006,FR-R3-Q0178,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Juillet est associé à la prise de Detroit par Brock et à sa mort à Queenston Heights.
+VF-R2-FR-LU-020-0004,FR-R3-Q0178,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,
+VF-R2-FR-LU-020-0007,FR-R3-Q0178,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,1813 est associé à la bataille de Châteauguay et à l’incendie des édifices de York.
+VF-R2-FR-LU-020-0008,FR-R3-Q0178,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,1813 est associé à la bataille de Châteauguay et à l’incendie des édifices de York.
+VF-R2-FR-LU-020-0011,FR-R3-Q0178,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,1814 est associé à l’échec de la tentative de conquête et à l’expédition de Robert Ross.
+VF-R2-FR-LU-020-0009,FR-R3-Q0178,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,1814 est associé à l’échec de la tentative de conquête et à l’expédition de Robert Ross.
+VF-R2-FR-LU-020-0004,FR-R3-Q0178,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0009,FR-R3-Q0179,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"L’expédition contre Washington est attribuée à Robert Ross, pas à Isaac Brock."
+VF-R2-FR-LU-020-0007,FR-R3-Q0179,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Le guide associe la défense de Châteauguay à Charles de Salaberry.
+VF-R2-FR-LU-020-0006,FR-R3-Q0179,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,
+VF-R2-FR-LU-020-0014,FR-R3-Q0179,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"La légende navale mentionne le HMS Shannon et l’USS Chesapeake, pas Brock."
+VF-R2-FR-LU-020-0006,FR-R3-Q0179,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0007,FR-R3-Q0180,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Le texte distingue 460 défenseurs et 4 000 envahisseurs américains; cette option inverse les nombres et les camps.
+VF-R2-FR-LU-020-0019,FR-R3-Q0180,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"Laura Secord est associée à Beaver Dams, pas à la force de Châteauguay."
+VF-R2-FR-LU-020-0014,FR-R3-Q0180,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Le HMS Shannon figure dans une légende navale à Halifax, pas dans le récit de Châteauguay."
+VF-R2-FR-LU-020-0007,FR-R3-Q0180,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,
+VF-R2-FR-LU-020-0007,FR-R3-Q0180,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0008,FR-R3-Q0181,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0009,FR-R3-Q0182,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,
+VF-R2-FR-LU-020-0008,FR-R3-Q0182,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"York est le lieu où les Américains incendient des édifices en 1813, pas le point de départ de l’expédition de Ross."
+VF-R2-FR-LU-020-0007,FR-R3-Q0182,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Halifax est mentionnée comme port dans la légende navale; l’expédition de Ross part de la Nouvelle-Écosse et vise Washington.
+VF-R2-FR-LU-020-0014,FR-R3-Q0182,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Halifax est mentionnée comme port dans la légende navale; l’expédition de Ross part de la Nouvelle-Écosse et vise Washington.
+VF-R2-FR-LU-020-0007,FR-R3-Q0182,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Châteauguay est le lieu de la bataille menée par Charles de Salaberry.
+VF-R2-FR-LU-020-0009,FR-R3-Q0182,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0010,FR-R3-Q0183,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2.1-FR-LU-020-SPLIT-001,FR-R3-Q0183,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0011,FR-R3-Q0184,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0008,FR-R3-Q0185,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,York est associé à l’incendie des édifices du gouvernement et du Parlement en 1813.
+VF-R2-FR-LU-020-0014,FR-R3-Q0185,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,
+VF-R2-FR-LU-020-0009,FR-R3-Q0185,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Washington est la destination de l’expédition de Robert Ross, et non le port de la légende navale."
+VF-R2-FR-LU-020-0007,FR-R3-Q0185,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Montréal est situé au sud de Châteauguay dans le récit de la bataille; le navire est montré à Halifax.
+VF-R2-FR-LU-020-0014,FR-R3-Q0185,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0002,FR-R3-Q0186,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"Napoléon est le dirigeant combattu par l’Empire britannique en Europe, pas un membre du groupe nommé dans la légende."
+VF-R2-FR-LU-020-0009,FR-R3-Q0186,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Ross est associé à l’expédition vers Washington et le HMS Shannon à une scène navale; la légende décrit un groupe plus large.
+VF-R2-FR-LU-020-0014,FR-R3-Q0186,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Ross est associé à l’expédition vers Washington et le HMS Shannon à une scène navale; la légende décrit un groupe plus large.
+VF-R2-FR-LU-020-0015,FR-R3-Q0186,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,
+VF-R2-FR-LU-020-0007,FR-R3-Q0186,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"Cette force est celle de Châteauguay; la légende nomme Brock, Tecumseh et plusieurs groupes."
+VF-R2-FR-LU-020-0015,FR-R3-Q0186,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0016,FR-R3-Q0187,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0002,FR-R3-Q0188,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Napoléon est celui que Wellington vainc en 1815; le rôle dans la fondation de la capitale est attribué à Wellington.
+VF-R2-FR-LU-020-0009,FR-R3-Q0188,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Robert Ross est associé à l’expédition de 1814 contre Washington.
+VF-R2-FR-LU-020-0015,FR-R3-Q0188,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Tecumseh est mentionné parmi les chefs ayant contribué à repousser l’invasion américaine.
+VF-R2-FR-LU-020-0018,FR-R3-Q0188,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,
+VF-R2-FR-LU-020-0018,FR-R3-Q0188,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0019,FR-R3-Q0189,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,
+VF-R2-FR-LU-020-0007,FR-R3-Q0189,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,Châteauguay est associée à Charles de Salaberry et à ses 460 soldats.
+VF-R2-FR-LU-020-0001,FR-R3-Q0189,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,Trafalgar est la bataille navale de 1805 qui ouvre le récit.
+VF-R2-FR-LU-020-0006,FR-R3-Q0189,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Queenston Heights est l’endroit où Isaac Brock est tué selon le texte.
+VF-R2-FR-LU-020-0019,FR-R3-Q0189,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0001,FR-R3-Q0190,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,1805 est l’année de la bataille de Trafalgar.
+VF-R2.1-FR-LU-020-SPLIT-002,FR-R3-Q0190,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,
+VF-R2-FR-LU-020-0004,FR-R3-Q0190,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,1812 est l’année de l’invasion américaine du Canada.
+VF-R2-FR-LU-020-0007,FR-R3-Q0190,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,1813 est associé à Châteauguay et à l’incendie des édifices de York.
+VF-R2-FR-LU-020-0008,FR-R3-Q0190,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,1813 est associé à Châteauguay et à l’incendie des édifices de York.
+VF-R2.1-FR-LU-020-SPLIT-002,FR-R3-Q0190,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0014,FR-R3-Q0191,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,Halifax est associée au port du HMS Shannon et de l’USS Chesapeake.
+VF-R2-FR-LU-020-0008,FR-R3-Q0191,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,York est le lieu des édifices incendiés en 1813.
+VF-R2.1-FR-LU-020-SPLIT-003,FR-R3-Q0191,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,
+VF-R2-FR-LU-020-0009,FR-R3-Q0191,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,Washington est la destination de l’expédition de Robert Ross.
+VF-R2.1-FR-LU-020-SPLIT-003,FR-R3-Q0191,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2-FR-LU-020-0007,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"Ces lieux font partie du récit des combats et des incendies, pas de la liste des installations défensives."
+VF-R2-FR-LU-020-0008,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"Ces lieux font partie du récit des combats et des incendies, pas de la liste des installations défensives."
+VF-R2-FR-LU-020-0009,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,"Ces lieux font partie du récit des combats et des incendies, pas de la liste des installations défensives."
+VF-R2-FR-LU-020-0008,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"Ces lieux font partie du récit de guerre et des légendes, pas de la liste des installations défensives."
+VF-R2.1-FR-LU-020-SPLIT-003,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"Ces lieux font partie du récit de guerre et des légendes, pas de la liste des installations défensives."
+VF-R2-FR-LU-020-0007,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,B,"Ces lieux font partie du récit de guerre et des légendes, pas de la liste des installations défensives."
+VF-R2-FR-LU-020-0008,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Ces édifices sont évoqués dans les récits d’incendies, pas dans le système de défense construit par les Britanniques."
+VF-R2-FR-LU-020-0009,FR-R3-Q0192,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Ces édifices sont évoqués dans les récits d’incendies, pas dans le système de défense construit par les Britanniques."
+VF-R2.1-FR-LU-020-SPLIT-004,FR-R3-Q0192,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,
+VF-R2.1-FR-LU-020-SPLIT-004,FR-R3-Q0192,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.
+VF-R2.1-FR-LU-020-SPLIT-005,FR-R3-Q0193,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,A,
+VF-R2.1-FR-LU-019-SPLIT-008,FR-R3-Q0193,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,"La transformation en villes concerne les anciens postes de traite, pas les installations défensives."
+VF-R2-FR-LU-020-0009,FR-R3-Q0193,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,C,"Washington est la destination de l’expédition de Robert Ross, pas le lieu où les sites défensifs sont déplacés."
+VF-R2-FR-LU-020-0007,FR-R3-Q0193,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"Les batailles et incendies sont décrits dans le récit de la guerre, pas comme le devenir des sites défensifs."
+VF-R2-FR-LU-020-0008,FR-R3-Q0193,fr,DISTRACTOR_OPTION_EVIDENCE,SRC-FR-2021-01,17,17,D,"Les batailles et incendies sont décrits dans le récit de la guerre, pas comme le devenir des sites défensifs."
+VF-R2.1-FR-LU-020-SPLIT-005,FR-R3-Q0193,fr,TESTED,SRC-FR-2021-01,17,17,,Primary tested fact.

@@ -1,0 +1,150 @@
+﻿fact_id,question_id,language,link_role,source_pdf_id,source_printed_page,source_pdf_page_index,option_label,note
+VF-R2-EN-LU-017-0001,EN-R3-Q0152,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0002,EN-R3-Q0153,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,A,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0008,EN-R3-Q0153,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,"The guide names James Wolfe as one of the commanders killed at the Battle of the Plains of Abraham, not as the person who granted the trading rights."
+VF-R2-EN-LU-017-0008,EN-R3-Q0153,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,"The Marquis de Montcalm is identified as the other commander at the Battle of the Plains of Abraham, not as the grantor."
+VF-R2-EN-LU-017-0014,EN-R3-Q0153,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,D,"Joseph Brant is identified as a leader of Loyalist Mohawk people who came into Canada, not as the grantor."
+VF-R2-EN-LU-017-0002,EN-R3-Q0153,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0003,EN-R3-Q0154,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0003,EN-R3-Q0155,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,A,The guide says the Hudson’s Bay Company competed with Montreal-based traders; it identifies First Nations as the allies of the canoe travellers.
+VF-R2-EN-LU-017-0004,EN-R3-Q0155,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,B,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0005,EN-R3-Q0155,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,"The Atlantic English colonies are discussed in a comparison with New France, not as the allies named for the canoe travellers."
+VF-R2-EN-LU-017-0013,EN-R3-Q0155,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,D,Loyalists are described as people who fled the American Revolution and settled in Nova Scotia and Quebec; the alliance in this passage is with First Nations.
+VF-R2-EN-LU-017-0004,EN-R3-Q0155,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0005,EN-R3-Q0156,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,A,This reverses the comparison: the guide says the English Atlantic colonies became richer and more populous than New France.
+VF-R2-EN-LU-017-0005,EN-R3-Q0156,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,The source says the English colonies became richer as well as more populous.
+VF-R2-EN-LU-017-0005,EN-R3-Q0156,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,C,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0005,EN-R3-Q0156,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,D,"The source describes a difference, not equality: the English colonies eventually surpassed New France in both respects."
+VF-R2-EN-LU-017-0005,EN-R3-Q0156,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0006,EN-R3-Q0157,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-018-0002,EN-R3-Q0158,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,A,"Halifax is identified as the place where the first representative assembly was elected, not as the location of the Plains of Abraham."
+VF-R2-EN-LU-017-0003,EN-R3-Q0158,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,Montréal is named as the base of traders who competed with the Hudson’s Bay Company.
+VF-R2-EN-LU-017-0013,EN-R3-Q0158,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,Nova Scotia is named as a place where Loyalists settled; the battle in question took place in Québec City.
+VF-R2-EN-LU-017-0007,EN-R3-Q0158,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,D,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0007,EN-R3-Q0158,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0008,EN-R3-Q0159,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0010,EN-R3-Q0160,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,A,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0010,EN-R3-Q0160,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,The source gives the reverse arrangement: French civil law and British criminal law.
+VF-R2-EN-LU-017-0010,EN-R3-Q0160,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,The source retains British criminal law rather than making both branches French.
+VF-R2-EN-LU-017-0010,EN-R3-Q0160,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,D,The source restores French civil law rather than making both branches British.
+VF-R2-EN-LU-017-0010,EN-R3-Q0160,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0011,EN-R3-Q0161,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-018-0006,EN-R3-Q0162,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,A,British North America is the collective name for the Atlantic colonies and the two Canadas in the guide’s later description; it is not the action attributed to the thirteen colonies in 1776.
+VF-R2-EN-LU-017-0012,EN-R3-Q0162,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,B,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-018-0002,EN-R3-Q0162,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,C,The first representative assembly is associated with Halifax in 1758.
+VF-R2-EN-LU-018-0003,EN-R3-Q0162,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,D,The division into Upper and Lower Canada is attributed to the Constitutional Act of 1791.
+VF-R2-EN-LU-017-0012,EN-R3-Q0162,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0013,EN-R3-Q0163,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0002,EN-R3-Q0164,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,A,King Charles II is named as the person who granted the Hudson’s Bay Company trading rights in 1670.
+VF-R2-EN-LU-017-0008,EN-R3-Q0164,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,James Wolfe is named as a commander at the Battle of the Plains of Abraham.
+VF-R2-EN-LU-017-0014,EN-R3-Q0164,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,C,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0008,EN-R3-Q0164,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,D,The Marquis de Montcalm is named as a commander at the Battle of the Plains of Abraham.
+VF-R2-EN-LU-017-0014,EN-R3-Q0164,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0015,EN-R3-Q0165,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,A,This option omits the listed “other origins” and Catholic religious background.
+VF-R2-EN-LU-017-0015,EN-R3-Q0165,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,"This option omits Aboriginal origins, and it does not include the Jewish and Quaker backgrounds in the full list."
+VF-R2-EN-LU-017-0015,EN-R3-Q0165,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,This option omits Scandinavian and Aboriginal origins.
+VF-R2-EN-LU-017-0015,EN-R3-Q0165,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,D,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0015,EN-R3-Q0165,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-017-0016,EN-R3-Q0166,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,15,15,A,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-017-0013,EN-R3-Q0166,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,"The figure of more than 40,000 refers to Loyalists generally; the guide gives about 3,000 for Black Loyalists."
+VF-R2-EN-LU-017-0016,EN-R3-Q0166,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,"The figure of more than 40,000 refers to Loyalists generally; the guide gives about 3,000 for Black Loyalists."
+VF-R2-EN-LU-017-0016,EN-R3-Q0166,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,The guide explicitly includes both freed people and enslaved people.
+VF-R2-EN-LU-017-0016,EN-R3-Q0166,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,D,"The guide gives about 3,000, not about 300, and includes both freed and enslaved people."
+VF-R2-EN-LU-017-0016,EN-R3-Q0166,en,TESTED,SRC-EN-2021-01,15,15,,
+VF-R2-EN-LU-018-0002,EN-R3-Q0167,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,A,The source assigns 1758 to Halifax and 1773 to Prince Edward Island.
+VF-R2-EN-LU-018-0002,EN-R3-Q0167,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,B,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-018-0002,EN-R3-Q0167,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,C,"The source assigns 1773 to Prince Edward Island and 1785 to New Brunswick, not the reverse."
+VF-R2-EN-LU-018-0002,EN-R3-Q0167,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,D,"The source places the first assembly at Halifax in 1758, followed by Prince Edward Island and New Brunswick."
+VF-R2-EN-LU-018-0002,EN-R3-Q0167,en,TESTED,SRC-EN-2021-01,16,16,,
+VF-R2-EN-LU-018-0003,EN-R3-Q0168,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,A,This reverses the descriptions of Upper Canada and Lower Canada.
+VF-R2-EN-LU-018-0003,EN-R3-Q0168,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,B,This reverses the later Ontario/Quebec identifications.
+VF-R2-EN-LU-018-0003,EN-R3-Q0168,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,C,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-018-0003,EN-R3-Q0168,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,D,This reverses the source’s principal religious and language descriptions.
+VF-R2-EN-LU-018-0003,EN-R3-Q0168,en,TESTED,SRC-EN-2021-01,16,16,,
+VF-R2-EN-LU-017-0007,EN-R3-Q0169,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,A,New France is the earlier French colonial entity discussed in the account of the struggle for the continent.
+VF-R2-EN-LU-017-0012,EN-R3-Q0169,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,B,The United States is the country formed by the thirteen colonies after declaring independence.
+VF-R2-EN-LU-018-0003,EN-R3-Q0169,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,C,The Province of Quebec is described as being divided into Upper and Lower Canada; the collective name for the Atlantic colonies and the two Canadas is different.
+VF-R2-EN-LU-018-0006,EN-R3-Q0169,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-018-0006,EN-R3-Q0169,en,TESTED,SRC-EN-2021-01,16,16,,
+VF-R2-EN-LU-018-0002,EN-R3-Q0170,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,A,The Halifax assembly is identified separately as the first representative assembly elected in 1758; the caption concerns the first elected Assembly of Lower Canada in Québec City.
+VF-R2-EN-LU-018-0003,EN-R3-Q0170,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,16,16,B,"The division of the Province of Quebec is attributed to the Constitutional Act of 1791, not to the captioned assembly debate."
+VF-R2-EN-LU-017-0002,EN-R3-Q0170,en,DISTRACTOR_SUPPORT,SRC-EN-2021-01,15,15,C,"The Hudson’s Bay Company trading rights are associated with a 1670 grant, not the 1793 assembly debate."
+VF-R2-EN-LU-018-0007,EN-R3-Q0170,en,CORRECT_OPTION_EVIDENCE,SRC-EN-2021-01,16,16,D,Same-language verified fact supports the correct option.
+VF-R2-EN-LU-018-0007,EN-R3-Q0170,en,TESTED,SRC-EN-2021-01,16,16,,
+VF-R2-FR-LU-017-0001,FR-R3-Q0145,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0003,FR-R3-Q0146,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0003,FR-R3-Q0147,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,Le guide indique que la Compagnie rivalise avec les négociants de Montréal; il associe les alliances des voyageurs et des coureurs des bois aux Premières Nations.
+VF-R2-FR-LU-017-0018,FR-R3-Q0147,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Les loyalistes noirs sont mentionnés comme des personnes qui viennent vers le nord à la recherche d’une vie meilleure.
+VF-R2-FR-LU-017-0008,FR-R3-Q0147,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,"Wolfe et Montcalm sont présentés comme les commandants tués au combat, et non comme les partenaires des voyageurs."
+VF-R2-FR-LU-017-0004,FR-R3-Q0147,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,D,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0004,FR-R3-Q0147,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0006,FR-R3-Q0148,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0007,FR-R3-Q0149,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,A,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-018-0002,FR-R3-Q0149,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,B,Halifax est associé à l’élection de la première assemblée de représentants en 1758.
+VF-R2-FR-LU-017-0003,FR-R3-Q0149,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,Montréal est mentionné comme le lieu où sont établis les négociants qui rivalisent avec la Compagnie de la Baie d’Hudson.
+VF-R2-FR-LU-017-0019,FR-R3-Q0149,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,D,"Freetown, en Sierra Leone, est mentionnée dans le récit du départ de certains Néo-Écossais noirs en 1792."
+VF-R2-FR-LU-017-0007,FR-R3-Q0149,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0008,FR-R3-Q0150,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0007,FR-R3-Q0151,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,La Nouvelle-France est l’empire français évoqué avant la fin de la domination française en Amérique.
+VF-R2-FR-LU-017-0009,FR-R3-Q0151,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,B,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0014,FR-R3-Q0151,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,Les États-Unis sont formés par les treize colonies qui proclament leur indépendance en 1776.
+VF-R2-FR-LU-018-0006,FR-R3-Q0151,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,D,"L’Amérique du Nord britannique est le nom collectif des colonies de la côte atlantique et des deux Canadas, pas le nom donné à la colonie après la guerre."
+VF-R2-FR-LU-017-0009,FR-R3-Q0151,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0003,FR-R3-Q0152,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,"Les négociants de Montréal sont mentionnés dans le contexte de la concurrence commerciale, pas comme la majorité visée par l’Acte."
+VF-R2-FR-LU-018-0003,FR-R3-Q0152,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,B,"Le guide associe le Haut-Canada à une population essentiellement loyaliste, protestante et anglophone; l’Acte de Québec est présenté comme visant la majorité catholique romaine francophone."
+VF-R2-FR-LU-017-0010,FR-R3-Q0152,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,C,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0016,FR-R3-Q0152,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,D,Joseph Brant conduit des milliers de Mohawks loyalistes au Canada; ce groupe n’est pas la majorité mentionnée dans la description de l’Acte.
+VF-R2-FR-LU-017-0010,FR-R3-Q0152,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0011,FR-R3-Q0153,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,Le guide mentionne les deux possibilités : la liberté religieuse et l’accès aux fonctions officielles.
+VF-R2-FR-LU-017-0011,FR-R3-Q0153,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Le guide accorde aussi la liberté religieuse aux catholiques.
+VF-R2-FR-LU-018-0004,FR-R3-Q0153,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,C,"Les assemblées législatives élues sont attribuées à l’Acte constitutionnel pour les deux Canadas, pas à l’Acte de Québec comme droit de diriger ces assemblées."
+VF-R2-FR-LU-017-0011,FR-R3-Q0153,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,D,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0011,FR-R3-Q0153,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0012,FR-R3-Q0154,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,A,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0012,FR-R3-Q0154,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Le guide indique l’inverse : règles françaises en matière civile et règles anglaises en matière criminelle.
+VF-R2-FR-LU-017-0012,FR-R3-Q0154,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,Le guide maintient les règles juridiques anglaises pour les affaires criminelles.
+VF-R2-FR-LU-017-0012,FR-R3-Q0154,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,D,Le guide rétablit les règles juridiques françaises pour les affaires civiles.
+VF-R2-FR-LU-017-0012,FR-R3-Q0154,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0013,FR-R3-Q0155,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0014,FR-R3-Q0156,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-016-0003,FR-R3-Q0157,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,"Samuel de Champlain est mentionné dans le récit de la fondation de Québec, pas comme chef des Mohawks loyalistes."
+VF-R2-FR-LU-017-0016,FR-R3-Q0157,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,B,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0008,FR-R3-Q0157,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,James Wolfe est nommé parmi les commandants des plaines d’Abraham.
+VF-R2-FR-LU-017-0008,FR-R3-Q0157,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,D,Le marquis de Montcalm est nommé parmi les commandants des plaines d’Abraham.
+VF-R2-FR-LU-017-0016,FR-R3-Q0157,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0017,FR-R3-Q0158,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,Cette option omet les autres origines et la confession catholique.
+VF-R2-FR-LU-017-0017,FR-R3-Q0158,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Cette option omet les origines scandinave et autochtone.
+VF-R2-FR-LU-017-0017,FR-R3-Q0158,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,C,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0017,FR-R3-Q0158,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,D,Cette option omet l’origine autochtone et les confessions juive et quaker; elle ajoute une confession qui ne figure pas dans la liste donnée.
+VF-R2-FR-LU-017-0017,FR-R3-Q0158,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0014,FR-R3-Q0159,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,Le chiffre de plus de 40 000 concerne les loyalistes en général; le guide donne quelque 3 000 pour les loyalistes noirs.
+VF-R2-FR-LU-017-0018,FR-R3-Q0159,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,Le chiffre de plus de 40 000 concerne les loyalistes en général; le guide donne quelque 3 000 pour les loyalistes noirs.
+VF-R2-FR-LU-017-0018,FR-R3-Q0159,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Le guide distingue les personnes affranchies de celles qui sont encore esclaves.
+VF-R2-FR-LU-017-0018,FR-R3-Q0159,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,"Le guide donne quelque 3 000 et non 300, et inclut les personnes affranchies comme celles qui sont encore esclaves."
+VF-R2-FR-LU-017-0018,FR-R3-Q0159,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,D,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0018,FR-R3-Q0159,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-017-0019,FR-R3-Q0160,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,15,15,A,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-017-0016,FR-R3-Q0160,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Joseph Brant conduit des Mohawks loyalistes au Canada; le guide associe Freetown à certains Néo-Écossais noirs.
+VF-R2-FR-LU-017-0014,FR-R3-Q0160,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,Les treize colonies forment les États-Unis en 1776; le départ vers Freetown est attribué à certains Néo-Écossais noirs en 1792.
+VF-R2-FR-LU-017-0004,FR-R3-Q0160,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,D,Les voyageurs et les coureurs des bois forment des alliances avec les Premières Nations; le guide ne les associe pas au départ vers Freetown.
+VF-R2-FR-LU-017-0019,FR-R3-Q0160,fr,TESTED,SRC-FR-2021-01,15,15,,
+VF-R2-FR-LU-018-0002,FR-R3-Q0161,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,A,Le guide associe 1758 à Halifax et 1773 à l’Île-du-Prince-Édouard.
+VF-R2-FR-LU-018-0002,FR-R3-Q0161,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,B,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-018-0002,FR-R3-Q0161,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,C,Le guide indique l’Île-du-Prince-Édouard en 1773 et le Nouveau-Brunswick en 1785.
+VF-R2-FR-LU-018-0002,FR-R3-Q0161,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,D,"Le guide place la première assemblée à Halifax en 1758, puis donne les deux autres colonies dans l’ordre indiqué."
+VF-R2-FR-LU-018-0002,FR-R3-Q0161,fr,TESTED,SRC-FR-2021-01,16,16,,
+VF-R2-FR-LU-018-0003,FR-R3-Q0162,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,A,Cette option inverse les descriptions données pour le Haut-Canada et le Bas-Canada.
+VF-R2-FR-LU-018-0003,FR-R3-Q0162,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,B,Cette option inverse les correspondances entre les deux Canadas et l’Ontario/Québec actuels.
+VF-R2-FR-LU-018-0003,FR-R3-Q0162,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,C,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-018-0003,FR-R3-Q0162,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,D,Cette option inverse les principales descriptions religieuses et linguistiques du guide.
+VF-R2-FR-LU-018-0003,FR-R3-Q0162,fr,TESTED,SRC-FR-2021-01,16,16,,
+VF-R2-FR-LU-017-0007,FR-R3-Q0163,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,A,La Nouvelle-France est l’entité coloniale française évoquée dans le récit de la lutte pour le continent.
+VF-R2-FR-LU-017-0014,FR-R3-Q0163,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,B,Les États-Unis sont formés par les treize colonies qui proclament leur indépendance.
+VF-R2-FR-LU-018-0003,FR-R3-Q0163,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,C,La Province de Québec est divisée en Haut-Canada et Bas-Canada; le nom collectif des colonies atlantiques et des deux Canadas est différent.
+VF-R2-FR-LU-018-0006,FR-R3-Q0163,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,D,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-018-0006,FR-R3-Q0163,fr,TESTED,SRC-FR-2021-01,16,16,,
+VF-R2-FR-LU-018-0002,FR-R3-Q0164,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,A,La première assemblée de représentants est associée à Halifax en 1758; la légende concerne une assemblée élue du Bas-Canada à Québec en 1793.
+VF-R2-FR-LU-018-0003,FR-R3-Q0164,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,16,16,B,"La division de la Province de Québec est attribuée à l’Acte constitutionnel de 1791, non au débat cité dans la légende."
+VF-R2-FR-LU-017-0003,FR-R3-Q0164,fr,DISTRACTOR_SUPPORT,SRC-FR-2021-01,15,15,C,"La Compagnie de la Baie d’Hudson et ses droits commerciaux appartiennent au contexte du commerce des fourrures, pas à la question débattue par l’assemblée."
+VF-R2-FR-LU-018-0007,FR-R3-Q0164,fr,CORRECT_OPTION_EVIDENCE,SRC-FR-2021-01,16,16,D,Same-language verified fact supports the correct option.
+VF-R2-FR-LU-018-0007,FR-R3-Q0164,fr,TESTED,SRC-FR-2021-01,16,16,,
